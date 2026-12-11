@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oficina de Agentes · Gmail</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: #0b0c12;
+      color: #d0d6e8;
+      overflow: hidden;
+      height: 100vh;
+    }
+    #canvas-container { position: fixed; inset: 0; z-index: 1; }
+
+    /* Top stats bar */
+    #stats-bar {
+      position: fixed; top: 16px; left: 50%; transform: translateX(-50%);
+      z-index: 20;
+      display: flex; gap: 10px;
+      background: rgba(14,16,28,0.88);
+      border: 1px solid rgba(90,110,170,0.3);
+      border-radius: 14px;
+      padding: 10px 14px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 8px 28px rgba(0,0,0,0.35);
+    }
+    .stat {
+      text-align: center;
+      min-width: 88px;
+      padding: 0 8px;
+    }
+    .stat + .stat { border-left: 1px solid rgba(80,100,150,0.25); }
+    .stat-value {
+      font-size: 1.45rem;
+      font-weight: 700;
+      line-height: 1.1;
+    }
+    .stat-value.blue { color: #6eb0ff; }
+    .stat-value.green { color: #5ddea0; }
+    .stat-value.orange { color: #f0b060; }
+    .stat-value.red { color: #f08080; }
+    .stat-label {
+      font-size: 0.62rem;
+      color: #7882a0;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-top: 3px;
+    }
+
+    /* Title */
+    #title {
+      position: fixed; top: 18px; left: 18px; z-index: 20;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #9aa8c8;
+      background: rgba(14,16,28,0.75);
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: 1px solid rgba(70,90,140,0.25);
+    }
+
+    /* Compact action feed */
+    #feed {
+      position: fixed; bottom: 16px; left: 16px; z-index: 20;
+      width: 300px;
+      max-height: 160px;
+      overflow-y: auto;
+      background: rgba(12,14,24,0.9);
+      border: 1px solid rgba(60,80,130,0.3);
+      border-radius: 12px;
+      padding: 8px 10px;
+      font-size: 0.68rem;
+      line-height: 1.4;
+      font-family: 'SF Mono', 'Fira Code', ui-monospace, monospace;
+    }
+    #feed::-webkit-scrollbar { width: 4px; }
+    #feed::-webkit-scrollbar-thumb { background: #334; border-radius: 4px; }
+    .feed-item {
+      color: #8090b0;
+      padding: 3px 0;
+      border-bottom: 1px solid rgba(50,60,90,0.2);
+    }
+    .feed-item:last-child { border-bottom: none; }
+    .feed-item .who { font-weight: 600; margin-right: 4px; }
+    .feed-item.talk { color: #c0d0f0; }
+    .feed-item.alert { color: #f0c070; }
+    .feed-item.clean { color: #70c890; }
+    .feed-item.insc { color: #70d0b0; }
+
+    /* Controls */
+    #controls {
+      position: fixed; bottom: 16px; right: 16px; z-index: 20;
+      display: flex; gap: 6px;
+    }
+    button {
+      background: rgba(28,32,52,0.9);
+      border: 1px solid rgba(80,100,160,0.35);
+      color: #a8b4d0;
+      padding: 7px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.72rem;
+    }
+    button:hover { background: rgba(45,55,90,0.95); }
+
+    #hint {
+      position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%);
+      z-index: 15;
+      font-size: 0.65rem;
+      color: #4a5470;
+      pointer-events: none;
+    }
+
+    /* Speech bubbles (HTML overlay) */
+    .bubble {
+      position: fixed;
+      z-index: 25;
+      background: rgba(20,24,40,0.92);
+      border: 1px solid rgba(100,130,200,0.4);
+      color: #d0d8f0;
+      font-size: 0.68rem;
+      padding: 5px 9px;
+      border-radius: 10px;
+      max-width: 160px;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.25s;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.3);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .bubble.show { opacity: 1; }
+    .bubble::after {
+      content: '';
+      position: absolute;
+      bottom: -6px; left: 16px;
+      border: 6px solid transparent;
+      border-top-color: rgba(20,24,40,0.92);
+      border-bottom: 0;
+    }
+  </style>
+</head>
+<body>
+  <div id="canvas-container"></div>
+
+  <div id="title">Oficina · mariolo759@gmail.com</div>
+
+  <div id="stats-bar">
+    <div class="stat">
+      <div class="stat-value blue" id="c-leidos">0</div>
+      <div class="stat-label">Gmail leídos</div>
+    </div>
+    <div class="stat">
+      <div class="stat-value green" id="c-fda">1</div>
+      <div class="stat-label">Inscripciones FDA</div>
+    </div>
+    <div class="stat">
+      <div class="stat-value orange" id="c-importantes">0</div>
+      <div class="stat-label">Importantes</div>
+    </div>
+    <div class="stat">
+      <div class="stat-value red" id="c-spam">0</div>
+      <div class="stat-label">Spam borrados</div>
+    </div>
+  </div>
+
+  <div id="feed"></div>
+  <div id="controls">
+    <button id="btn-pause">Pausar</button>
+    <button id="btn-speed">x1</button>
+  </div>
+  <div id="hint">Arrastra para rotar · Rueda para zoom</div>
+
+  <div class="bubble" id="bubble-0"></div>
+  <div class="bubble" id="bubble-1"></div>
+  <div class="bubble" id="bubble-2"></div>
+  <div class="bubble" id="bubble-3"></div>
+  <div class="bubble" id="bubble-4"></div>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+
+  <script type="module">
+    import * as THREE from 'three';
+    import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+    // ——— Agents config ———
+    const AGENTS = [
+      { id: 'lector',    name: 'Lector',    color: 0x5b9cf5, desk: new THREE.Vector3(-4.0, 0, -1.2), home: new THREE.Vector3(-4.0, 0, -0.45) },
+      { id: 'analista',  name: 'Analista',  color: 0x5ecf8a, desk: new THREE.Vector3(-2.0, 0, -1.2), home: new THREE.Vector3(-2.0, 0, -0.45) },
+      { id: 'avisador',  name: 'Avisador',  color: 0xf0a050, desk: new THREE.Vector3( 0.0, 0, -1.2), home: new THREE.Vector3( 0.0, 0, -0.45) },
+      { id: 'detector',  name: 'Detector',  color: 0xe07070, desk: new THREE.Vector3( 2.0, 0, -1.2), home: new THREE.Vector3( 2.0, 0, -0.45) },
+      { id: 'limpiador', name: 'Limpiador', color: 0xb088e0, desk: new THREE.Vector3( 4.0, 0, -1.2), home: new THREE.Vector3( 4.0, 0, -0.45) },
+    ];
+
+    const TALKS = [
+      { from: 'lector', to: 'analista', msg: 'Te paso 4 correos nuevos' },
+      { from: 'analista', to: 'avisador', msg: 'Hay 1 inscripción y 1 reunión' },
+      { from: 'analista', to: 'detector', msg: '3 son ruido/promo' },
+      { from: 'detector', to: 'limpiador', msg: 'Marqué 3 para borrar' },
+      { from: 'avisador', to: 'lector', msg: 'Avisé de la inscripción FDA' },
+      { from: 'limpiador', to: 'detector', msg: 'Spam archivado' },
+      { from: 'lector', to: 'avisador', msg: 'Nuevo Formspree recibido' },
+      { from: 'analista', to: 'lector', msg: 'Siguiente lote cuando puedas' },
+    ];
+
+    // ——— Scene ———
+    const container = document.getElementById('canvas-container');
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x0b0c12);
+    scene.fog = new THREE.Fog(0x0b0c12, 18, 38);
+
+    const camera = new THREE.PerspectiveCamera(40, innerWidth / innerHeight, 0.1, 80);
+    camera.position.set(5.5, 7.2, 10.5);
+
+    const renderer = new THREE.WebGLRenderer({ antialias: true });
+    renderer.setSize(innerWidth, innerHeight);
+    renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    container.appendChild(renderer.domElement);
+
+    const controls = new OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true;
+    controls.dampingFactor = 0.08;
+    controls.maxPolarAngle = Math.PI / 2.12;
+    controls.minDistance = 6;
+    controls.maxDistance = 22;
+    controls.target.set(0, 0.8, 0);
+
+    // Lights
+    scene.add(new THREE.AmbientLight(0x606080, 0.65));
+    const sun = new THREE.DirectionalLight(0xffffff, 0.95);
+    sun.position.set(6, 14, 7);
+    sun.castShadow = true;
+    sun.shadow.mapSize.set(1536, 1536);
+    sun.shadow.camera.near = 1;
+    sun.shadow.camera.far = 35;
+    sun.shadow.camera.left = -12;
+    sun.shadow.camera.right = 12;
+    sun.shadow.camera.top = 12;
+    sun.shadow.camera.bottom = -12;
+    scene.add(sun);
+    const fill = new THREE.DirectionalLight(0x7080ff, 0.28);
+    fill.position.set(-7, 5, -3);
+    scene.add(fill);
+    const ceiling = new THREE.PointLight(0xa0b0ff, 0.35, 18);
+    ceiling.position.set(0, 3.5, 0);
+    scene.add(ceiling);
+
+    // ——— Office geometry ———
+    // Floor
+    const floorMat = new THREE.MeshStandardMaterial({ color: 0x1a1b28, roughness: 0.85, metalness: 0.05 });
+    const floor = new THREE.Mesh(new THREE.PlaneGeometry(20, 14), floorMat);
+    floor.rotation.x = -Math.PI / 2;
+    floor.receiveShadow = true;
+    scene.add(floor);
+
+    // Carpet strip
+    const carpet = new THREE.Mesh(
+      new THREE.PlaneGeometry(16, 3.2),
+      new THREE.MeshStandardMaterial({ color: 0x1e2438, roughness: 0.9 })
+    );
+    carpet.rotation.x = -Math.PI / 2;
+    carpet.position.set(0, 0.015, -0.3);
+    scene.add(carpet);
+
+    // Walls
+    const wallMat = new THREE.MeshStandardMaterial({ color: 0x151622, roughness: 0.92 });
+    const backWall = new THREE.Mesh(new THREE.BoxGeometry(20, 3.6, 0.25), wallMat);
+    backWall.position.set(0, 1.8, -5.5);
+    backWall.receiveShadow = true;
+    scene.add(backWall);
+
+    // Window on back wall
+    const win = new THREE.Mesh(
+      new THREE.PlaneGeometry(4.5, 1.6),
+      new THREE.MeshBasicMaterial({ color: 0x1a2840 })
+    );
+    win.position.set(0, 2.1, -5.36);
+    scene.add(win);
+    // Window glow
+    const winLight = new THREE.PointLight(0x6080c0, 0.4, 8);
+    winLight.position.set(0, 2.1, -4.5);
+    scene.add(winLight);
+
+    // Side walls partial
+    [-10, 10].forEach(x => {
+      const w = new THREE.Mesh(new THREE.BoxGeometry(0.25, 3.6, 14), wallMat);
+      w.position.set(x, 1.8, 0);
+      scene.add(w);
+    });
+
+    // Desk + chair + monitor factory
+    function createWorkstation(x, z, color) {
+      const group = new THREE.Group();
+
+      // Desk
+      const deskTop = new THREE.Mesh(
+        new THREE.BoxGeometry(1.7, 0.06, 0.9),
+        new THREE.MeshStandardMaterial({ color: 0x2a2c3a, roughness: 0.4, metalness: 0.25 })
+      );
+      deskTop.position.y = 0.78;
+      deskTop.castShadow = true;
+      deskTop.receiveShadow = true;
+      group.add(deskTop);
+
+      // Legs
+      const legMat = new THREE.MeshStandardMaterial({ color: 0x1c1e28 });
+      [[-0.72, -0.35], [0.72, -0.35], [-0.72, 0.35], [0.72, 0.35]].forEach(([lx, lz]) => {
+        const leg = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.03, 0.78, 8), legMat);
+        leg.position.set(lx, 0.39, lz);
+        leg.castShadow = true;
+        group.add(leg);
+      });
+
+      // Monitor
+      const bezel = new THREE.Mesh(
+        new THREE.BoxGeometry(0.72, 0.46, 0.04),
+        new THREE.MeshStandardMaterial({ color: 0x101018, metalness: 0.6, roughness: 0.3 })
+      );
+      bezel.position.set(0, 1.12, -0.28);
+      bezel.castShadow = true;
+      group.add(bezel);
+
+      const screen = new THREE.Mesh(
+        new THREE.PlaneGeometry(0.64, 0.38),
+        new THREE.MeshBasicMaterial({ color: color, transparent: true, opacity: 0.75 })
+      );
+      screen.position.set(0, 1.12, -0.255);
+      group.add(screen);
+
+      // Stand
+      const stand = new THREE.Mesh(
+        new THREE.CylinderGeometry(0.03, 0.05, 0.22, 6),
+        legMat
+      );
+      stand.position.set(0, 0.9, -0.28);
+      group.add(stand);
+
+      // Keyboard
+      const kb = new THREE.Mesh(
+        new THREE.BoxGeometry(0.48, 0.02, 0.16),
+        new THREE.MeshStandardMaterial({ color: 0x1a1c28 })
+      );
+      kb.position.set(0, 0.82, 0.12);
+      group.add(kb);
+
+      // Mouse
+      const mouse = new THREE.Mesh(
+        new THREE.BoxGeometry(0.06, 0.02, 0.1),
+        new THREE.MeshStandardMaterial({ color: 0x222430 })
+      );
+      mouse.position.set(0.38, 0.82, 0.12);
+      group.add(mouse);
+
+      // Chair
+      const chairMat = new THREE.MeshStandardMaterial({ color: 0x252838, roughness: 0.65 });
+      const seat = new THREE.Mesh(new THREE.BoxGeometry(0.48, 0.06, 0.48), chairMat);
+      seat.position.set(0, 0.48, 0.72);
+      seat.castShadow = true;
+      group.add(seat);
+
+      const backrest = new THREE.Mesh(new THREE.BoxGeometry(0.48, 0.52, 0.06), chairMat);
+      backrest.position.set(0, 0.78, 0.93);
+      backrest.castShadow = true;
+      group.add(backrest);
+
+      const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.035, 0.35, 8), legMat);
+      pole.position.set(0, 0.28, 0.72);
+      group.add(pole);
+
+      const base = new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.22, 0.04, 12), legMat);
+      base.position.set(0, 0.08, 0.72);
+      group.add(base);
+
+      group.position.set(x, 0, z);
+      scene.add(group);
+      return { group, screen };
+    }
+
+    // Person (small stylized)
+    function createPerson(color) {
+      const g = new THREE.Group();
+
+      // Legs
+      const legMat = new THREE.MeshStandardMaterial({ color: 0x2a3040 });
+      const legL = new THREE.Mesh(new THREE.CapsuleGeometry(0.045, 0.22, 4, 8), legMat);
+      legL.position.set(-0.06, 0.28, 0);
+      g.add(legL);
+      const legR = new THREE.Mesh(new THREE.CapsuleGeometry(0.045, 0.22, 4, 8), legMat);
+      legR.position.set(0.06, 0.28, 0);
+      g.add(legR);
+
+      // Body
+      const body = new THREE.Mesh(
+        new THREE.CapsuleGeometry(0.13, 0.28, 6, 10),
+        new THREE.MeshStandardMaterial({ color, roughness: 0.45 })
+      );
+      body.position.y = 0.72;
+      body.castShadow = true;
+      g.add(body);
+
+      // Head
+      const head = new THREE.Mesh(
+        new THREE.SphereGeometry(0.12, 12, 12),
+        new THREE.MeshStandardMaterial({ color: 0xe8d0b0, roughness: 0.5 })
+      );
+      head.position.y = 1.08;
+      head.castShadow = true;
+      g.add(head);
+
+      // Eyes
+      const eyeMat = new THREE.MeshBasicMaterial({ color: 0x1a1a22 });
+      [-0.04, 0.04].forEach(ox => {
+        const eye = new THREE.Mesh(new THREE.SphereGeometry(0.02, 6, 6), eyeMat);
+        eye.position.set(ox, 1.1, 0.1);
+        g.add(eye);
+      });
+
+      // Status light
+      const tip = new THREE.Mesh(
+        new THREE.SphereGeometry(0.035, 8, 8),
+        new THREE.MeshBasicMaterial({ color })
+      );
+      tip.position.y = 1.28;
+      g.add(tip);
+
+      const light = new THREE.PointLight(color, 0.35, 1.6);
+      light.position.y = 1.25;
+      g.add(light);
+
+      return { group: g, body, legL, legR, light, tip };
+    }
+
+    // Build workstations + people
+    const desks = {};
+    const people = {};
+    AGENTS.forEach(a => {
+      desks[a.id] = createWorkstation(a.desk.x, a.desk.z, a.color);
+      const p = createPerson(a.color);
+      p.group.position.copy(a.home);
+      scene.add(p.group);
+      people[a.id] = {
+        ...p,
+        target: a.home.clone(),
+        walkPhase: Math.random() * Math.PI * 2,
+        state: 'idle', // idle | walk | talk
+        talkTimer: 0,
+        talkPartner: null,
+      };
+    });
+
+    // Plant decorations
+    function plant(x, z) {
+      const pot = new THREE.Mesh(
+        new THREE.CylinderGeometry(0.16, 0.13, 0.22, 10),
+        new THREE.MeshStandardMaterial({ color: 0x3a2a1c })
+      );
+      pot.position.set(x, 0.11, z);
+      scene.add(pot);
+      const leaves = new THREE.Mesh(
+        new THREE.SphereGeometry(0.28, 10, 10),
+        new THREE.MeshStandardMaterial({ color: 0x2d6a3e, roughness: 0.8 })
+      );
+      leaves.position.set(x, 0.42, z);
+      leaves.scale.y = 1.25;
+      scene.add(leaves);
+    }
+    plant(-7.5, -3.5);
+    plant(7.5, -3.5);
+    plant(-7.5, 3);
+    plant(7.5, 3);
+
+    // ——— Real data (stats.json) + light office animation ———
+    // Contadores vienen de stats.json (Gmail real). La animación de agentes es visual.
+    const STATS_URL = './stats.json';
+    const POLL_MS = 60 * 1000; // refresco cada minuto
+
+    let leidos = 0;
+    let fda = 0;
+    let importantes = 0;
+    let spam = 0;
+    let paused = false;
+    let speed = 1;
+    let t = 0;
+    let nextTalk = 3;
+    let lastUpdated = '';
+
+    const feedEl = document.getElementById('feed');
+    const bubbles = AGENTS.map((_, i) => document.getElementById('bubble-' + i));
+
+    function setStat(id, val) {
+      document.getElementById(id).textContent = val;
+    }
+    function refreshStats() {
+      setStat('c-leidos', leidos);
+      setStat('c-fda', fda);
+      setStat('c-importantes', importantes);
+      setStat('c-spam', spam);
+    }
+
+    function addFeed(who, msg, kind = '') {
+      const a = AGENTS.find(x => x.id === who) || AGENTS[0];
+      const color = '#' + a.color.toString(16).padStart(6, '0');
+      const row = document.createElement('div');
+      row.className = 'feed-item' + (kind ? ' ' + kind : '');
+      row.innerHTML = `<span class="who" style="color:${color}">${a.name}</span>${msg}`;
+      feedEl.prepend(row);
+      while (feedEl.children.length > 18) feedEl.removeChild(feedEl.lastChild);
+    }
+
+    async function loadStats() {
+      try {
+        const res = await fetch(STATS_URL + '?t=' + Date.now(), { cache: 'no-store' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const data = await res.json();
+        const changed = data.updated_at && data.updated_at !== lastUpdated;
+        leidos = data.leidos ?? leidos;
+        fda = data.fda ?? fda;
+        importantes = data.importantes ?? importantes;
+        spam = data.spam_borrados ?? spam;
+        refreshStats();
+        if (changed || !lastUpdated) {
+          lastUpdated = data.updated_at || new Date().toISOString();
+          if (Array.isArray(data.feed) && data.feed.length) {
+            // Mostrar feed real (orden cronológico del archivo)
+            data.feed.forEach(item => {
+              const agent = item.agent || 'lector';
+              addFeed(agent, item.msg || '', item.kind || '');
+            });
+            addFeed('lector', 'Datos Gmail actualizados · ' + (data.updated_at || ''), '');
+            // Animar un poco a los agentes cuando llegan datos nuevos
+            AGENTS.forEach(a => {
+              const p = people[a.id];
+              if (p) p.light.intensity = 0.9;
+            });
+            setTimeout(() => {
+              AGENTS.forEach(a => { if (people[a.id]) people[a.id].light.intensity = 0.35; });
+            }, 2000);
+          }
+        }
+      } catch (err) {
+        console.warn('No se pudo cargar stats.json', err);
+        addFeed('lector', 'Sin stats.json — pon el archivo junto al HTML', 'alert');
+      }
+    }
+
+    loadStats();
+    setInterval(loadStats, POLL_MS);
+    refreshStats();
+
+    // Project 3D position to screen for bubbles
+    function worldToScreen(pos) {
+      const v = pos.clone();
+      v.y += 1.45;
+      v.project(camera);
+      return {
+        x: (v.x * 0.5 + 0.5) * innerWidth,
+        y: (-v.y * 0.5 + 0.5) * innerHeight,
+      };
+    }
+
+    function showBubble(agentIndex, text, duration = 2.2) {
+      const p = people[AGENTS[agentIndex].id];
+      const b = bubbles[agentIndex];
+      b.textContent = text;
+      b.classList.add('show');
+      const scr = worldToScreen(p.group.position);
+      b.style.left = (scr.x - 20) + 'px';
+      b.style.top = (scr.y - 36) + 'px';
+      clearTimeout(b._hide);
+      b._hide = setTimeout(() => b.classList.remove('show'), duration * 1000);
+    }
+
+    function walkTo(agentId, target, onArrive) {
+      const p = people[agentId];
+      p.target.copy(target);
+      p.state = 'walk';
+      p.onArrive = onArrive;
+    }
+
+    function doTalk() {
+      const talk = TALKS[Math.floor(Math.random() * TALKS.length)];
+      const from = people[talk.from];
+      const to = people[talk.to];
+      const fromA = AGENTS.find(a => a.id === talk.from);
+      const toA = AGENTS.find(a => a.id === talk.to);
+
+      // Walk toward each other (midpoint-ish near target desk)
+      const mid = toA.home.clone().lerp(fromA.home, 0.35);
+      walkTo(talk.from, mid, () => {
+        from.state = 'talk';
+        to.state = 'talk';
+        from.talkPartner = talk.to;
+        to.talkPartner = talk.from;
+
+        // Face each other
+        const dx = to.group.position.x - from.group.position.x;
+        from.group.rotation.y = Math.atan2(dx, 0.01);
+        to.group.rotation.y = Math.atan2(-dx, 0.01);
+
+        const fi = AGENTS.findIndex(a => a.id === talk.from);
+        const ti = AGENTS.findIndex(a => a.id === talk.to);
+        showBubble(fi, talk.msg, 2.5);
+        addFeed(talk.from, `→ ${toA.name}: «${talk.msg}»`, 'talk');
+
+        setTimeout(() => {
+          // Return home
+          walkTo(talk.from, fromA.home, () => { from.state = 'idle'; from.talkPartner = null; });
+          walkTo(talk.to, toA.home, () => { to.state = 'idle'; to.talkPartner = null; });
+        }, 2500);
+      });
+    }
+
+    // Solo animación visual (no inventa números). Los contadores salen de stats.json.
+    function doWorkAction() {
+      const i = Math.floor(Math.random() * AGENTS.length);
+      const labels = [
+        'Revisando bandeja…',
+        'Clasificando…',
+        'Comprobando avisos…',
+        'Buscando spam…',
+        'Sincronizando…',
+      ];
+      showBubble(i, labels[i] || 'Trabajando…', 1.4);
+      people[AGENTS[i].id].light.intensity = 0.85;
+      setTimeout(() => { people[AGENTS[i].id].light.intensity = 0.35; }, 1400);
+    }
+
+    // Animation loop helpers
+    function updatePeople(dt) {
+      AGENTS.forEach(a => {
+        const p = people[a.id];
+        const pos = p.group.position;
+        const target = p.target;
+
+        if (p.state === 'walk') {
+          const dx = target.x - pos.x;
+          const dz = target.z - pos.z;
+          const dist = Math.hypot(dx, dz);
+          if (dist < 0.06) {
+            pos.x = target.x;
+            pos.z = target.z;
+            p.legL.rotation.x = 0;
+            p.legR.rotation.x = 0;
+            if (p.onArrive) {
+              const cb = p.onArrive;
+              p.onArrive = null;
+              cb();
+            } else {
+              p.state = 'idle';
+            }
+          } else {
+            const sp = 1.4 * speed * dt;
+            pos.x += (dx / dist) * Math.min(sp, dist);
+            pos.z += (dz / dist) * Math.min(sp, dist);
+            p.group.rotation.y = Math.atan2(dx, dz);
+            // Walk cycle
+            p.walkPhase += dt * 12 * speed;
+            p.legL.rotation.x = Math.sin(p.walkPhase) * 0.45;
+            p.legR.rotation.x = Math.sin(p.walkPhase + Math.PI) * 0.45;
+            pos.y = Math.abs(Math.sin(p.walkPhase)) * 0.02;
+          }
+        } else if (p.state === 'idle') {
+          // Subtle idle
+          pos.y = Math.sin(t * 2 + a.desk.x) * 0.008;
+          p.legL.rotation.x = 0;
+          p.legR.rotation.x = 0;
+          // Face desk (negative Z-ish)
+          p.group.rotation.y = Math.sin(t * 0.3 + a.desk.x) * 0.15;
+          // Typing feel
+          if (Math.random() < 0.01 * speed) {
+            p.body.rotation.x = 0.04;
+            setTimeout(() => { p.body.rotation.x = 0; }, 120);
+          }
+        }
+
+        // Screen pulse when nearby working
+        const d = desks[a.id];
+        if (d && p.state === 'idle') {
+          d.screen.material.opacity = 0.55 + Math.sin(t * 3 + a.desk.x) * 0.2;
+        }
+
+        // Update bubble positions if visible
+        const idx = AGENTS.indexOf(a);
+        const b = bubbles[idx];
+        if (b.classList.contains('show')) {
+          const scr = worldToScreen(p.group.position);
+          b.style.left = (scr.x - 20) + 'px';
+          b.style.top = (scr.y - 36) + 'px';
+        }
+      });
+    }
+
+    // Boot: loadStats() rellena el feed con datos reales de stats.json
+
+    let nextAction = 4;
+    // Main loop
+    function animate() {
+      requestAnimationFrame(animate);
+      const dt = 0.016;
+      if (!paused) {
+        t += dt * speed;
+        nextTalk -= dt * speed;
+        nextAction -= dt * speed;
+
+        if (nextTalk <= 0) {
+          nextTalk = 5 + Math.random() * 6;
+          const talk = TALKS[Math.floor(Math.random() * TALKS.length)];
+          if (people[talk.from].state === 'idle' && people[talk.to].state === 'idle') {
+            doTalk();
+          }
+        }
+        if (nextAction <= 0) {
+          nextAction = 3 + Math.random() * 4;
+          doWorkAction();
+        }
+        updatePeople(dt);
+      }
+      controls.update();
+      renderer.render(scene, camera);
+    }
+    animate();
+
+    // Controls
+    document.getElementById('btn-pause').onclick = () => {
+      paused = !paused;
+      document.getElementById('btn-pause').textContent = paused ? 'Reanudar' : 'Pausar';
+    };
+    document.getElementById('btn-speed').onclick = (e) => {
+      speed = speed === 1 ? 2 : speed === 2 ? 3 : 1;
+      e.target.textContent = 'x' + speed;
+    };
+
+    window.addEventListener('resize', () => {
+      camera.aspect = innerWidth / innerHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(innerWidth, innerHeight);
+    });
+  </script>
+</body>
+</html>

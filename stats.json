@@ -1,0 +1,20 @@
+{
+  "updated_at": "2026-12-11T09:44:00+01:00",
+  "source": "gmail",
+  "account": "mariolo759@gmail.com",
+  "leidos": 30,
+  "fda": 1,
+  "importantes": 3,
+  "spam_borrados": 0,
+  "spam_candidatos": 18,
+  "feed": [
+    { "agent": "lector", "msg": "Leídos últimos 2 días: 30 hilos", "kind": "" },
+    { "agent": "analista", "msg": "1 inscripción FDA (Mario · Formspree)", "kind": "insc" },
+    { "agent": "avisador", "msg": "Importantes: inscripción FDA, reserva Barber, reenvío Secret Key", "kind": "alert" },
+    { "agent": "detector", "msg": "18 candidatos a promo/spam (no borrados aún)", "kind": "" },
+    { "agent": "limpiador", "msg": "Modo seguro: 0 eliminados (solo propuesta)", "kind": "clean" }
+  ],
+  "inscritos_fda": [
+    { "nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1" }
+  ]
+}
