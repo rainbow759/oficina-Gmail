@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-11T09:44:00+01:00",
+  "updated_at": "2026-12-11T10:03:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 30,
+  "leidos": 20,
   "fda": 1,
-  "importantes": 3,
+  "importantes": 4,
   "spam_borrados": 0,
-  "spam_candidatos": 18,
+  "spam_candidatos": 15,
   "feed": [
-    { "agent": "lector", "msg": "Leídos últimos 2 días: 30 hilos", "kind": "" },
-    { "agent": "analista", "msg": "1 inscripción FDA (Mario · Formspree)", "kind": "insc" },
-    { "agent": "avisador", "msg": "Importantes: inscripción FDA, reserva Barber, reenvío Secret Key", "kind": "alert" },
-    { "agent": "detector", "msg": "18 candidatos a promo/spam (no borrados aún)", "kind": "" },
-    { "agent": "limpiador", "msg": "Modo seguro: 0 eliminados (solo propuesta)", "kind": "clean" }
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 20 hilos. Búsqueda FDA 30d: 1 inscripción.", "kind": ""},
+    {"agent": "analista", "msg": "1 inscripción FDA única (Mario, Tanda 1, 1 entrada). Otras: reenvío Secret Key, reserva Barber, alertas Google.", "kind": "insc"},
+    {"agent": "avisador", "msg": "Importantes: nueva inscripción FDA (Mario), reenvío link Secret Key por Judith, reserva confirmada La Trama Barber (30 dic), alerta seguridad Grok/Google.", "kind": "alert"},
+    {"agent": "detector", "msg": "~15 candidatos promo/spam: InfoJobs, Instagram, eDreams, Dropship, Meexy, Creative Fabrica, créditos (Creditio/Finmercado/Binixo), PlayUZU, DAZN, LinkedIn.", "kind": ""},
+    {"agent": "limpiador", "msg": "Modo seguro: 0 eliminados. Propuesta: archivar o spam los promos financieros y dating (Meexy, PlayUZU, etc.).", "kind": "clean"}
   ],
   "inscritos_fda": [
-    { "nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1" }
+    {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"}
   ]
 }
