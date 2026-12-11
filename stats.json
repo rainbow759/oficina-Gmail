@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-11T13:06:00+01:00",
+  "updated_at": "2026-12-11T14:06:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 25,
   "fda": 1,
-  "importantes": 5,
-  "spam_borrados": 28,
-  "spam_candidatos": 11,
+  "importantes": 6,
+  "spam_borrados": 35,
+  "spam_candidatos": 7,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 25 hilos en inbox", "kind": ""},
-    {"agent": "analista", "msg": "1 inscripción FDA (Mario · Formspree Tanda 1)", "kind": "insc"},
-    {"agent": "avisador", "msg": "Importantes: inscripción FDA Mario, reserva Booksy 30 dic, emails Judith (Secret Key), alertas Vercel/Google seguridad", "kind": "alert"},
-    {"agent": "detector", "msg": "11 candidatos a promo/spam (El Corte Inglés, OKX, préstamo Binixo, Grok autos, Formspree welcome, Revolut)", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 11 (10 archivados + 1 a SPAM préstamo)", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 25 hilos en inbox + búsqueda Formspree/FDA", "kind": ""},
+    {"agent": "analista", "msg": "1 inscripción FDA (Mario · Formspree Tanda 1, 1 entrada)", "kind": "insc"},
+    {"agent": "avisador", "msg": "Importantes: inscripción FDA Mario, emails Judith (Secret Key + dashboard), alertas Vercel/Google/Santander seguridad, reserva Booksy 30 dic", "kind": "alert"},
+    {"agent": "detector", "msg": "7 candidatos a promo/spam (El Corte Inglés x2, Live Nation, Metricool, Hera, Lindy, Grok auto)", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 7 (todos archivados, quitados de INBOX)", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"}
