@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-11T22:05:00+01:00",
+  "updated_at": "2026-12-11T23:04:32+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 25,
   "fda": 1,
-  "importantes": 16,
-  "spam_borrados": 80,
+  "importantes": 18,
+  "spam_borrados": 82,
   "spam_candidatos": 2,
   "feed": [
     {"agent": "lector", "msg": "Leídos últimos 2 días: 25 hilos en inbox + 1 Formspree/FDA", "kind": ""},
     {"agent": "analista", "msg": "1 inscripción FDA (Mario · mariolo759@gmail.com · Tanda 1, 1 entrada, tel 634805001, IG mariolo)", "kind": "insc"},
     {"agent": "avisador", "msg": "Importantes: inscripción FDA Mario, emails Judith (Secret Key + link oficina), alertas Vercel códigos (2), alertas Google (Grok acceso, GitHub, Stripe, recovery, login), reserva Booksy 30 dic, Formspree verify, Instagram protección avanzada, Apple iCloud lleno + suscripciones, ACY Securities daily, Revolut T&C", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos a promo (Creative Fabrica free picks, Dropship)", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (Creative Fabrica y Dropship quitando INBOX)", "kind": "clean"}
+    {"agent": "detector", "msg": "2 candidatos a promo (Fotocasa dúplex, LinkedIn reaction)", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (Fotocasa y LinkedIn quitando INBOX)", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"}
