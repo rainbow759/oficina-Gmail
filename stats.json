@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-11T20:10:00+01:00",
+  "updated_at": "2026-12-11T21:03:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 25,
+  "leidos": 22,
   "fda": 1,
-  "importantes": 12,
-  "spam_borrados": 77,
-  "spam_candidatos": 6,
+  "importantes": 15,
+  "spam_borrados": 78,
+  "spam_candidatos": 1,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 25 hilos en inbox + 1 Formspree/FDA", "kind": ""},
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 22 hilos en inbox + 1 Formspree/FDA", "kind": ""},
     {"agent": "analista", "msg": "1 inscripción FDA (Mario · mariolo759@gmail.com · Tanda 1, 1 entrada)", "kind": "insc"},
-    {"agent": "avisador", "msg": "Importantes: inscripción FDA Mario, emails Judith (Secret Key), alertas Vercel códigos (2), alertas Google (Grok acceso, GitHub, Stripe, recovery, login), reserva Booksy 30 dic, Formspree verify, Instagram protección avanzada, Santander clave actualizada, Apple iCloud lleno + suscripciones, ACY Securities daily, Revolut T&C", "kind": "alert"},
-    {"agent": "detector", "msg": "6 candidatos a promo/spam (binixo transferencia scam, InfoJobs, Glovo, LinkedIn x2, finmercado préstamo scam)", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 6 (todos quitando INBOX; 2 scams también a SPAM)", "kind": "clean"}
+    {"agent": "avisador", "msg": "Importantes: inscripción FDA Mario, emails Judith (Secret Key + link), alertas Vercel códigos (2), alertas Google (Grok acceso, GitHub, Stripe, recovery, login), reserva Booksy 30 dic, Formspree verify, Instagram protección avanzada, Apple iCloud lleno + suscripciones, ACY Securities daily, Revolut T&C", "kind": "alert"},
+    {"agent": "detector", "msg": "1 candidato a promo (Chess.com streak)", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (Chess.com quitando INBOX)", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"}
