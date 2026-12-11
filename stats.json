@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-11T17:10:00+01:00",
+  "updated_at": "2026-12-11T18:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 25,
   "fda": 1,
-  "importantes": 12,
-  "spam_borrados": 58,
-  "spam_candidatos": 8,
+  "importantes": 14,
+  "spam_borrados": 65,
+  "spam_candidatos": 7,
   "feed": [
     {"agent": "lector", "msg": "Leídos últimos 2 días: 25 hilos en inbox + 1 Formspree/FDA", "kind": ""},
     {"agent": "analista", "msg": "1 inscripción FDA (Mario · mariolo759@gmail.com · Tanda 1, 1 entrada)", "kind": "insc"},
-    {"agent": "avisador", "msg": "Importantes: inscripción FDA Mario, emails Judith (Secret Key + dashboard), alerta Vercel código, alertas Google (Grok acceso, Stripe, recovery), reserva Booksy 30 dic, Formspree verify email, Instagram protección avanzada, Apple suscripciones", "kind": "alert"},
-    {"agent": "detector", "msg": "8 candidatos a promo/spam (DAZN, binixo préstamo, El Corte Inglés, InfoJobs, Oaseeds, Grok auto, Revolut encuesta, Formspree marketing)", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 8 (7 archivados quitando INBOX; binixo también a SPAM)", "kind": "clean"}
+    {"agent": "avisador", "msg": "Importantes: inscripción FDA Mario, emails Judith (Secret Key + dashboard), alertas Vercel códigos (2), alertas Google (Grok acceso, GitHub, Stripe, recovery), reserva Booksy 30 dic, Formspree verify, Instagram protección avanzada, Santander clave actualizada, Apple iCloud lleno + suscripciones, ACY Securities daily", "kind": "alert"},
+    {"agent": "detector", "msg": "7 candidatos a promo/spam (SpinsCastle casino, Liruch dating x2, Spinwinners casino, Creative Fabrica, Grok news/status)", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 7 (todos quitando INBOX; casinos y dating también a SPAM)", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"}
