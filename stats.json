@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-11T10:15:00+01:00",
+  "updated_at": "2026-12-11T10:19:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 20,
+  "leidos": 25,
   "fda": 1,
-  "importantes": 3,
-  "spam_borrados": 17,
-  "spam_candidatos": 17,
+  "importantes": 5,
+  "spam_borrados": 13,
+  "spam_candidatos": 13,
   "feed": [
-    {"agent": "lector", "msg": "Revisados correos recientes en inbox", "kind": ""},
-    {"agent": "analista", "msg": "1 inscripción FDA protegida (Mario)", "kind": "insc"},
-    {"agent": "avisador", "msg": "Importantes intactos: FDA, reserva Barber, reenvío Secret Key", "kind": "alert"},
-    {"agent": "detector", "msg": "17 ruido: promos, dating, préstamos, newsletters", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados 9 (InfoJobs, eDreams, Dropship, LinkedIn, Corte Inglés, DAZN, Artlist). Spam 8 (Meexy, PlayUZU, Creditio, Finmercado, Binixo)", "kind": "clean"}
+    {"agent": "lector", "msg": "Revisados 25 correos en inbox (newer_than:2d) + búsqueda FDA/Formspree", "kind": ""},
+    {"agent": "analista", "msg": "1 inscripción FDA protegida (Mario, Tanda 1). Protegidos: Vercel, Google seguridad, Booksy, reenvío Judith, Formspree setup, ACY, iCloud", "kind": "insc"},
+    {"agent": "avisador", "msg": "Ver: nueva inscripción Secret Key/FDA (Mario), códigos Vercel (posible login), reserva Barber 30-dic, reenvío de Judith con link Secret Key, alertas Google", "kind": "alert"},
+    {"agent": "detector", "msg": "13 ruido claro: TikTok, Instagram, Creative Fabrica, Kahoot, LinkedIn, Make, InfoJobs, Oaseeds, Grok News + casinos/préstamos (PlayUZU, Piñata, Finmercado, Binixo)", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados 13 (quitado INBOX). 4 marcados SPAM (casinos y préstamos engañosos)", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"}
