@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-11T12:10:00+01:00",
+  "updated_at": "2026-12-11T09:44:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 25,
+  "leidos": 30,
   "fda": 1,
-  "importantes": 10,
-  "spam_borrados": 7,
-  "spam_candidatos": 7,
+  "importantes": 3,
+  "spam_borrados": 17,
+  "spam_candidatos": 18,
   "feed": [
-    {"agent": "lector", "msg": "Revisados 25 correos en inbox (newer_than:2d) + 1 Formspree/FDA", "kind": ""},
-    {"agent": "analista", "msg": "1 inscripción FDA protegida (Mario, Tanda 1, email propio, tel 634805001). Protegidos: códigos Vercel (2), alertas Google seguridad (3), reserva Booksy 30-dic 16:00, reenvío Judith Secret Key, Formspree setup, ACY statement, iCloud lleno, self PDFs", "kind": "insc"},
-    {"agent": "avisador", "msg": "Ver: nueva inscripción Secret Key/FDA de Mario (Tanda 1, 1 entrada), códigos de seguridad Vercel (login 722264 y deployment 847832), reserva barbería 30 dic 16:00 La Trama, reenvío de Judith con link Secret Key, alertas Google (acceso Grok, GitHub, Stripe), iCloud lleno", "kind": "alert"},
-    {"agent": "detector", "msg": "7 ruido claro: Indeed jobs, OneCasino, Spinwinera, Ofertas Navidad, préstamos (3: preaprobado, Finmercado, Binixo)", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados 7 (quitado INBOX). 5 marcados SPAM (casino OneCasino/Spinwinera y préstamos)", "kind": "clean"}
+    { "agent": "lector", "msg": "Leídos últimos 2 días: 30 hilos", "kind": "" },
+    { "agent": "analista", "msg": "1 inscripción FDA (Mario · Formspree)", "kind": "insc" },
+    { "agent": "avisador", "msg": "Importantes: inscripción FDA, reserva Barber, reenvío Secret Key", "kind": "alert" },
+    { "agent": "detector", "msg": "18 candidatos a promo/spam", "kind": "" },
+    { "agent": "limpiador", "msg": "Archivados/spam: 17 limpiados", "kind": "clean" }
   ],
   "inscritos_fda": [
-    {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"}
+    { "nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1" }
   ]
 }
