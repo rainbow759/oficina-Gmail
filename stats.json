@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-11T10:19:00+01:00",
+  "updated_at": "2026-12-11T11:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 25,
+  "leidos": 20,
   "fda": 1,
-  "importantes": 5,
-  "spam_borrados": 13,
-  "spam_candidatos": 13,
+  "importantes": 8,
+  "spam_borrados": 5,
+  "spam_candidatos": 5,
   "feed": [
-    {"agent": "lector", "msg": "Revisados 25 correos en inbox (newer_than:2d) + búsqueda FDA/Formspree", "kind": ""},
-    {"agent": "analista", "msg": "1 inscripción FDA protegida (Mario, Tanda 1). Protegidos: Vercel, Google seguridad, Booksy, reenvío Judith, Formspree setup, ACY, iCloud", "kind": "insc"},
-    {"agent": "avisador", "msg": "Ver: nueva inscripción Secret Key/FDA (Mario), códigos Vercel (posible login), reserva Barber 30-dic, reenvío de Judith con link Secret Key, alertas Google", "kind": "alert"},
-    {"agent": "detector", "msg": "13 ruido claro: TikTok, Instagram, Creative Fabrica, Kahoot, LinkedIn, Make, InfoJobs, Oaseeds, Grok News + casinos/préstamos (PlayUZU, Piñata, Finmercado, Binixo)", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados 13 (quitado INBOX). 4 marcados SPAM (casinos y préstamos engañosos)", "kind": "clean"}
+    {"agent": "lector", "msg": "Revisados 20 correos en inbox (newer_than:2d) + 1 Formspree/FDA", "kind": ""},
+    {"agent": "analista", "msg": "1 inscripción FDA protegida (Mario, Tanda 1, email propio). Protegidos: códigos Vercel (2), alertas Google seguridad (2), reserva Booksy 30-dic, reenvío Judith Secret Key, Formspree setup, ACY statement, iCloud", "kind": "insc"},
+    {"agent": "avisador", "msg": "Ver: nueva inscripción Secret Key/FDA de Mario (Tanda 1), códigos de seguridad Vercel (login y deployment), reserva barbería 30 dic 16:00, reenvío de Judith con link Secret Key, alertas Google (acceso Grok y Stripe)", "kind": "alert"},
+    {"agent": "detector", "msg": "5 ruido claro: InfoJobs alertas empleo, Zara Gift Guide, Binixo préstamos (2), Locowin casino free spins", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados 5 (quitado INBOX). 3 marcados SPAM (préstamos Binixo y casino Locowin)", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"}
