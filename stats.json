@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-11T11:05:00+01:00",
+  "updated_at": "2026-12-11T12:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 20,
+  "leidos": 25,
   "fda": 1,
-  "importantes": 8,
-  "spam_borrados": 5,
-  "spam_candidatos": 5,
+  "importantes": 10,
+  "spam_borrados": 7,
+  "spam_candidatos": 7,
   "feed": [
-    {"agent": "lector", "msg": "Revisados 20 correos en inbox (newer_than:2d) + 1 Formspree/FDA", "kind": ""},
-    {"agent": "analista", "msg": "1 inscripción FDA protegida (Mario, Tanda 1, email propio). Protegidos: códigos Vercel (2), alertas Google seguridad (2), reserva Booksy 30-dic, reenvío Judith Secret Key, Formspree setup, ACY statement, iCloud", "kind": "insc"},
-    {"agent": "avisador", "msg": "Ver: nueva inscripción Secret Key/FDA de Mario (Tanda 1), códigos de seguridad Vercel (login y deployment), reserva barbería 30 dic 16:00, reenvío de Judith con link Secret Key, alertas Google (acceso Grok y Stripe)", "kind": "alert"},
-    {"agent": "detector", "msg": "5 ruido claro: InfoJobs alertas empleo, Zara Gift Guide, Binixo préstamos (2), Locowin casino free spins", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados 5 (quitado INBOX). 3 marcados SPAM (préstamos Binixo y casino Locowin)", "kind": "clean"}
+    {"agent": "lector", "msg": "Revisados 25 correos en inbox (newer_than:2d) + 1 Formspree/FDA", "kind": ""},
+    {"agent": "analista", "msg": "1 inscripción FDA protegida (Mario, Tanda 1, email propio, tel 634805001). Protegidos: códigos Vercel (2), alertas Google seguridad (3), reserva Booksy 30-dic 16:00, reenvío Judith Secret Key, Formspree setup, ACY statement, iCloud lleno, self PDFs", "kind": "insc"},
+    {"agent": "avisador", "msg": "Ver: nueva inscripción Secret Key/FDA de Mario (Tanda 1, 1 entrada), códigos de seguridad Vercel (login 722264 y deployment 847832), reserva barbería 30 dic 16:00 La Trama, reenvío de Judith con link Secret Key, alertas Google (acceso Grok, GitHub, Stripe), iCloud lleno", "kind": "alert"},
+    {"agent": "detector", "msg": "7 ruido claro: Indeed jobs, OneCasino, Spinwinera, Ofertas Navidad, préstamos (3: preaprobado, Finmercado, Binixo)", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados 7 (quitado INBOX). 5 marcados SPAM (casino OneCasino/Spinwinera y préstamos)", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"}
