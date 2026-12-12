@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-12T12:10:00+01:00",
+  "updated_at": "2026-12-12T13:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 21,
+  "leidos": 23,
   "fda": 1,
-  "importantes": 9,
-  "spam_borrados": 107,
-  "spam_candidatos": 12,
+  "importantes": 12,
+  "spam_borrados": 113,
+  "spam_candidatos": 6,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 21 hilos en inbox + 1 Formspree/FDA (self Mario Tanda 1)", "kind": ""},
-    {"agent": "analista", "msg": "1 inscripción FDA (Mario · mariolo759@gmail.com · Tanda 1, 1 entrada). Protegidos: personal Judith (link Secret Key), alertas seguridad Google (varias) + Vercel (código), ACY daily confirmation, Revolut terms update, Bitpanda acción requerida datos (cuenta, no tocado), Formspree.", "kind": "insc"},
-    {"agent": "avisador", "msg": "Importantes protegidos: inscripción FDA Mario (Secret Key / Tanda 1), email Judith (Fwd m con link secret-key-pink), alertas Vercel código seguridad, alertas Google (GitHub share, recovery, Grok access), Bitpanda confirma datos antes 23 feb, ACY trading statement, Revolut T&C.", "kind": "alert"},
-    {"agent": "detector", "msg": "12 candidatos a ruido claro: 2 El Corte Inglés promo, Indeed job alert, yaencontre alertas inmuebles, 8 notificaciones Grok sistema (reportes de pasadas anteriores).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 12 (promos + job/inmobiliario + notifs Grok archivados quitando INBOX). Acumulado ~107", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 23 hilos en inbox + 1 Formspree/FDA (self Mario Tanda 1)", "kind": ""},
+    {"agent": "analista", "msg": "1 inscripción FDA (Mario · mariolo759@gmail.com · Tanda 1, 1 entrada). Protegidos: personal Judith (2), self, alertas seguridad Google (4) + Vercel (2 códigos), ACY daily (2), Revolut T&C, Bitpanda acción datos, Booksy reserva, Formspree verify + FDA.", "kind": "insc"},
+    {"agent": "avisador", "msg": "Importantes protegidos: inscripción FDA Mario (Secret Key / Tanda 1), emails Judith (link Secret Key), alertas Vercel código seguridad, alertas Google (GitHub/Stripe share, recovery, Grok access), Bitpanda confirma datos antes 23 feb, ACY trading statements, Revolut T&C, Booksy reserva confirmada 30 dic.", "kind": "alert"},
+    {"agent": "detector", "msg": "6 candidatos a ruido claro: 2 El Corte Inglés promo, 1 eDreams viaje promo, 3 notificaciones Grok sistema (reportes de pasadas anteriores).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 6 (promos El Corte/eDreams + notifs Grok archivados quitando INBOX). Acumulado ~113", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"}
