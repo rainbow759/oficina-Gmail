@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-12T10:05:00+01:00",
+  "updated_at": "2026-12-12T11:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 20,
+  "leidos": 21,
   "fda": 1,
-  "importantes": 13,
-  "spam_borrados": 92,
-  "spam_candidatos": 1,
+  "importantes": 12,
+  "spam_borrados": 95,
+  "spam_candidatos": 3,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 20 hilos en inbox + 1 Formspree/FDA (self Mario)", "kind": ""},
-    {"agent": "analista", "msg": "1 inscripción FDA (Mario · mariolo759@gmail.com · Tanda 1, 1 entrada). Protegidos: personal Judith (2, links Secret Key), reserva Booksy confirmada (La Trama, 30 dic 16:00), alertas seguridad Google (2) + Vercel (código), ACY daily, iCloud lleno, Revolut terms, Bitpanda confirmación datos (dudoso, no tocado), Formspree verify. Notificaciones Grok sistema (~6).", "kind": "insc"},
-    {"agent": "avisador", "msg": "Importantes protegidos: inscripción FDA Mario (Secret Key / Tanda 1), emails Judith (links secret-key-pink.vercel.app y oficina-agentes), reserva Booksy confirmada 30 dic 16:00 La Trama Barber, alertas Vercel código seguridad, alertas Google (GitHub share, recovery account), iCloud almacenamiento lleno, Bitpanda acción requerida datos.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato a ruido claro: InfoJobs alertas empleo Lugo (newsletter).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (InfoJobs). Acumulado ~92", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 21 hilos en inbox + 1 Formspree/FDA (self Mario)", "kind": ""},
+    {"agent": "analista", "msg": "1 inscripción FDA (Mario · mariolo759@gmail.com · Tanda 1, 1 entrada). Protegidos: personal Judith (2, links Secret Key), alertas seguridad Google (2) + Vercel (código), ACY daily, Revolut terms, Bitpanda confirmación datos (dudoso, no tocado), Formspree. Notificaciones Grok sistema (~6).", "kind": "insc"},
+    {"agent": "avisador", "msg": "Importantes protegidos: inscripción FDA Mario (Secret Key / Tanda 1), emails Judith (links secret-key-pink.vercel.app y oficina-agentes), alertas Vercel código seguridad, alertas Google (GitHub share, recovery account), Bitpanda acción requerida datos.", "kind": "alert"},
+    {"agent": "detector", "msg": "3 candidatos a ruido claro: InfoJobs alertas empleo A Coruña, Zara newsletter novedades, Piñata Casino oferta giros.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 (InfoJobs + Zara archivados, Casino a SPAM). Acumulado ~95", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"}
