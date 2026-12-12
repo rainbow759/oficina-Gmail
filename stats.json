@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-12T14:35:00+01:00",
+  "updated_at": "2026-12-12T15:06:33+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 19,
+  "leidos": 20,
   "fda": 2,
-  "importantes": 17,
-  "spam_borrados": 114,
-  "spam_candidatos": 0,
+  "importantes": 16,
+  "spam_borrados": 115,
+  "spam_candidatos": 1,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 19 hilos en inbox. Formspree/FDA: 2 (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
-    {"agent": "analista", "msg": "2 inscripciones FDA protegidas: Mario (1 entrada Tanda 1) y Paula Beltran Maquez (paulabelmaq@gmail.com, 3 entradas, Tanda 1, 180€). Protegidos: personal Judith (2), self, alertas seguridad Google (4) + Vercel (2 códigos), ACY daily (2), Revolut T&C, Bitpanda acción datos, Booksy reserva, Formspree verify + FDAs, iCloud storage alert. No ruido claro.", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 20 hilos en inbox. Formspree/FDA: 2 (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
+    {"agent": "analista", "msg": "2 inscripciones FDA protegidas: Mario (1 entrada Tanda 1) y Paula Beltran Maquez (paulabelmaq@gmail.com, 3 entradas, Tanda 1, 180€). Protegidos: personal Judith (2), self, alertas seguridad Google (4) + Vercel (2 códigos), ACY daily (2), Revolut T&C, Bitpanda acción datos, Booksy reserva, Formspree verify + FDAs, iCloud storage alert, Grok notificaciones sistema. Ruido: Domino's promo.", "kind": "insc"},
     {"agent": "avisador", "msg": "NUEVA inscripción FDA/Secret Key: Paula Beltran Maquez (paulabelmaq@gmail.com, tel 699346350, IG @paulaabeltrann_, 3 entradas Tanda 1, 180€, compromiso aceptado). Otros protegidos: Booksy reserva 30 dic, alertas Vercel/Google seguridad, Bitpanda confirma datos antes 23 feb, emails Judith, ACY statements, Revolut T&C, iCloud lleno.", "kind": "alert"},
-    {"agent": "detector", "msg": "0 candidatos a ruido claro (promo/newsletter/marketing/dating/casino/ofertas genéricas). Todos los recientes son protegidos o notificaciones de cuenta/seguridad/sistema.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 0 en esta pasada. Acumulado ~114. Nada tocado por no ser ruido claro.", "kind": "clean"}
+    {"agent": "detector", "msg": "1 candidato a ruido claro: Domino's Pizza promo 50% descuento (message_id 1a26a926ad7f2df6).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 en esta pasada (Domino's archivado quitando INBOX). Acumulado ~115.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
