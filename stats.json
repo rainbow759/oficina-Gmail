@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-12T16:10:00+01:00",
+  "updated_at": "2026-12-12T17:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 20,
+  "leidos": 22,
   "fda": 2,
-  "importantes": 18,
-  "spam_borrados": 117,
-  "spam_candidatos": 2,
+  "importantes": 16,
+  "spam_borrados": 120,
+  "spam_candidatos": 3,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 20 hilos en inbox. Formspree/FDA: 2 (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
-    {"agent": "analista", "msg": "2 inscripciones FDA protegidas: Mario (1 entrada Tanda 1) y Paula Beltran Maquez (paulabelmaq@gmail.com, 3 entradas, Tanda 1, 180€). Protegidos: personal Judith, self, alertas seguridad Google (4) + Vercel (2 códigos), ACY daily (2), Revolut T&C, Bitpanda acción datos, Booksy reserva, Formspree verify + FDAs, Grok notificaciones sistema. Ruido: binixo.es promo financiera + Substack newsletter.", "kind": "insc"},
-    {"agent": "avisador", "msg": "Inscripciones FDA/Secret Key protegidas: Mario y Paula Beltran Maquez (paulabelmaq@gmail.com, tel 699346350, IG @paulaabeltrann_, 3 entradas Tanda 1, 180€). Otros: Booksy reserva 30 dic, alertas Vercel/Google seguridad, Bitpanda confirma datos antes 23 feb, emails Judith, ACY statements, Revolut T&C.", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos a ruido claro: binixo.es 'Documento financiero clave' (1a26abf346f66c1e) y Substack Weekender (1a26abe55aca22bf).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 en esta pasada (binixo.es y Substack archivados quitando INBOX). Acumulado ~117.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 22 hilos en inbox. Formspree/FDA: 2 (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
+    {"agent": "analista", "msg": "2 inscripciones FDA protegidas: Mario (1 entrada Tanda 1) y Paula Beltran Maquez (paulabelmaq@gmail.com, 3 entradas, Tanda 1, 180€). Protegidos: personal Judith (2), self, alertas seguridad Google (3) + Vercel (2 códigos), ACY daily (2), Revolut T&C, Bitpanda acción datos, Booksy reserva, Formspree FDAs, Grok notificaciones sistema. Ruido: Formspree marketing, Creditio préstamo, InfoJobs ofertas.", "kind": "insc"},
+    {"agent": "avisador", "msg": "Inscripciones FDA/Secret Key protegidas: Mario y Paula Beltran Maquez (paulabelmaq@gmail.com, tel 699346350, IG @paulaabeltrann_, 3 entradas Tanda 1, 180€). Otros importantes: Booksy reserva confirmada 30 dic 16:00, alertas Vercel/Google seguridad, Bitpanda confirma datos antes 23 feb, emails de Judith, ACY statements, Revolut actualización T&C.", "kind": "alert"},
+    {"agent": "detector", "msg": "3 candidatos a ruido claro: Formspree promo (1a26ae2f955aa203), Creditio 'cuánto necesitas' (1a26ae18094258d5), InfoJobs ofertas (1a26addfc90170b6).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 en esta pasada (Formspree marketing y InfoJobs archivados quitando INBOX; Creditio a SPAM). Acumulado ~120.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
