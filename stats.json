@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-12T15:06:33+01:00",
+  "updated_at": "2026-12-12T16:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 20,
   "fda": 2,
-  "importantes": 16,
-  "spam_borrados": 115,
-  "spam_candidatos": 1,
+  "importantes": 18,
+  "spam_borrados": 117,
+  "spam_candidatos": 2,
   "feed": [
     {"agent": "lector", "msg": "Leídos últimos 2 días: 20 hilos en inbox. Formspree/FDA: 2 (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
-    {"agent": "analista", "msg": "2 inscripciones FDA protegidas: Mario (1 entrada Tanda 1) y Paula Beltran Maquez (paulabelmaq@gmail.com, 3 entradas, Tanda 1, 180€). Protegidos: personal Judith (2), self, alertas seguridad Google (4) + Vercel (2 códigos), ACY daily (2), Revolut T&C, Bitpanda acción datos, Booksy reserva, Formspree verify + FDAs, iCloud storage alert, Grok notificaciones sistema. Ruido: Domino's promo.", "kind": "insc"},
-    {"agent": "avisador", "msg": "NUEVA inscripción FDA/Secret Key: Paula Beltran Maquez (paulabelmaq@gmail.com, tel 699346350, IG @paulaabeltrann_, 3 entradas Tanda 1, 180€, compromiso aceptado). Otros protegidos: Booksy reserva 30 dic, alertas Vercel/Google seguridad, Bitpanda confirma datos antes 23 feb, emails Judith, ACY statements, Revolut T&C, iCloud lleno.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato a ruido claro: Domino's Pizza promo 50% descuento (message_id 1a26a926ad7f2df6).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 en esta pasada (Domino's archivado quitando INBOX). Acumulado ~115.", "kind": "clean"}
+    {"agent": "analista", "msg": "2 inscripciones FDA protegidas: Mario (1 entrada Tanda 1) y Paula Beltran Maquez (paulabelmaq@gmail.com, 3 entradas, Tanda 1, 180€). Protegidos: personal Judith, self, alertas seguridad Google (4) + Vercel (2 códigos), ACY daily (2), Revolut T&C, Bitpanda acción datos, Booksy reserva, Formspree verify + FDAs, Grok notificaciones sistema. Ruido: binixo.es promo financiera + Substack newsletter.", "kind": "insc"},
+    {"agent": "avisador", "msg": "Inscripciones FDA/Secret Key protegidas: Mario y Paula Beltran Maquez (paulabelmaq@gmail.com, tel 699346350, IG @paulaabeltrann_, 3 entradas Tanda 1, 180€). Otros: Booksy reserva 30 dic, alertas Vercel/Google seguridad, Bitpanda confirma datos antes 23 feb, emails Judith, ACY statements, Revolut T&C.", "kind": "alert"},
+    {"agent": "detector", "msg": "2 candidatos a ruido claro: binixo.es 'Documento financiero clave' (1a26abf346f66c1e) y Substack Weekender (1a26abe55aca22bf).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 en esta pasada (binixo.es y Substack archivados quitando INBOX). Acumulado ~117.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
