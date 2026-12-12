@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-12T18:05:00+01:00",
+  "updated_at": "2026-12-12T19:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 23,
+  "leidos": 22,
   "fda": 2,
-  "importantes": 15,
-  "spam_borrados": 123,
-  "spam_candidatos": 3,
+  "importantes": 16,
+  "spam_borrados": 125,
+  "spam_candidatos": 2,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 23 hilos en inbox. Formspree/FDA: 2 (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
-    {"agent": "analista", "msg": "2 inscripciones FDA protegidas: Mario (1 entrada Tanda 1) y Paula Beltran Maquez (paulabelmaq@gmail.com, 3 entradas, Tanda 1, 180€). Protegidos: personal Judith (2), self, alertas seguridad Google (3) + Vercel (2 códigos), ACY daily (2), Revolut T&C, Bitpanda acción datos, Booksy reserva, Formspree FDAs, Grok notificaciones sistema. Ruido claro: Tissot newsletter, Spinwinera casino bono, Fintonic financiación promo.", "kind": "insc"},
-    {"agent": "avisador", "msg": "Inscripciones FDA/Secret Key protegidas: Mario y Paula Beltran Maquez (paulabelmaq@gmail.com, tel 699346350, IG @paulaabeltrann_, 3 entradas Tanda 1, 180€). Otros importantes: Booksy reserva confirmada 30 dic 16:00, alertas Vercel/Google seguridad, Bitpanda confirma datos antes 23 feb, emails de Judith, ACY statements, Revolut actualización T&C.", "kind": "alert"},
-    {"agent": "detector", "msg": "3 candidatos a ruido claro: Tissot ¿Retomamos el contacto? (1a26b3450e195906), Spinwinera Bono 200€ (1a26b33460bbbe2d), Fintonic financiación (1a26b32dd64941ad).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 en esta pasada (Tissot y Fintonic archivados quitando INBOX; Spinwinera a SPAM). Acumulado ~123.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 22 hilos en inbox. Formspree/FDA: 2 (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
+    {"agent": "analista", "msg": "2 inscripciones FDA protegidas: Mario (1 entrada Tanda 1) y Paula Beltran Maquez (paulabelmaq@gmail.com, 3 entradas, Tanda 1, 180€). Protegidos: personal Judith (2), self, alertas seguridad Google (3) + Vercel (2 códigos), ACY daily (2), Revolut T&C, Bitpanda acción datos antes 23 feb, Formspree FDAs, Grok notificaciones sistema. Ruido claro: Transferencia dinero binixo.es (scam), Top Casinos España bienvenida.", "kind": "insc"},
+    {"agent": "avisador", "msg": "Inscripciones FDA/Secret Key protegidas: Mario y Paula Beltran Maquez (paulabelmaq@gmail.com, tel 699346350, IG @paulaabeltrann_, 3 entradas Tanda 1, 180€). Otros importantes: alertas Vercel/Google seguridad, Bitpanda confirma datos antes 23 feb, emails de Judith, ACY statements, Revolut actualización T&C.", "kind": "alert"},
+    {"agent": "detector", "msg": "2 candidatos a ruido claro: Transferencia de dinero creada offers@binixo.es (1a26b51b09970f28), Top Casinos España oferta bienvenida (1a26b3702a78f290).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 en esta pasada (ambos a SPAM quitando INBOX: binixo.es scam transferencia y casino Top Casinos). Acumulado ~125.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
