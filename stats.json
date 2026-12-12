@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-12T21:03:00+01:00",
+  "updated_at": "2026-12-12T22:03:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 25,
+  "leidos": 19,
   "fda": 2,
-  "importantes": 12,
-  "spam_borrados": 136,
-  "spam_candidatos": 10,
+  "importantes": 10,
+  "spam_borrados": 138,
+  "spam_candidatos": 2,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 25 hilos en inbox. Formspree/FDA: 2 (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
-    {"agent": "analista", "msg": "2 inscripciones FDA protegidas: Mario (1 entrada Tanda 1) y Paula Beltran Maquez (paulabelmaq@gmail.com, 3 entradas, Tanda 1, 180€). Protegidos: personal Judith (2), self, alertas seguridad Google (3) + Vercel (2 códigos), ACY daily (2), Revolut T&C, Santander ticket ATM, Bitpanda acción requerida, Formspree FDAs. Ruido claro: LinkedIn, Chess.com, notificaciones Grok sistema.", "kind": "insc"},
-    {"agent": "avisador", "msg": "Inscripciones FDA/Secret Key protegidas: Mario y Paula Beltran Maquez (paulabelmaq@gmail.com, tel 699346350, IG @paulaabeltrann_, 3 entradas Tanda 1, 180€). Otros importantes: ticket Santander ATM 20€, alertas Vercel/Google seguridad, emails de Judith, ACY statements, Revolut T&C, Bitpanda confirmar datos.", "kind": "alert"},
-    {"agent": "detector", "msg": "10 candidatos a ruido claro: LinkedIn profile view, Chess.com streak, 8 notificaciones Grok de oficina (noreply@x.ai).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 10 en esta pasada (LinkedIn, Chess.com, Grok reports, quitado INBOX). Acumulado ~136.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 19 hilos en inbox. Formspree/FDA: 2 (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
+    {"agent": "analista", "msg": "2 inscripciones FDA protegidas: Mario (1 entrada Tanda 1) y Paula Beltran Maquez (paulabelmaq@gmail.com, 3 entradas, Tanda 1, 180€). Protegidos: personal Judith (2), self, alertas seguridad Google (3) + Vercel (2 códigos), ACY daily (2), Revolut T&C, Santander ticket ATM, Bitpanda acción requerida, Formspree FDAs. Ruido claro: Dropship promo, Creative Fabrica free picks.", "kind": "insc"},
+    {"agent": "avisador", "msg": "Inscripciones FDA/Secret Key protegidas: Mario y Paula Beltran Maquez (paulabelmaq@gmail.com, tel 699346350, IG @paulaabeltrann_, 3 entradas Tanda 1, 180€). Otros importantes: ticket Santander ATM, alertas Vercel/Google seguridad, emails de Judith, ACY statements, Revolut T&C, Bitpanda confirmar datos.", "kind": "alert"},
+    {"agent": "detector", "msg": "2 candidatos a ruido claro: Dropship (Stop wasting weeks), Creative Fabrica (Today's free picks).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 en esta pasada (Dropship y Creative Fabrica, quitado INBOX). Acumulado ~138.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
