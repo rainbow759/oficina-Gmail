@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-12T05:03:00+01:00",
+  "updated_at": "2026-12-12T06:04:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 21,
+  "leidos": 24,
   "fda": 1,
-  "importantes": 16,
+  "importantes": 18,
   "spam_borrados": 91,
   "spam_candidatos": 0,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 21 hilos en inbox + 1 Formspree/FDA", "kind": ""},
-    {"agent": "analista", "msg": "1 inscripción FDA (Mario · mariolo759@gmail.com · Tanda 1, 1 entrada, tel 634805001, IG mariolo). Resto: personal Judith (2), self con PDFs, alertas seguridad Google (4) + Vercel (2), reserva Booksy 30 dic, suscripciones Apple/Instagram, ACY daily (2), Revolut T&C, Santander clave, iCloud lleno, Formspree verify. Notificaciones Grok sistema.", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 24 hilos en inbox + 1 Formspree/FDA", "kind": ""},
+    {"agent": "analista", "msg": "1 inscripción FDA (Mario · mariolo759@gmail.com · Tanda 1, 1 entrada, tel 634805001, IG mariolo). Resto: personal Judith (2 links), self con PDFs, alertas seguridad Google (4) + Vercel (2), reserva Booksy 30 dic, suscripciones Apple/Instagram, ACY daily (2), Revolut T&C, Santander clave, iCloud lleno, Formspree verify. Notificaciones Grok sistema (4).", "kind": "insc"},
     {"agent": "avisador", "msg": "Importantes protegidos: inscripción FDA Mario (Secret Key), emails Judith (links oficina/Secret Key), alertas Vercel códigos (2), alertas Google (Grok acceso, GitHub, Stripe, recovery account), reserva Booksy 30 dic 16:00, iCloud almacenamiento lleno, Apple suscripciones + Instagram protección avanzada, ACY Securities daily, Revolut actualización T&C, Santander clave actualizada.", "kind": "alert"},
-    {"agent": "detector", "msg": "0 candidatos a ruido claro. Todos los hilos son protegidos (seguridad, personal, reserva, cuenta) o notificaciones de sistema.", "kind": ""},
+    {"agent": "detector", "msg": "0 candidatos a ruido claro. Todos los hilos son protegidos (seguridad, personal, reserva, cuenta, FDA) o notificaciones de sistema.", "kind": ""},
     {"agent": "limpiador", "msg": "Archivados/eliminados: 0. Ningún RUIDO claro detectado. Acumulado ~91", "kind": "clean"}
   ],
   "inscritos_fda": [
