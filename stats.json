@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-12T19:05:00+01:00",
+  "updated_at": "2026-12-12T20:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 22,
+  "leidos": 21,
   "fda": 2,
-  "importantes": 16,
-  "spam_borrados": 125,
-  "spam_candidatos": 2,
+  "importantes": 15,
+  "spam_borrados": 126,
+  "spam_candidatos": 1,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 22 hilos en inbox. Formspree/FDA: 2 (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
-    {"agent": "analista", "msg": "2 inscripciones FDA protegidas: Mario (1 entrada Tanda 1) y Paula Beltran Maquez (paulabelmaq@gmail.com, 3 entradas, Tanda 1, 180€). Protegidos: personal Judith (2), self, alertas seguridad Google (3) + Vercel (2 códigos), ACY daily (2), Revolut T&C, Bitpanda acción datos antes 23 feb, Formspree FDAs, Grok notificaciones sistema. Ruido claro: Transferencia dinero binixo.es (scam), Top Casinos España bienvenida.", "kind": "insc"},
-    {"agent": "avisador", "msg": "Inscripciones FDA/Secret Key protegidas: Mario y Paula Beltran Maquez (paulabelmaq@gmail.com, tel 699346350, IG @paulaabeltrann_, 3 entradas Tanda 1, 180€). Otros importantes: alertas Vercel/Google seguridad, Bitpanda confirma datos antes 23 feb, emails de Judith, ACY statements, Revolut actualización T&C.", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos a ruido claro: Transferencia de dinero creada offers@binixo.es (1a26b51b09970f28), Top Casinos España oferta bienvenida (1a26b3702a78f290).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 en esta pasada (ambos a SPAM quitando INBOX: binixo.es scam transferencia y casino Top Casinos). Acumulado ~125.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 21 hilos en inbox. Formspree/FDA: 2 (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
+    {"agent": "analista", "msg": "2 inscripciones FDA protegidas: Mario (1 entrada Tanda 1) y Paula Beltran Maquez (paulabelmaq@gmail.com, 3 entradas, Tanda 1, 180€). Protegidos: personal Judith (2), self, alertas seguridad Google (3) + Vercel (2 códigos), ACY daily (2), Revolut T&C, Formspree FDAs, Grok notificaciones sistema. Ruido claro: LinkedIn notificaciones.", "kind": "insc"},
+    {"agent": "avisador", "msg": "Inscripciones FDA/Secret Key protegidas: Mario y Paula Beltran Maquez (paulabelmaq@gmail.com, tel 699346350, IG @paulaabeltrann_, 3 entradas Tanda 1, 180€). Otros importantes: alertas Vercel/Google seguridad, emails de Judith, ACY statements, Revolut actualización T&C.", "kind": "alert"},
+    {"agent": "detector", "msg": "1 candidato a ruido claro: LinkedIn 'You appeared in 2 searches this week' (1a26b7e1d720fdc1).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 en esta pasada (LinkedIn notificaciones, quitado INBOX). Acumulado ~126.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
