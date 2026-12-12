@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-12T07:03:00+01:00",
+  "updated_at": "2026-12-12T08:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 21,
+  "leidos": 20,
   "fda": 1,
-  "importantes": 16,
+  "importantes": 12,
   "spam_borrados": 91,
   "spam_candidatos": 0,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 21 hilos en inbox + 1 Formspree/FDA", "kind": ""},
-    {"agent": "analista", "msg": "1 inscripción FDA (Mario · mariolo759@gmail.com · Tanda 1, 1 entrada, tel 634805001, IG mariolo). Resto: personal Judith (2 links), self con PDFs, alertas seguridad Google (4) + Vercel (1), suscripciones Apple/Instagram + protección avanzada, ACY daily (2), Revolut T&C, Santander clave, iCloud lleno, Formspree verify. Notificaciones Grok sistema (5).", "kind": "insc"},
-    {"agent": "avisador", "msg": "Importantes protegidos: inscripción FDA Mario (Secret Key), emails Judith (links oficina/Secret Key), alerta Vercel código, alertas Google (Grok acceso, GitHub, Stripe, recovery account), iCloud almacenamiento lleno, Apple suscripciones + Instagram protección avanzada, ACY Securities daily, Revolut actualización T&C, Santander clave actualizada.", "kind": "alert"},
-    {"agent": "detector", "msg": "0 candidatos a ruido claro. Todos los hilos son protegidos (seguridad, personal, cuenta, FDA) o notificaciones de sistema.", "kind": ""},
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 20 hilos en inbox + 1 Formspree/FDA", "kind": ""},
+    {"agent": "analista", "msg": "1 inscripción FDA (Mario · mariolo759@gmail.com · Tanda 1, 1 entrada). Protegidos: personal Judith (link Secret Key), reserva Booksy confirmada (La Trama, 30 dic), alertas seguridad Google (4) + Vercel (2 códigos), ACY daily, iCloud lleno, Apple suscripciones, self PDFs. Notificaciones Grok sistema (6).", "kind": "insc"},
+    {"agent": "avisador", "msg": "Importantes protegidos: inscripción FDA Mario (Secret Key / Tanda 1), email Judith (link secret-key-pink.vercel.app), reserva Booksy confirmada 30 dic 16:00 La Trama Barber, alertas Vercel códigos seguridad, alertas Google (acceso Grok, GitHub, Stripe, recovery), iCloud almacenamiento lleno.", "kind": "alert"},
+    {"agent": "detector", "msg": "0 candidatos a ruido claro. Todos los hilos son protegidos (seguridad, personal, reserva, FDA, financieros) o notificaciones de sistema Grok.", "kind": ""},
     {"agent": "limpiador", "msg": "Archivados/eliminados: 0. Ningún RUIDO claro detectado. Acumulado ~91", "kind": "clean"}
   ],
   "inscritos_fda": [
