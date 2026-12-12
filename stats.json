@@ -1,20 +1,21 @@
 {
-  "updated_at": "2026-12-12T14:10:00+01:00",
+  "updated_at": "2026-12-12T14:35:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 18,
-  "fda": 1,
-  "importantes": 16,
+  "leidos": 19,
+  "fda": 2,
+  "importantes": 17,
   "spam_borrados": 114,
-  "spam_candidatos": 1,
+  "spam_candidatos": 0,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 18 hilos en inbox + 1 Formspree/FDA (Mario Tanda 1)", "kind": ""},
-    {"agent": "analista", "msg": "1 inscripción FDA (Mario · mariolo759@gmail.com · Tanda 1, 1 entrada). Protegidos: personal Judith (2), self, alertas seguridad Google (4) + Vercel (2 códigos), ACY daily (2), Revolut T&C, Bitpanda acción datos, Booksy reserva, Formspree verify + FDA, iCloud storage alert.", "kind": "insc"},
-    {"agent": "avisador", "msg": "Importantes protegidos: inscripción FDA Mario (Secret Key / Tanda 1), emails Judith (links Secret Key), alertas Vercel códigos seguridad, alertas Google (GitHub/Stripe share, recovery, Grok access), Bitpanda confirma datos antes 23 feb, ACY trading statements, Revolut T&C, Booksy reserva confirmada 30 dic, iCloud almacenamiento lleno.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato a ruido claro: notificación Grok sistema de pasada anterior (Gmail: 6 archivados + FDA).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (notif Grok sistema archivado quitando INBOX). Acumulado ~114", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 19 hilos en inbox. Formspree/FDA: 2 (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
+    {"agent": "analista", "msg": "2 inscripciones FDA protegidas: Mario (1 entrada Tanda 1) y Paula Beltran Maquez (paulabelmaq@gmail.com, 3 entradas, Tanda 1, 180€). Protegidos: personal Judith (2), self, alertas seguridad Google (4) + Vercel (2 códigos), ACY daily (2), Revolut T&C, Bitpanda acción datos, Booksy reserva, Formspree verify + FDAs, iCloud storage alert. No ruido claro.", "kind": "insc"},
+    {"agent": "avisador", "msg": "NUEVA inscripción FDA/Secret Key: Paula Beltran Maquez (paulabelmaq@gmail.com, tel 699346350, IG @paulaabeltrann_, 3 entradas Tanda 1, 180€, compromiso aceptado). Otros protegidos: Booksy reserva 30 dic, alertas Vercel/Google seguridad, Bitpanda confirma datos antes 23 feb, emails Judith, ACY statements, Revolut T&C, iCloud lleno.", "kind": "alert"},
+    {"agent": "detector", "msg": "0 candidatos a ruido claro (promo/newsletter/marketing/dating/casino/ofertas genéricas). Todos los recientes son protegidos o notificaciones de cuenta/seguridad/sistema.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 0 en esta pasada. Acumulado ~114. Nada tocado por no ser ruido claro.", "kind": "clean"}
   ],
   "inscritos_fda": [
-    {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"}
+    {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
+    {"nombre": "Paula Beltran Maquez", "email": "paulabelmaq@gmail.com", "entradas": 3, "tanda": "Tanda 1"}
   ]
 }
