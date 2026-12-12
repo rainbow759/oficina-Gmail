@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-12T01:05:00+01:00",
+  "updated_at": "2026-12-12T02:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 22,
+  "leidos": 21,
   "fda": 1,
-  "importantes": 20,
-  "spam_borrados": 90,
-  "spam_candidatos": 2,
+  "importantes": 18,
+  "spam_borrados": 91,
+  "spam_candidatos": 1,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 22 hilos en inbox + 1 Formspree/FDA", "kind": ""},
-    {"agent": "analista", "msg": "1 inscripción FDA (Mario · mariolo759@gmail.com · Tanda 1, 1 entrada, tel 634805001, IG mariolo). Resto: personal Judith, alertas seguridad Google/Vercel, reserva Booksy, suscripciones Apple/Instagram, ACY, Revolut, Santander, iCloud.", "kind": "insc"},
-    {"agent": "avisador", "msg": "Importantes protegidos: inscripción FDA Mario, emails Judith (Secret Key + link oficina), alertas Vercel códigos (2), alertas Google (Grok acceso, GitHub, Stripe, recovery, login), reserva Booksy 30 dic, iCloud lleno, Apple suscripciones + Instagram protección avanzada, ACY Securities daily, Revolut T&C, Santander clave actualizada.", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos a ruido: newsletter Proton + notificación Grok de pasada anterior", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados: 2 (Proton newsletter y notificación Grok, quitando INBOX). Acumulado ~90", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 21 hilos en inbox + 1 Formspree/FDA", "kind": ""},
+    {"agent": "analista", "msg": "1 inscripción FDA (Mario · mariolo759@gmail.com · Tanda 1, 1 entrada, tel 634805001, IG mariolo). Resto: personal Judith (2), self con PDFs, alertas seguridad Google (4) + Vercel (2), reserva Booksy 30 dic, suscripciones Apple/Instagram, ACY daily (2), Revolut T&C, Santander clave, iCloud lleno, Formspree verify.", "kind": "insc"},
+    {"agent": "avisador", "msg": "Importantes protegidos: inscripción FDA Mario (Secret Key), emails Judith (links oficina/Secret Key), alertas Vercel códigos (2), alertas Google (Grok acceso, GitHub, Stripe, recovery account), reserva Booksy 30 dic 16:00, iCloud almacenamiento lleno, Apple suscripciones + Instagram protección avanzada, ACY Securities daily, Revolut actualización T&C, Santander clave actualizada.", "kind": "alert"},
+    {"agent": "detector", "msg": "1 candidato a ruido: notificación Grok de pasada anterior (FDA + 2 archivados)", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados: 1 (notificación Grok, quitando INBOX). Acumulado ~91", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"}
