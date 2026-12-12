@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-12T09:04:00+01:00",
+  "updated_at": "2026-12-12T10:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 25,
+  "leidos": 20,
   "fda": 1,
-  "importantes": 11,
-  "spam_borrados": 91,
-  "spam_candidatos": 0,
+  "importantes": 13,
+  "spam_borrados": 92,
+  "spam_candidatos": 1,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 25 hilos en inbox + 1 Formspree/FDA (self Mario)", "kind": ""},
-    {"agent": "analista", "msg": "1 inscripción FDA (Mario · mariolo759@gmail.com · Tanda 1, 1 entrada). Protegidos: personal Judith (2, links Secret Key), reserva Booksy confirmada (La Trama, 30 dic 16:00), alertas seguridad Google (4) + Vercel (2 códigos), ACY daily (2), iCloud lleno, Apple/Instagram account, Revolut terms. Notificaciones Grok sistema (~8).", "kind": "insc"},
-    {"agent": "avisador", "msg": "Importantes protegidos: inscripción FDA Mario (Secret Key / Tanda 1), emails Judith (links secret-key-pink.vercel.app y oficina-agentes), reserva Booksy confirmada 30 dic 16:00 La Trama Barber, alertas Vercel códigos seguridad recientes, alertas Google (acceso Grok, GitHub, Stripe, recovery account), iCloud almacenamiento lleno.", "kind": "alert"},
-    {"agent": "detector", "msg": "0 candidatos a ruido claro. Todos los hilos son protegidos (seguridad, personal, reserva, FDA, financieros/account) o notificaciones de sistema Grok.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 0. Ningún RUIDO claro detectado. Acumulado ~91", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 20 hilos en inbox + 1 Formspree/FDA (self Mario)", "kind": ""},
+    {"agent": "analista", "msg": "1 inscripción FDA (Mario · mariolo759@gmail.com · Tanda 1, 1 entrada). Protegidos: personal Judith (2, links Secret Key), reserva Booksy confirmada (La Trama, 30 dic 16:00), alertas seguridad Google (2) + Vercel (código), ACY daily, iCloud lleno, Revolut terms, Bitpanda confirmación datos (dudoso, no tocado), Formspree verify. Notificaciones Grok sistema (~6).", "kind": "insc"},
+    {"agent": "avisador", "msg": "Importantes protegidos: inscripción FDA Mario (Secret Key / Tanda 1), emails Judith (links secret-key-pink.vercel.app y oficina-agentes), reserva Booksy confirmada 30 dic 16:00 La Trama Barber, alertas Vercel código seguridad, alertas Google (GitHub share, recovery account), iCloud almacenamiento lleno, Bitpanda acción requerida datos.", "kind": "alert"},
+    {"agent": "detector", "msg": "1 candidato a ruido claro: InfoJobs alertas empleo Lugo (newsletter).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (InfoJobs). Acumulado ~92", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"}
