@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-13T08:05:00+01:00",
+  "updated_at": "2026-12-13T09:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 17,
+  "leidos": 16,
   "fda": 2,
   "importantes": 12,
-  "spam_borrados": 189,
-  "spam_candidatos": 1,
+  "spam_borrados": 192,
+  "spam_candidatos": 3,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 17 hilos en inbox. Formspree/FDA: 2 (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
-    {"agent": "analista", "msg": "2 inscripciones FDA protegidas: Mario (1 entrada Tanda 1) y Paula Beltran Maquez (paulabelmaq@gmail.com, 3 entradas, Tanda 1). Protegidos: Instagram suspensión cuenta rainbow1717 (IMPORTANTE, acción necesaria), Bitpanda acción requerida, Santander ticket ATM, Judith personal, alertas seguridad Google + Vercel, ACY daily, Revolut T&C, Formspree FDAs. Ruido claro: 1 reporte Grok agent.", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 16 hilos en inbox. Formspree/FDA: 2 (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
+    {"agent": "analista", "msg": "2 inscripciones FDA protegidas: Mario (1 entrada Tanda 1) y Paula Beltran Maquez (paulabelmaq@gmail.com, 3 entradas, Tanda 1). Protegidos: Instagram suspensión cuenta rainbow1717 (IMPORTANTE, acción necesaria), Bitpanda acción requerida, Santander ticket ATM, Judith personal, alertas seguridad Google + Vercel, ACY daily, Revolut T&C, Formspree FDAs. Ruido claro: Vercel promo, Indeed job alert, Grok agent report.", "kind": "insc"},
     {"agent": "avisador", "msg": "Inscripciones FDA/Secret Key protegidas: Mario (1 entrada) y Paula Beltran Maquez (paulabelmaq@gmail.com, tel 699346350, IG @paulaabeltrann_, 3 entradas Tanda 1, 180€). IMPORTANTE: Instagram suspendió cuenta rainbow1717, acción necesaria o perder acceso. Bitpanda: confirmar datos antes del 23 de febrero. Otros protegidos: ticket Santander, emails Judith, alertas Vercel/Google, ACY, Revolut.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato a ruido claro: reporte Grok 'Gmail: 1 noise archived'.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 en esta pasada (Grok reporte archivado quitando INBOX). Acumulado ~189.", "kind": "clean"}
+    {"agent": "detector", "msg": "3 candidatos a ruido claro: Vercel marketing 'Get ready for global scale', Indeed job alert, Grok agent report.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 en esta pasada (Vercel promo, Indeed, Grok reporte archivados quitando INBOX). Acumulado ~192.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
