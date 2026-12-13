@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-13T13:10:00+01:00",
+  "updated_at": "2026-12-13T14:15:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 10,
+  "leidos": 11,
   "fda": 2,
-  "importantes": 7,
-  "spam_borrados": 207,
-  "spam_candidatos": 1,
+  "importantes": 9,
+  "spam_borrados": 209,
+  "spam_candidatos": 2,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 10 hilos en inbox. Formspree/FDA: 2 (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
-    {"agent": "analista", "msg": "2 inscripciones FDA protegidas: Mario (1 entrada Tanda 1) y Paula Beltran Maquez (paulabelmaq@gmail.com, 3 entradas, Tanda 1). Protegidos: Instagram suspensión cuenta rainbow1717 (IMPORTANTE, acción necesaria), Apple problema facturación iCloud+, Bitpanda acción requerida, Santander ticket ATM, alertas seguridad Google, ACY daily, Revolut T&C. Ruido claro: reporte Grok agentes FDA+Instagram.", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 11 hilos en inbox. Formspree/FDA: 2 (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
+    {"agent": "analista", "msg": "2 inscripciones FDA protegidas: Mario (1 entrada Tanda 1) y Paula Beltran Maquez (paulabelmaq@gmail.com, 3 entradas, Tanda 1). Protegidos: Instagram suspensión cuenta rainbow1717 (IMPORTANTE, acción necesaria), Apple problema facturación iCloud+, Bitpanda acción requerida, Santander ticket ATM, alertas seguridad Google, ACY daily, Revolut T&C. Ruido claro: Locowin casino free spins + reporte Grok agentes.", "kind": "insc"},
     {"agent": "avisador", "msg": "Inscripciones FDA/Secret Key protegidas: Mario (1 entrada, 60€) y Paula Beltran Maquez (paulabelmaq@gmail.com, tel 699346350, IG @paulaabeltrann_, 3 entradas Tanda 1, 180€). IMPORTANTE: Instagram suspendió cuenta rainbow1717, acción necesaria o perder acceso (apelación hasta junio 2027). Apple: problema de facturación con suscripción iCloud+ 200GB. Bitpanda: confirmar datos antes del 23 de febrero. Otros protegidos: ticket Santander, alerta Google recovery, ACY, Revolut.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato a ruido claro: reporte Grok agentes 'FDA + Instagram alert'.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 en esta pasada (Grok report archivado quitando INBOX). Acumulado ~207.", "kind": "clean"}
+    {"agent": "detector", "msg": "2 candidatos a ruido claro: Locowin casino (free spins) y reporte Grok agentes Instagram+Apple.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 en esta pasada (Locowin a SPAM+archivado, Grok report archivado quitando INBOX). Acumulado ~209.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
