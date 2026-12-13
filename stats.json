@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-13T23:05:54+01:00",
+  "updated_at": "2026-12-14T00:05:14+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 13,
+  "leidos": 12,
   "fda": 2,
   "importantes": 7,
-  "spam_borrados": 227,
-  "spam_candidatos": 1,
+  "spam_borrados": 236,
+  "spam_candidatos": 9,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 13 hilos en inbox. Formspree/FDA: 2 (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
-    {"agent": "analista", "msg": "2 inscripciones FDA protegidas: Mario (1 entrada Tanda 1) y Paula Beltran Maquez (paulabelmaq@gmail.com, 3 entradas, Tanda 1, 180€). Protegidos: Instagram suspensión cuenta rainbow1717 (IMPORTANTE, apelación hasta 10 jun 2027), Apple problema facturación iCloud+ 200GB, Bitpanda confirmar datos antes 23 feb, Santander ticket ATM, ACY daily (x3). Ruido claro: LinkedIn people-you-may-know.", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 12 hilos en inbox. Formspree/FDA: 2 (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
+    {"agent": "analista", "msg": "2 inscripciones FDA protegidas: Mario (1 entrada Tanda 1) y Paula Beltran Maquez (paulabelmaq@gmail.com, 3 entradas, Tanda 1, 180€). Protegidos: Instagram suspensión cuenta rainbow1717 (IMPORTANTE, apelación hasta 10 jun 2027), Apple problema facturación iCloud+ 200GB, Bitpanda confirmar datos antes 23 feb, Santander ticket ATM, ACY daily (x2). Ruido claro: notificaciones automáticas Grok/x.ai de pasadas anteriores.", "kind": "insc"},
     {"agent": "avisador", "msg": "Inscripciones FDA/Secret Key protegidas: Mario (1 entrada) y Paula Beltran Maquez (paulabelmaq@gmail.com, tel 699346350, IG @paulaabeltrann_, 3 entradas Tanda 1, 180€). IMPORTANTE: Instagram suspendió cuenta rainbow1717 — adopta medidas o perderás acceso (apelación hasta 10 junio 2027). Apple: problema de facturación con suscripción iCloud+ 200GB (actualiza método de pago). Bitpanda: confirma tus datos antes del 23 de febrero. Otros protegidos: ticket Santander, ACY statements.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato a ruido claro: LinkedIn (someone you may know / people-you-may-know promo).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 en esta pasada (archivado: LinkedIn PYMK). Acumulado ~227. Nada dudoso tocado.", "kind": "clean"}
+    {"agent": "detector", "msg": "9 candidatos a ruido claro: notificaciones de automatización Grok <noreply@x.ai> (alertas FDA/Instagram de pasadas previas).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 9 en esta pasada (archivados: 9 notificaciones Grok/x.ai). Acumulado ~236. Nada dudoso tocado.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
