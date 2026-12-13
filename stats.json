@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-13T15:06:00+01:00",
+  "updated_at": "2026-12-13T16:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 10,
+  "leidos": 9,
   "fda": 2,
   "importantes": 7,
   "spam_borrados": 209,
   "spam_candidatos": 0,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: ~10 hilos en inbox. Formspree/FDA: 2 (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
-    {"agent": "analista", "msg": "2 inscripciones FDA protegidas: Mario (1 entrada Tanda 1) y Paula Beltran Maquez (paulabelmaq@gmail.com, 3 entradas, Tanda 1). Protegidos: Instagram suspensión cuenta rainbow1717 (IMPORTANTE, acción necesaria), Apple problema facturación iCloud+, Bitpanda acción requerida, Santander ticket ATM, alertas seguridad Google, ACY daily, Revolut T&C. Sin ruido claro de promo/casino/dating.", "kind": "insc"},
-    {"agent": "avisador", "msg": "Inscripciones FDA/Secret Key protegidas: Mario (1 entrada, 60€) y Paula Beltran Maquez (paulabelmaq@gmail.com, tel 699346350, IG @paulaabeltrann_, 3 entradas Tanda 1, 180€). IMPORTANTE: Instagram suspendió cuenta rainbow1717, acción necesaria o perder acceso (apelación hasta junio 2027). Apple: problema de facturación con suscripción iCloud+ 200GB. Bitpanda: confirmar datos antes del 23 de febrero. Otros protegidos: ticket Santander, alerta Google recovery, ACY, Revolut.", "kind": "alert"},
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 9 hilos en inbox. Formspree/FDA: 2 (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
+    {"agent": "analista", "msg": "2 inscripciones FDA protegidas: Mario (1 entrada Tanda 1) y Paula Beltran Maquez (paulabelmaq@gmail.com, 3 entradas, Tanda 1, 180€). Protegidos: Instagram suspensión cuenta rainbow1717 (IMPORTANTE, acción necesaria hasta 10 jun 2027), Apple problema facturación iCloud+ 200GB, Bitpanda confirmar datos antes 23 feb, Santander ticket ATM, ACY daily, Revolut T&C, alertas Grok. Sin ruido claro de promo/casino/dating.", "kind": "insc"},
+    {"agent": "avisador", "msg": "Inscripciones FDA/Secret Key protegidas: Mario (1 entrada) y Paula Beltran Maquez (paulabelmaq@gmail.com, tel 699346350, IG @paulaabeltrann_, 3 entradas Tanda 1, 180€). IMPORTANTE: Instagram suspendió cuenta rainbow1717 — adopta medidas o perderás acceso (apelación hasta 10 junio 2027). Apple: problema de facturación con suscripción iCloud+ 200GB (actualiza método de pago). Bitpanda: confirma tus datos antes del 23 de febrero. Otros protegidos: ticket Santander, ACY, Revolut.", "kind": "alert"},
     {"agent": "detector", "msg": "0 candidatos a ruido claro en esta pasada. No hay promo/newsletter/casino/dating evidentes.", "kind": ""},
     {"agent": "limpiador", "msg": "Archivados/eliminados: 0 en esta pasada. Acumulado ~209. Nada dudoso tocado.", "kind": "clean"}
   ],
