@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-13T04:03:00+01:00",
+  "updated_at": "2026-12-13T05:03:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 17,
   "fda": 2,
   "importantes": 12,
-  "spam_borrados": 157,
-  "spam_candidatos": 5,
+  "spam_borrados": 172,
+  "spam_candidatos": 15,
   "feed": [
     {"agent": "lector", "msg": "Leídos últimos 2 días: 17 hilos en inbox. Formspree/FDA: 2 (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
-    {"agent": "analista", "msg": "2 inscripciones FDA protegidas: Mario (1 entrada Tanda 1) y Paula Beltran Maquez (paulabelmaq@gmail.com, 3 entradas, Tanda 1, 180€). Protegidos: Instagram suspensión cuenta rainbow1717 (IMPORTANTE, apelación hasta 10 jun 2027), Bitpanda acción requerida, Santander ticket ATM, Judith personal (2), alertas seguridad Google (3) + Vercel (2), ACY daily (2), Revolut T&C, Formspree FDAs, self. Ruido claro: 5 reportes Grok agent.", "kind": "insc"},
+    {"agent": "analista", "msg": "2 inscripciones FDA protegidas: Mario (1 entrada Tanda 1) y Paula Beltran Maquez (paulabelmaq@gmail.com, 3 entradas, Tanda 1, 180€). Protegidos: Instagram suspensión cuenta rainbow1717 (IMPORTANTE, apelación hasta 10 jun 2027), Bitpanda acción requerida, Santander ticket ATM, Judith personal (2), alertas seguridad Google (3) + Vercel (2), ACY daily (2), Revolut T&C, Formspree FDAs, self. Ruido claro: 15 reportes Grok agent.", "kind": "insc"},
     {"agent": "avisador", "msg": "Inscripciones FDA/Secret Key protegidas: Mario y Paula Beltran Maquez (paulabelmaq@gmail.com, tel 699346350, IG @paulaabeltrann_, 3 entradas Tanda 1, 180€). IMPORTANTE: Instagram suspendió cuenta rainbow1717, acción necesaria o perder acceso (apelación hasta 10 jun 2027). Bitpanda: confirmar datos antes del 23 de febrero. Otros: ticket Santander ATM, emails de Judith, alertas Vercel/Google seguridad, ACY statements, Revolut T&C.", "kind": "alert"},
-    {"agent": "detector", "msg": "5 candidatos a ruido claro: reportes Grok agent (FDA Paula + IG alert y Nueva Inscripción).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 5 en esta pasada (Grok reportes archivados quitando INBOX). Acumulado ~157.", "kind": "clean"}
+    {"agent": "detector", "msg": "15 candidatos a ruido claro: reportes Grok agent (FDA Paula + IG alert y otros pasados).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 15 en esta pasada (Grok reportes archivados quitando INBOX). Acumulado ~172.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
