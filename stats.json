@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-14T13:06:39+01:00",
+  "updated_at": "2026-12-14T14:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 14,
+  "leidos": 12,
   "fda": 2,
-  "importantes": 5,
-  "spam_borrados": 5,
-  "spam_candidatos": 5,
+  "importantes": 4,
+  "spam_borrados": 12,
+  "spam_candidatos": 7,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 14 hilos en inbox. Formspree/FDA: 2 (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA (Mario 1 entrada Tanda 1 60€; Paula Beltran Maquez paulabelmaq@gmail.com 3 entradas Tanda 1 180€). Instagram suspensión cuenta rainbow1717 (URGENTE). Apple problema facturación iCloud+ 200GB. Santander ticket cajero. 2x ACY Securities daily confirmation. Notificaciones Grok. Ruido: 99designs, Skyscanner, InfoJobs, YoCasino, Binixo scam fondos.", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 12 hilos en inbox. Formspree/FDA: 2 (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA (Mario 1 entrada Tanda 1 60€; Paula Beltran Maquez paulabelmaq@gmail.com 3 entradas Tanda 1 180€). Instagram suspensión cuenta rainbow1717 (URGENTE). Apple problema facturación iCloud+ 200GB. Santander ticket cajero. 2x ACY Securities daily confirmation. Notificaciones Grok previas. Ruido: Zara promo ski, Iberia Cards oferta tarjeta, notificaciones Grok repetidas.", "kind": "insc"},
     {"agent": "avisador", "msg": "Inscripciones FDA/Secret Key protegidas: Mario (1 entrada Tanda 1, 60€) y Paula Beltran Maquez (paulabelmaq@gmail.com, tel 699346350, IG @paulaabeltrann_, 3 entradas Tanda 1, 180€). URGENTE: Instagram suspendió cuenta rainbow1717 — adopta medidas o perderás acceso (apela antes de 10 junio 2027). Apple: problema de facturación con suscripción iCloud+ 200GB mensual (2,99€) — actualiza método de pago. Santander ticket digital cajero. ACY Securities daily statements (sin transacciones).", "kind": "alert"},
-    {"agent": "detector", "msg": "5 candidatos a ruido claro: 99designs promo, Skyscanner promo, InfoJobs alerta empleo, YoCasino casino, Binixo scam recepción de fondos 1200€ (phishing con dump Wikipedia).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 5 en esta pasada. Archivados (quitar INBOX): 99designs, Skyscanner, InfoJobs. Archivados + SPAM: YoCasino, Binixo scam. Nada dudoso tocado.", "kind": "clean"}
+    {"agent": "detector", "msg": "7 candidatos a ruido claro: Zara Colección Ski promo, Iberia Cards oferta tarjeta crédito, 5 notificaciones Grok de automatizaciones previas.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 7 en esta pasada. Archivados (quitar INBOX): Zara, Iberia Cards, y 5 notificaciones Grok. Nada dudoso tocado. Acumulado total ~12.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
