@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-14T14:10:00+01:00",
+  "updated_at": "2026-12-14T15:15:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 12,
+  "leidos": 7,
   "fda": 2,
   "importantes": 4,
-  "spam_borrados": 12,
-  "spam_candidatos": 7,
+  "spam_borrados": 2,
+  "spam_candidatos": 2,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 12 hilos en inbox. Formspree/FDA: 2 (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA (Mario 1 entrada Tanda 1 60€; Paula Beltran Maquez paulabelmaq@gmail.com 3 entradas Tanda 1 180€). Instagram suspensión cuenta rainbow1717 (URGENTE). Apple problema facturación iCloud+ 200GB. Santander ticket cajero. 2x ACY Securities daily confirmation. Notificaciones Grok previas. Ruido: Zara promo ski, Iberia Cards oferta tarjeta, notificaciones Grok repetidas.", "kind": "insc"},
-    {"agent": "avisador", "msg": "Inscripciones FDA/Secret Key protegidas: Mario (1 entrada Tanda 1, 60€) y Paula Beltran Maquez (paulabelmaq@gmail.com, tel 699346350, IG @paulaabeltrann_, 3 entradas Tanda 1, 180€). URGENTE: Instagram suspendió cuenta rainbow1717 — adopta medidas o perderás acceso (apela antes de 10 junio 2027). Apple: problema de facturación con suscripción iCloud+ 200GB mensual (2,99€) — actualiza método de pago. Santander ticket digital cajero. ACY Securities daily statements (sin transacciones).", "kind": "alert"},
-    {"agent": "detector", "msg": "7 candidatos a ruido claro: Zara Colección Ski promo, Iberia Cards oferta tarjeta crédito, 5 notificaciones Grok de automatizaciones previas.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 7 en esta pasada. Archivados (quitar INBOX): Zara, Iberia Cards, y 5 notificaciones Grok. Nada dudoso tocado. Acumulado total ~12.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 7 hilos en inbox. Formspree/FDA: 2 (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA (Mario 1 entrada Tanda 1 60€; Paula Beltran Maquez paulabelmaq@gmail.com 3 entradas Tanda 1 180€). Instagram suspensión cuenta rainbow1717 (URGENTE). Apple problema facturación iCloud+ 200GB. Santander ticket cajero. 2x ACY Securities daily confirmation. Ruido: Revolut promo RevPoints experiencias, notificación Grok automatización previa.", "kind": "insc"},
+    {"agent": "avisador", "msg": "Inscripciones FDA/Secret Key protegidas: Mario (1 entrada Tanda 1, 60€) y Paula Beltran Maquez (paulabelmaq@gmail.com, tel 699346350, IG @paulaabeltrann_, 3 entradas Tanda 1, 180€). URGENTE: Instagram suspendió cuenta rainbow1717 — adopta medidas o perderás acceso. Apple: problema de facturación con suscripción iCloud+ 200GB mensual (2,99€) — actualiza método de pago. Santander ticket digital cajero. ACY Securities daily statements (sin transacciones).", "kind": "alert"},
+    {"agent": "detector", "msg": "2 candidatos a ruido claro: Revolut 'Hasta un 100 % de descuento en Experiencias con RevPoints', notificación Grok 'FDA FDA alerts + Instagram urgent'.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 en esta pasada. Archivados (quitar INBOX): Revolut promo y notificación Grok. Nada dudoso tocado. Acumulado total ~14.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
