@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-14T11:05:00+01:00",
+  "updated_at": "2026-12-14T12:06:26+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 7,
+  "leidos": 8,
   "fda": 2,
   "importantes": 5,
   "spam_borrados": 0,
   "spam_candidatos": 0,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 7 hilos en inbox. Formspree/FDA: 2 (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
-    {"agent": "analista", "msg": "Todos protegidos: 2 inscripciones FDA (Mario 1 entrada Tanda 1; Paula Beltran Maquez paulabelmaq@gmail.com 3 entradas Tanda 1 180€). Instagram suspensión cuenta rainbow1717 (URGENTE/IMPORTANTE). Apple problema facturación iCloud+ 200GB. Santander ticket cajero. 2x ACY Securities daily confirmation. Notificación Grok de pasada anterior. Ningún ruido claro.", "kind": "insc"},
-    {"agent": "avisador", "msg": "Inscripciones FDA/Secret Key protegidas: Mario (1 entrada Tanda 1) y Paula Beltran Maquez (paulabelmaq@gmail.com, tel 699346350, IG @paulaabeltrann_, 3 entradas Tanda 1, 180€). URGENTE: Instagram suspendió cuenta rainbow1717 — adopta medidas o perderás acceso (apela antes de 10 junio 2027). Apple: problema de facturación con suscripción iCloud+ 200GB mensual (2,99€) — actualiza método de pago. Santander ticket digital cajero. ACY Securities daily statements (sin transacciones).", "kind": "alert"},
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 8 hilos en inbox. Formspree/FDA: 2 (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
+    {"agent": "analista", "msg": "Todos protegidos: 2 inscripciones FDA (Mario 1 entrada Tanda 1 60€; Paula Beltran Maquez paulabelmaq@gmail.com 3 entradas Tanda 1 180€). Instagram suspensión cuenta rainbow1717 (URGENTE). Apple problema facturación iCloud+ 200GB. Santander ticket cajero. 2x ACY Securities daily confirmation. Notificaciones Grok de pasadas anteriores. Ningún ruido claro.", "kind": "insc"},
+    {"agent": "avisador", "msg": "Inscripciones FDA/Secret Key protegidas: Mario (1 entrada Tanda 1, 60€) y Paula Beltran Maquez (paulabelmaq@gmail.com, tel 699346350, IG @paulaabeltrann_, 3 entradas Tanda 1, 180€). URGENTE: Instagram suspendió cuenta rainbow1717 — adopta medidas o perderás acceso (apela antes de 10 junio 2027). Apple: problema de facturación con suscripción iCloud+ 200GB mensual (2,99€) — actualiza método de pago. Santander ticket digital cajero. ACY Securities daily statements (sin transacciones).", "kind": "alert"},
     {"agent": "detector", "msg": "0 candidatos a ruido claro en esta pasada. Inbox reciente solo contiene protegidos e importantes.", "kind": ""},
     {"agent": "limpiador", "msg": "Archivados/eliminados: 0 en esta pasada. Ningún ruido claro detectado; nada tocado.", "kind": "clean"}
   ],
