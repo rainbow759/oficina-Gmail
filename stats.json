@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-14T07:05:00+01:00",
+  "updated_at": "2026-12-14T08:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 8,
+  "leidos": 9,
   "fda": 2,
   "importantes": 7,
-  "spam_borrados": 1,
-  "spam_candidatos": 1,
+  "spam_borrados": 2,
+  "spam_candidatos": 2,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 8 hilos en inbox. Formspree/FDA: 2 (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
-    {"agent": "analista", "msg": "2 inscripciones FDA protegidas: Mario (1 entrada Tanda 1) y Paula Beltran Maquez (paulabelmaq@gmail.com, 3 entradas, Tanda 1, 180€). Protegidos: Instagram suspensión cuenta rainbow1717 (URGENTE), Apple problema facturación iCloud+, Bitpanda confirmar datos, Santander ticket ATM, ACY Securities daily statements. Ruido claro: notificación Grok de pasada anterior.", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 9 hilos en inbox. Formspree/FDA: 2 (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
+    {"agent": "analista", "msg": "2 inscripciones FDA protegidas: Mario (1 entrada Tanda 1, 60€) y Paula Beltran Maquez (paulabelmaq@gmail.com, 3 entradas, Tanda 1, 180€). Protegidos: Instagram suspensión cuenta rainbow1717 (URGENTE), Apple problema facturación iCloud+, Bitpanda confirmar datos, Santander ticket ATM, ACY Securities daily statements. Ruido claro: penalización por mora dispon.es (préstamo) y notificación Grok de pasada anterior.", "kind": "insc"},
     {"agent": "avisador", "msg": "Inscripciones FDA/Secret Key protegidas: Mario (1 entrada, 60€) y Paula Beltran Maquez (paulabelmaq@gmail.com, tel 699346350, IG @paulaabeltrann_, 3 entradas Tanda 1, 180€). IMPORTANTE: Instagram suspendió cuenta rainbow1717 — adopta medidas o perderás acceso. Apple: problema de facturación con suscripción iCloud+ 200GB. Bitpanda: confirma tus datos antes del 23 de febrero. ACY Securities: daily confirmations. Santander ticket cajero.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato a ruido claro: notificación Grok/x.ai de la pasada anterior (Inbox: 13 spam archived).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 en esta pasada (notificación Grok archivada). Nada dudoso tocado. Acumulado previo ~257.", "kind": "clean"}
+    {"agent": "detector", "msg": "2 candidatos a ruido claro: 1) Nueva penalización por mora from recobros@dispon.es (préstamo/spam agresivo), 2) notificación Grok/x.ai de la pasada anterior.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 en esta pasada (dispon.es a TRASH, notificación Grok archivada). Nada dudoso tocado.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
