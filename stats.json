@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-14T19:04:25+01:00",
+  "updated_at": "2026-12-14T20:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 11,
   "fda": 2,
-  "importantes": 6,
-  "spam_borrados": 3,
-  "spam_candidatos": 3,
+  "importantes": 7,
+  "spam_borrados": 4,
+  "spam_candidatos": 4,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 9 hilos en inbox. Formspree/FDA: 2 inscripciones confirmadas (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA (Mario 1 entrada Tanda 1; Paula Beltran Maquez paulabelmaq@gmail.com 3 entradas Tanda 1 180€). Instagram suspensión cuenta rainbow1717 (URGENTE). Apple problema facturación iCloud+. Binance aviso cierre entidad Spain (retirar activos antes 31 dic). Santander ticket cajero. 2x ACY Securities daily. Ruido: Zendrop promo, El Corte Inglés Navidad, Grok automation notif.", "kind": "insc"},
-    {"agent": "avisador", "msg": "URGENTE: Instagram suspendió cuenta rainbow1717 — revisa y apela antes del 10 jun 2027 o pierdes acceso permanente. Binance: cierre ordenado entidad Spain 31 dic 2026 — convierte a USDC y retira activos cuanto antes (SEPA suspendido). Apple: problema facturación iCloud+ 200GB (2,99€) — actualiza pago. Santander ticket digital cajero. ACY daily statements sin transacciones. Inscripciones FDA protegidas intactas.", "kind": "alert"},
-    {"agent": "detector", "msg": "3 candidatos a ruido claro: Zendrop (promo first sale), El Corte Inglés historias Navidad, Grok automation notif Inbox FDA.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 en esta pasada. Archivados (quitar INBOX): 3 (promos + Grok notif). Nada dudoso tocado. Protegidos intactos.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 11 hilos en inbox. Formspree/FDA: 2 inscripciones confirmadas (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA (Mario 1 entrada Tanda 1; Paula Beltran Maquez paulabelmaq@gmail.com 3 entradas Tanda 1 180€). Instagram suspensión cuenta rainbow1717 (URGENTE). Apple problema facturación iCloud+. Binance aviso cierre entidad Spain (retirar activos antes 31 dic). ABANCA correspondencia pendiente. Santander ticket cajero. 2x ACY Securities daily. Ruido: Dropship promo, LinkedIn notifs, InfoJobs ofertas, Grok automation notif.", "kind": "insc"},
+    {"agent": "avisador", "msg": "URGENTE: Instagram suspendió cuenta rainbow1717 — revisa y apela antes del 10 jun 2027 o pierdes acceso permanente. Binance: cierre ordenado entidad Spain 31 dic 2026 — convierte a USDC y retira activos cuanto antes (SEPA suspendido). Apple: problema facturación iCloud+ 200GB (2,99€) — actualiza pago. ABANCA: tienes correspondencia pendiente en banca móvil/electrónica. Santander ticket digital cajero. ACY daily statements sin transacciones. Inscripciones FDA protegidas intactas.", "kind": "alert"},
+    {"agent": "detector", "msg": "4 candidatos a ruido claro: Dropship (Stop reinventing the wheel), LinkedIn (appeared in searches), InfoJobs (5 ofertas Vendedor A Coruña), Grok automation notif (archivados + FDA).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 4 en esta pasada. Archivados (quitar INBOX): 4 (promos + notifs). Nada dudoso tocado. Protegidos intactos.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
