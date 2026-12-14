@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-14T22:05:00+01:00",
+  "updated_at": "2026-12-14T23:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 10,
+  "leidos": 8,
   "fda": 2,
-  "importantes": 6,
-  "spam_borrados": 2,
-  "spam_candidatos": 2,
+  "importantes": 4,
+  "spam_borrados": 3,
+  "spam_candidatos": 3,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 10 hilos en inbox. Formspree/FDA: 2 inscripciones confirmadas (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA (Mario 1 entrada Tanda 1; Paula Beltran Maquez paulabelmaq@gmail.com 3 entradas Tanda 1 180€). Instagram suspensión cuenta rainbow1717 (URGENTE). Apple problema facturación iCloud+. Binance aviso cierre entidad Spain (retirar activos antes 31 dic). ABANCA correspondencia pendiente. 2x ACY Securities daily. Notif Grok previas. Ruido: Dropship promo AutoDS + LinkedIn noreply.", "kind": "insc"},
-    {"agent": "avisador", "msg": "URGENTE: Instagram suspendió cuenta rainbow1717 — revisa y apela. Binance: cierre ordenado entidad Spain 31 dic 2026 — convierte a USDC y retira activos cuanto antes (SEPA suspendido). Apple: problema facturación iCloud+ 200GB (2,99€) — actualiza pago. ABANCA: tienes correspondencia pendiente en banca móvil/electrónica. ACY daily statements sin transacciones. Inscripciones FDA protegidas intactas.", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos a ruido claro: Dropship marketing (Why 90% quit) y LinkedIn updates-noreply. Resto protegido.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 en esta pasada (Dropship promo + LinkedIn notif). Preferencia archivar (quitar INBOX). Protegidos intactos (FDA, personales, seguridad, facturas, reservas).", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 8 hilos en inbox. Formspree/FDA: 2 inscripciones confirmadas (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA. Binance aviso cierre entidad Spain (URGENTE: retirar activos antes 31 dic). Apple problema facturación iCloud+. ABANCA correspondencia pendiente. ACY Securities daily. Notif Grok previas (ruido).", "kind": "insc"},
+    {"agent": "avisador", "msg": "URGENTE: Binance: cierre ordenado entidad Spain 31 dic 2026 — convierte a USDC y retira activos cuanto antes (SEPA suspendido). Apple: problema facturación iCloud+ 200GB (2,99€) — actualiza pago. ABANCA: tienes correspondencia pendiente en banca móvil/electrónica. ACY daily statements sin transacciones. Inscripciones FDA protegidas intactas.", "kind": "alert"},
+    {"agent": "detector", "msg": "3 candidatos a ruido claro: notificaciones previas de agentes Grok (pasadas anteriores). Resto protegido.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 en esta pasada (3 notif Grok previas). Preferencia archivar (quitar INBOX). Protegidos intactos (FDA, personales, seguridad, facturas, reservas).", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
