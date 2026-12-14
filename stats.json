@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-14T08:10:00+01:00",
+  "updated_at": "2026-12-14T09:08:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 9,
+  "leidos": 10,
   "fda": 2,
   "importantes": 7,
-  "spam_borrados": 2,
-  "spam_candidatos": 2,
+  "spam_borrados": 3,
+  "spam_candidatos": 3,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 9 hilos en inbox. Formspree/FDA: 2 (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
-    {"agent": "analista", "msg": "2 inscripciones FDA protegidas: Mario (1 entrada Tanda 1, 60€) y Paula Beltran Maquez (paulabelmaq@gmail.com, 3 entradas, Tanda 1, 180€). Protegidos: Instagram suspensión cuenta rainbow1717 (URGENTE), Apple problema facturación iCloud+, Bitpanda confirmar datos, Santander ticket ATM, ACY Securities daily statements. Ruido claro: penalización por mora dispon.es (préstamo) y notificación Grok de pasada anterior.", "kind": "insc"},
-    {"agent": "avisador", "msg": "Inscripciones FDA/Secret Key protegidas: Mario (1 entrada, 60€) y Paula Beltran Maquez (paulabelmaq@gmail.com, tel 699346350, IG @paulaabeltrann_, 3 entradas Tanda 1, 180€). IMPORTANTE: Instagram suspendió cuenta rainbow1717 — adopta medidas o perderás acceso. Apple: problema de facturación con suscripción iCloud+ 200GB. Bitpanda: confirma tus datos antes del 23 de febrero. ACY Securities: daily confirmations. Santander ticket cajero.", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos a ruido claro: 1) Nueva penalización por mora from recobros@dispon.es (préstamo/spam agresivo), 2) notificación Grok/x.ai de la pasada anterior.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 en esta pasada (dispon.es a TRASH, notificación Grok archivada). Nada dudoso tocado.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 10 hilos en inbox. Formspree/FDA: 2 (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
+    {"agent": "analista", "msg": "2 inscripciones FDA protegidas: Mario (1 entrada Tanda 1, 60€) y Paula Beltran Maquez (paulabelmaq@gmail.com, 3 entradas, Tanda 1, 180€). Protegidos: Instagram suspensión cuenta rainbow1717 (URGENTE), Apple problema facturación iCloud+, Bitpanda confirmar datos, Santander ticket ATM, ACY Securities daily statements. Ruido claro: InfoJobs oferta Lugo, Owlead marketing followers, notificación Grok de pasada anterior.", "kind": "insc"},
+    {"agent": "avisador", "msg": "Inscripciones FDA/Secret Key protegidas: Mario (1 entrada, 60€) y Paula Beltran Maquez (paulabelmaq@gmail.com, tel 699346350, IG @paulaabeltrann_, 3 entradas Tanda 1, 180€). IMPORTANTE: Instagram suspendió cuenta rainbow1717 — adopta medidas o perderás acceso (apela antes de junio 2027). Apple: problema de facturación con suscripción iCloud+ 200GB. Bitpanda: confirma tus datos antes del 23 de febrero. ACY Securities: daily confirmations. Santander ticket cajero.", "kind": "alert"},
+    {"agent": "detector", "msg": "3 candidatos a ruido claro: 1) InfoJobs oferta empleo Lugo, 2) Owlead 'Two minutes to start gaining followers' (marketing), 3) notificación Grok/x.ai de la pasada anterior.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 en esta pasada (InfoJobs, Owlead y notificación Grok archivados quitando INBOX). Nada dudoso tocado. Acumulado reciente ~5.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
