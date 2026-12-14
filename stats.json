@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-14T17:05:00+01:00",
+  "updated_at": "2026-12-14T18:06:10+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 13,
+  "leidos": 14,
   "fda": 2,
   "importantes": 6,
   "spam_borrados": 8,
   "spam_candidatos": 8,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 13 hilos en inbox. Formspree/FDA: 2 inscripciones confirmadas (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA (Mario 1 entrada Tanda 1 60€; Paula Beltran Maquez paulabelmaq@gmail.com 3 entradas Tanda 1 180€). Instagram suspensión cuenta rainbow1717 (URGENTE). Apple problema facturación iCloud+. Binance aviso cierre entidad Spain (retirar activos antes 31 dic). Santander ticket cajero. 2x ACY Securities daily. Ruido: promociones ABANCA, cannabis seeds, InfoJobs, Formspree marketing, scam préstamo Binixo, notificaciones Grok.", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 14 hilos en inbox. Formspree/FDA: 2 inscripciones confirmadas (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA (Mario 1 entrada Tanda 1 60€; Paula Beltran Maquez paulabelmaq@gmail.com 3 entradas Tanda 1 180€). Instagram suspensión cuenta rainbow1717 (URGENTE). Apple problema facturación iCloud+. Binance aviso cierre entidad Spain (retirar activos antes 31 dic). Santander ticket cajero. 2x ACY Securities daily. Ruido: Alsa, Substack, El Corte Inglés x2, PlacerCams, Santander encuesta, Dropship, Grok notif.", "kind": "insc"},
     {"agent": "avisador", "msg": "URGENTE: Instagram suspendió cuenta rainbow1717 — revisa y apela antes del 10 jun 2027 o pierdes acceso permanente. Binance: cierre ordenado entidad Spain 31 dic 2026 — convierte a USDC y retira activos cuanto antes (SEPA suspendido). Apple: problema facturación iCloud+ 200GB (2,99€) — actualiza pago. Santander ticket digital cajero. ACY daily statements sin transacciones. Inscripciones FDA protegidas intactas.", "kind": "alert"},
-    {"agent": "detector", "msg": "8 candidatos a ruido claro: ABANCA promo, Binixo scam préstamo, Formspree marketing, Bulk Genetics, InfoJobs, Oaseeds, 2x Grok automation notifications.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 8 en esta pasada. Archivados (quitar INBOX): 7 (promos + Grok). Spam marcado: 1 (Binixo scam). Nada dudoso tocado. Protegidos intactos.", "kind": "clean"}
+    {"agent": "detector", "msg": "8 candidatos a ruido claro: Alsa promo Navidad, Substack digest, El Corte Inglés portátiles, PlacerCams (dating), Santander Te Escucha encuesta, Supermercado ECI, Dropship, Grok automation notif.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 8 en esta pasada. Archivados (quitar INBOX): 7 (promos + newsletter + Grok). Spam marcado: 1 (PlacerCams). Nada dudoso tocado. Protegidos intactos.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
