@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T08:10:00+01:00",
+  "updated_at": "2026-12-15T09:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 7,
@@ -9,10 +9,10 @@
   "spam_candidatos": 2,
   "feed": [
     {"agent": "lector", "msg": "Leídos últimos 2 días: 7 hilos en inbox. Formspree/FDA: 2 inscripciones confirmadas (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA. URGENTE Binance cierre entidad Spain 31 dic (convertir a USDC y retirar). Apple problema facturación iCloud+. ABANCA correspondencia pendiente. ACY Securities daily (2, sin transacciones). Ruido: TikTok For Business promo + notif Grok previa.", "kind": "insc"},
+    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA. URGENTE Binance cierre entidad Spain 31 dic (convertir a USDC y retirar). Apple problema facturación iCloud+. ABANCA correspondencia pendiente. ACY Securities daily (2, sin transacciones). Ruido: Younited crédito promo + notif Grok status.", "kind": "insc"},
     {"agent": "avisador", "msg": "URGENTE: Binance: cierre ordenado entidad Spain 31 dic 2026 — convierte a USDC y retira activos cuanto antes (SEPA suspendido, tipo preferente 15-26 dic, comisión si no retiras antes 22). Apple: problema facturación iCloud+ 200GB (2,99€) — actualiza pago. ABANCA: correspondencia pendiente en banca móvil. ACY daily sin transacciones. Inscripciones FDA protegidas intactas.", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos a ruido claro: TikTok For Business 'Your TikTok profile, now a performance destination' (marketing) + 1 notificación Grok de pasada anterior (status automation).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 en esta pasada (TikTok promo + Grok status, quitado INBOX). Preferencia archivar. Protegidos intactos (FDA, personales, seguridad, facturas, reservas).", "kind": "clean"}
+    {"agent": "detector", "msg": "2 candidatos a ruido claro: Younited 'hasta 50.000€ para tu próximo proyecto' (préstamo marketing) + notificación Grok de pasada anterior (status automation).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 en esta pasada (Younited promo + Grok status, quitado INBOX). Preferencia archivar. Protegidos intactos (FDA, personales, seguridad, facturas, reservas).", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
