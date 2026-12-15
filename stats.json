@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-15T01:05:00+01:00",
+  "updated_at": "2026-12-15T02:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 7,
+  "leidos": 8,
   "fda": 2,
   "importantes": 5,
   "spam_borrados": 1,
   "spam_candidatos": 1,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 7 hilos en inbox. Formspree/FDA: 2 inscripciones confirmadas (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA. Binance aviso cierre entidad Spain (URGENTE: retirar activos antes 31 dic). Apple problema facturación iCloud+. ABANCA correspondencia pendiente. ACY Securities daily (2). Notif Grok previa. Ruido: promo eDreams.", "kind": "insc"},
-    {"agent": "avisador", "msg": "URGENTE: Binance: cierre ordenado entidad Spain 31 dic 2026 — convierte a USDC y retira activos cuanto antes (SEPA suspendido). Apple: problema facturación iCloud+ 200GB (2,99€) — actualiza pago. ABANCA: tienes correspondencia pendiente en banca móvil/electrónica. ACY daily statements sin transacciones. Inscripciones FDA protegidas intactas.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato a ruido claro: promo eDreams (viajes/Prime). Resto protegido o sistema.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 en esta pasada (promo eDreams). Preferencia archivar (quitar INBOX). Protegidos intactos (FDA, personales, seguridad, facturas, reservas).", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 8 hilos en inbox. Formspree/FDA: 2 inscripciones confirmadas (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA. URGENTE Binance cierre entidad Spain 31 dic (retirar activos a USDC). Apple problema facturación iCloud+. ABANCA correspondencia pendiente. ACY Securities daily (2). Notifs Grok. Ruido: Cloudflare terms update.", "kind": "insc"},
+    {"agent": "avisador", "msg": "URGENTE: Binance: cierre ordenado entidad Spain 31 dic 2026 — convierte a USDC y retira activos cuanto antes (SEPA suspendido, tipo preferente 15-26 dic, comisión si no retiras antes 22). Apple: problema facturación iCloud+ 200GB (2,99€) — actualiza pago. ABANCA: correspondencia pendiente en banca móvil. ACY daily sin transacciones. Inscripciones FDA protegidas intactas.", "kind": "alert"},
+    {"agent": "detector", "msg": "1 candidato a ruido claro: Cloudflare updates Terms and Privacy Policy (marketing/legal). Resto protegido o sistema.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 en esta pasada (Cloudflare terms). Preferencia archivar (quitar INBOX). Protegidos intactos (FDA, personales, seguridad, facturas, reservas).", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
