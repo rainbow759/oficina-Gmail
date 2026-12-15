@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-15T13:10:00+01:00",
+  "updated_at": "2026-12-15T14:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 12,
+  "leidos": 13,
   "fda": 2,
   "importantes": 4,
   "spam_borrados": 3,
   "spam_candidatos": 3,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 12 hilos en inbox. Formspree/FDA: 2 inscripciones confirmadas (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA. URGENTE Binance cierre entidad Spain 31 dic. ABANCA correspondencia pendiente. OKX solicitud TIN (deadline 13 feb 2027). ACY Securities daily (sin transacciones). Ruido claro: 3 (Financiar24 préstamo 100€, Indeed job alert, binixo.es crédito 1200€).", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 13 hilos en inbox. Formspree/FDA: 2 inscripciones confirmadas (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA. URGENTE Binance cierre entidad Spain 31 dic. ABANCA correspondencia pendiente. OKX solicitud TIN (deadline 13 feb 2027). ACY Securities daily (sin transacciones). Ruido claro: 3 (binixo.es crédito 1800€, InfoJobs job alert, GOIKO promo).", "kind": "insc"},
     {"agent": "avisador", "msg": "URGENTE: Binance: cierre ordenado entidad Spain 31 dic 2026 — convierte a USDC y retira activos cuanto antes. ABANCA: correspondencia pendiente en banca móvil. OKX: indica NIF/TIN antes del 13 feb 2027. Inscripciones FDA protegidas intactas. ACY daily sin movimientos.", "kind": "alert"},
-    {"agent": "detector", "msg": "3 candidatos a ruido claro: Financiar24 (préstamo agresivo 100€), Indeed (job alert), binixo.es (crédito/scam 1200€).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 en esta pasada (3 archivados, 2 marcados SPAM: Financiar24 y binixo). Protegidos intactos (FDA, personales, seguridad, facturas, reservas).", "kind": "clean"}
+    {"agent": "detector", "msg": "3 candidatos a ruido claro: binixo.es (crédito/scam 1800€), InfoJobs (job alert), GOIKO (promo restaurante).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 en esta pasada (3 archivados, 1 marcado SPAM: binixo.es). Protegidos intactos (FDA, personales, seguridad, facturas, reservas).", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
