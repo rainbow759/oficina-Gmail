@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-15T07:10:00+01:00",
+  "updated_at": "2026-12-15T08:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 10,
+  "leidos": 7,
   "fda": 2,
   "importantes": 5,
-  "spam_borrados": 5,
-  "spam_candidatos": 5,
+  "spam_borrados": 2,
+  "spam_candidatos": 2,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 10 hilos en inbox. Formspree/FDA: 2 inscripciones confirmadas (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA. URGENTE Binance cierre entidad Spain 31 dic (convertir a USDC y retirar). Apple problema facturación iCloud+. ABANCA correspondencia pendiente. ACY Securities daily (2, sin transacciones). Ruido: Google Business promo + notif Grok previas.", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 7 hilos en inbox. Formspree/FDA: 2 inscripciones confirmadas (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA. URGENTE Binance cierre entidad Spain 31 dic (convertir a USDC y retirar). Apple problema facturación iCloud+. ABANCA correspondencia pendiente. ACY Securities daily (2, sin transacciones). Ruido: TikTok For Business promo + notif Grok previa.", "kind": "insc"},
     {"agent": "avisador", "msg": "URGENTE: Binance: cierre ordenado entidad Spain 31 dic 2026 — convierte a USDC y retira activos cuanto antes (SEPA suspendido, tipo preferente 15-26 dic, comisión si no retiras antes 22). Apple: problema facturación iCloud+ 200GB (2,99€) — actualiza pago. ABANCA: correspondencia pendiente en banca móvil. ACY daily sin transacciones. Inscripciones FDA protegidas intactas.", "kind": "alert"},
-    {"agent": "detector", "msg": "5 candidatos a ruido claro: Google Business Profile 'Revisa las políticas' (recordatorio marketing) + 4 notificaciones Grok de pasadas anteriores (status automation).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 5 en esta pasada (Google Business promo + 4 Grok status, quitado INBOX). Preferencia archivar. Protegidos intactos (FDA, personales, seguridad, facturas, reservas).", "kind": "clean"}
+    {"agent": "detector", "msg": "2 candidatos a ruido claro: TikTok For Business 'Your TikTok profile, now a performance destination' (marketing) + 1 notificación Grok de pasada anterior (status automation).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 en esta pasada (TikTok promo + Grok status, quitado INBOX). Preferencia archivar. Protegidos intactos (FDA, personales, seguridad, facturas, reservas).", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
