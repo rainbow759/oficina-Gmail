@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-15T10:10:00+01:00",
+  "updated_at": "2026-12-15T11:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 7,
+  "leidos": 11,
   "fda": 2,
-  "importantes": 5,
-  "spam_borrados": 1,
-  "spam_candidatos": 1,
+  "importantes": 6,
+  "spam_borrados": 3,
+  "spam_candidatos": 3,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 7 hilos en inbox. Formspree/FDA: 2 inscripciones confirmadas (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA. URGENTE Binance cierre entidad Spain 31 dic (convertir a USDC y retirar). Apple problema facturación iCloud+. ABANCA correspondencia pendiente. ACY Securities daily (2, sin transacciones). Ruido: InfoJobs alertas empleo Lugo.", "kind": "insc"},
-    {"agent": "avisador", "msg": "URGENTE: Binance: cierre ordenado entidad Spain 31 dic 2026 — convierte a USDC y retira activos cuanto antes (SEPA suspendido, tipo preferente 15-26 dic, comisión si no retiras antes 22). Apple: problema facturación iCloud+ 200GB (2,99€) — actualiza pago. ABANCA: correspondencia pendiente en banca móvil. ACY daily sin transacciones. Inscripciones FDA protegidas intactas.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato a ruido claro: InfoJobs '18 ofertas de empleo en Lugo' (alerta newsletter).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 en esta pasada (InfoJobs alerta empleo, quitado INBOX). Preferencia archivar. Protegidos intactos (FDA, personales, seguridad, facturas, reservas).", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 11 hilos en inbox. Formspree/FDA: 2 inscripciones confirmadas (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA. URGENTE Binance cierre entidad Spain 31 dic (convertir a USDC y retirar). Apple problema facturación iCloud+. ABANCA correspondencia pendiente. OKX solicitud TIN (deadline 13 feb 2027). ACY Securities daily (2, sin transacciones). Ruido: InfoJobs alertas empleo A Coruña, Chess.com marketing, Twilio newsletter.", "kind": "insc"},
+    {"agent": "avisador", "msg": "URGENTE: Binance: cierre ordenado entidad Spain 31 dic 2026 — convierte a USDC y retira activos cuanto antes (SEPA suspendido, tipo preferente 15-26 dic, comisión si no retiras antes 22). Apple: problema facturación iCloud+ 200GB (2,99€) — actualiza pago. ABANCA: correspondencia pendiente en banca móvil. OKX: indica NIF/TIN antes del 13 feb 2027 o posible restricción de cuenta. ACY daily sin transacciones. Inscripciones FDA protegidas intactas.", "kind": "alert"},
+    {"agent": "detector", "msg": "3 candidatos a ruido claro: InfoJobs '6 ofertas de empleo en A Coruña', Chess.com Chessmas Challenge, Twilio Brilliant Builds.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 en esta pasada (InfoJobs, Chess.com, Twilio; quitado INBOX). Preferencia archivar. Protegidos intactos (FDA, personales, seguridad, facturas, reservas).", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
