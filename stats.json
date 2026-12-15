@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T21:03:00+01:00",
+  "updated_at": "2026-12-15T21:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 7,
@@ -9,9 +9,9 @@
   "spam_candidatos": 2,
   "feed": [
     {"agent": "lector", "msg": "Leídos últimos 2 días: 7 hilos en inbox. Formspree/FDA: 2 inscripciones confirmadas (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA. URGENTE Binance cierre entidad Spain 31 dic (convertir a USDC y retirar). ABANCA correspondencia pendiente. OKX solicitud TIN (deadline 13 feb 2027). ACY Securities daily x2 (sin transacciones). Ruido claro: 2 (Milfshakes promo, Grok self-notif).", "kind": "insc"},
+    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA. URGENTE Binance cierre entidad Spain 31 dic (convertir a USDC y retirar). ABANCA correspondencia pendiente. OKX solicitud TIN (deadline 13 feb 2027). ACY Securities daily x2 (sin transacciones). Ruido claro: 2 (Coinbase maintenance notice, Grok self-notif).", "kind": "insc"},
     {"agent": "avisador", "msg": "URGENTE: Binance: cierre ordenado entidad Spain 31 dic 2026 — convierte saldos fiat a USDC y retira activos cuanto antes (SEPA suspendido). ABANCA: correspondencia pendiente en banca móvil. OKX: indica NIF/TIN antes del 13 feb 2027. Inscripciones FDA protegidas intactas. ACY daily sin movimientos.", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos a ruido claro: Milfshakes (pop-up Madrid promo), Grok (notif pasada anterior).", "kind": ""},
+    {"agent": "detector", "msg": "2 candidatos a ruido claro: Coinbase (system maintenance 19 dic), Grok (notif pasada anterior).", "kind": ""},
     {"agent": "limpiador", "msg": "Archivados/eliminados: 2 en esta pasada (todos quitados de INBOX). Protegidos intactos (FDA, Binance urgente, ABANCA, OKX, ACY).", "kind": "clean"}
   ],
   "inscritos_fda": [
