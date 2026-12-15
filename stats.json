@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-15T19:10:00+01:00",
+  "updated_at": "2026-12-15T20:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 10,
+  "leidos": 8,
   "fda": 2,
   "importantes": 4,
-  "spam_borrados": 5,
-  "spam_candidatos": 5,
+  "spam_borrados": 4,
+  "spam_candidatos": 4,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 10 hilos en inbox. Formspree/FDA: 2 inscripciones confirmadas (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA. URGENTE Binance cierre entidad Spain 31 dic (convertir a USDC y retirar). ABANCA correspondencia pendiente. OKX solicitud TIN (deadline 13 feb 2027). ACY Securities daily (sin transacciones). Ruido claro: 5 (Chess.com promo, Roast Jobs newsletter, Artlist marketing, ING year wrap, Grok self-notif).", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 8 hilos en inbox. Formspree/FDA: 2 inscripciones confirmadas (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA. URGENTE Binance cierre entidad Spain 31 dic (convertir a USDC y retirar). ABANCA correspondencia pendiente. OKX solicitud TIN (deadline 13 feb 2027). ACY Securities daily (sin transacciones). Ruido claro: 4 (InfoJobs ofertas, Dropship promo, Grok self-notif x2).", "kind": "insc"},
     {"agent": "avisador", "msg": "URGENTE: Binance: cierre ordenado entidad Spain 31 dic 2026 — convierte saldos fiat a USDC y retira activos cuanto antes (SEPA suspendido). ABANCA: correspondencia pendiente en banca móvil. OKX: indica NIF/TIN antes del 13 feb 2027. Inscripciones FDA protegidas intactas. ACY daily sin movimientos.", "kind": "alert"},
-    {"agent": "detector", "msg": "5 candidatos a ruido claro: Chess.com (promo Year in Chess), Roast Jobs (newsletter working abroad), Artlist (AI Trend Report), ING (resumen año promo), Grok (notif pasada anterior).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 5 en esta pasada (todos quitados de INBOX). Protegidos intactos (FDA, Binance urgente, ABANCA, OKX, ACY).", "kind": "clean"}
+    {"agent": "detector", "msg": "4 candidatos a ruido claro: InfoJobs (ofertas Vendedor A Coruña), Dropship (marketing), Grok (notif pasada anterior x2).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 4 en esta pasada (todos quitados de INBOX). Protegidos intactos (FDA, Binance urgente, ABANCA, OKX, ACY).", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
