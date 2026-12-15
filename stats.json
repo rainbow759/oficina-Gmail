@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-15T15:15:00+01:00",
+  "updated_at": "2026-12-15T16:20:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 12,
+  "leidos": 8,
   "fda": 2,
   "importantes": 4,
-  "spam_borrados": 8,
-  "spam_candidatos": 8,
+  "spam_borrados": 3,
+  "spam_candidatos": 3,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 12 hilos en inbox. Formspree/FDA: 2 inscripciones confirmadas (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA. URGENTE Binance cierre entidad Spain 31 dic (convertir a USDC y retirar). ABANCA correspondencia pendiente. OKX solicitud TIN (deadline 13 feb 2027). ACY Securities daily (sin transacciones). Ruido claro: 8 (Substack follow + 7 notificaciones Grok de pasadas anteriores).", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 8 hilos en inbox. Formspree/FDA: 2 inscripciones confirmadas (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA. URGENTE Binance cierre entidad Spain 31 dic (convertir a USDC y retirar). ABANCA correspondencia pendiente. OKX solicitud TIN (deadline 13 feb 2027). ACY Securities daily (sin transacciones). Ruido claro: 3 (TikTok notif, El Corte Inglés promo, Grok self-notif).", "kind": "insc"},
     {"agent": "avisador", "msg": "URGENTE: Binance: cierre ordenado entidad Spain 31 dic 2026 — convierte saldos fiat a USDC y retira activos cuanto antes (SEPA suspendido). ABANCA: correspondencia pendiente en banca móvil. OKX: indica NIF/TIN antes del 13 feb 2027. Inscripciones FDA protegidas intactas. ACY daily sin movimientos.", "kind": "alert"},
-    {"agent": "detector", "msg": "8 candidatos a ruido claro: Substack (Estela followed), y 7 notificaciones de Grok (noreply@x.ai) sobre pasadas previas de limpieza.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 8 en esta pasada (todos archivados, quitados de INBOX). Protegidos intactos (FDA, Binance urgente, ABANCA, OKX, ACY).", "kind": "clean"}
+    {"agent": "detector", "msg": "3 candidatos a ruido claro: TikTok (Nina mensaje), El Corte Inglés (promo auriculares), Grok (notif pasada anterior).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 en esta pasada (todos archivados, quitados de INBOX). Protegidos intactos (FDA, Binance urgente, ABANCA, OKX, ACY).", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
