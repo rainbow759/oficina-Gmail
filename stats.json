@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-16T23:05:00+01:00",
+  "updated_at": "2026-12-17T00:04:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 19,
+  "leidos": 32,
   "fda": 2,
-  "importantes": 2,
-  "spam_borrados": 38,
-  "spam_candidatos": 0,
+  "importantes": 3,
+  "spam_borrados": 40,
+  "spam_candidatos": 2,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 19 hilos en inbox. Protegidos: LALIGA incidente seguridad, ticket Santander cajero (ingreso 10 EUR), FDA inscripciones (Paula y Mario). Resúmenes Grok operativos. Sin ruido promo nuevo.", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 FDA intactas. SEGURIDAD: LALIGA aviso incidente datos. RESERVA/FACTURA: Santander ticket digital cajero. Ruido claro: 0. Resúmenes Grok no tocados.", "kind": "insc"},
-    {"agent": "avisador", "msg": "SEGURIDAD: LALIGA incidente - acceso no autorizado a base de aficionados (email/ID y posiblemente alias/nombre/tel/país). No contraseñas ni datos bancarios. Vigila phishing. Nuevo: Ticket Santander ingreso efectivo 10 EUR en cajero (16/12). FDA protegidas. Ninguna otra alerta urgente.", "kind": "alert"},
-    {"agent": "detector", "msg": "0 candidatos a ruido claro en esta pasada. Inbox sin promos/newsletters/casino/dating nuevos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 0 en esta pasada. Protegidos intactos (LALIGA, Santander, FDA, Grok). Total acumulado spam_borrados: 38.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2 días: ~32 hilos en inbox. Protegidos: LALIGA incidente seguridad, ticket Santander ingreso 10 EUR, OKX TIN compliance (deadline 13 feb 2027), ACY statements, FDA intactas. Ruido: Chess.com promo, LinkedIn profile view.", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 FDA. SEGURIDAD: LALIGA aviso incidente datos personales (ID/email, posible alias/nombre/tel/país; no passwords/bank). FACTURA/RESERVA: Santander ticket digital cajero 10 EUR. COMPLIANCE: OKX TIN. Ruido claro: Chess.com promo y LinkedIn notificación. Resúmenes Grok no tocados.", "kind": "insc"},
+    {"agent": "avisador", "msg": "SEGURIDAD: LALIGA incidente 18 nov - acceso no autorizado base aficionados. Vigila phishing. Nuevo: Ticket Santander ingreso efectivo 10 EUR cajero (16/12). OKX: envía NIF antes 13 feb 2027 o restricción cuenta. FDA protegidas. Ninguna otra urgente.", "kind": "alert"},
+    {"agent": "detector", "msg": "2 candidatos a ruido claro: Chess.com (Trap Door Chess promo), LinkedIn (profile view notification). No casino/dating/spam agresivo nuevo.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 en esta pasada (Chess.com y LinkedIn, quitados de INBOX). Protegidos intactos (LALIGA, Santander, OKX, FDA, Grok, ACY). Total acumulado spam_borrados: 40.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
