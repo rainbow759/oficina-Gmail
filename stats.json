@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-16T13:05:52+01:00",
+  "updated_at": "2026-12-16T14:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 23,
+  "leidos": 22,
   "fda": 2,
   "importantes": 4,
-  "spam_borrados": 17,
-  "spam_candidatos": 3,
+  "spam_borrados": 18,
+  "spam_candidatos": 1,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 23 hilos en inbox (mayoría resúmenes Grok previos + 3 promos/marketing nuevas: Metricool plantilla, El Corte Inglés cupones, Adobe Acrobat). Protegidos: Binance urgente cierre, ABANCA correspondencia, OKX TIN, ACY daily (2). Formspree/FDA: 2 inscripciones confirmadas (Mario + Paula Beltran Maquez).", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA. URGENTE Binance cierre entidad Spain 31 dic (convertir a USDC y retirar, SEPA suspendido, comisiones desde 22 dic). ABANCA correspondencia pendiente. OKX solicitud TIN/NIF (deadline 13 feb 2027). ACY Securities daily. Resúmenes Grok operativos. Ruido claro: 3 (Metricool, El Corte Inglés, Adobe).", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 22 hilos en inbox (mayoría resúmenes Grok previos + 1 promo nueva: eDreams Prime). Protegidos: Binance urgente cierre, ABANCA correspondencia, OKX TIN, ACY daily (2). Formspree/FDA: 2 inscripciones confirmadas (Mario + Paula Beltran Maquez).", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA. URGENTE Binance cierre entidad Spain 31 dic (convertir a USDC y retirar, SEPA suspendido, comisiones desde 22 dic). ABANCA correspondencia pendiente. OKX solicitud TIN/NIF (deadline 13 feb 2027). ACY Securities daily. Resúmenes Grok operativos. Ruido claro: 1 (eDreams Prime promo).", "kind": "insc"},
     {"agent": "avisador", "msg": "URGENTE: Binance: cierre ordenado entidad Spain 31 dic 2026 — convierte saldos fiat a USDC y retira activos cuanto antes (SEPA suspendido, comisiones a partir del 22 dic). ABANCA: correspondencia pendiente en banca móvil. OKX: indica NIF/TIN antes del 13 feb 2027 o riesgo de restricción. Inscripciones FDA protegidas intactas. ACY daily sin transacciones nuevas.", "kind": "alert"},
-    {"agent": "detector", "msg": "3 candidatos a ruido claro: Metricool (plantilla gratis 2026/2027), El Corte Inglés (cupones descuento), Adobe Acrobat (promo documentos).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 en esta pasada (Metricool, El Corte Inglés, Adobe archivados, quitado INBOX). Protegidos intactos (FDA, Binance urgente, ABANCA, OKX, ACY, resúmenes Grok). Total acumulado spam_borrados: 17.", "kind": "clean"}
+    {"agent": "detector", "msg": "1 candidato a ruido claro: eDreams (promo Prime descuentos viajes).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 en esta pasada (eDreams archivado, quitado INBOX). Protegidos intactos (FDA, Binance urgente, ABANCA, OKX, ACY, resúmenes Grok). Total acumulado spam_borrados: 18.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
