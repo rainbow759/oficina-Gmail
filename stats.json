@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-16T08:10:00+01:00",
+  "updated_at": "2026-12-16T09:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 15,
+  "leidos": 17,
   "fda": 2,
-  "importantes": 5,
-  "spam_borrados": 4,
-  "spam_candidatos": 0,
+  "importantes": 4,
+  "spam_borrados": 5,
+  "spam_candidatos": 1,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 15 hilos en inbox (resúmenes Grok previos + alertas reales: Binance, ABANCA, OKX, ACY). Formspree/FDA: 2 inscripciones confirmadas (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA. URGENTE Binance cierre entidad Spain 31 dic (convertir a USDC y retirar, SEPA suspendido, comisiones desde 22 dic). ABANCA correspondencia pendiente. OKX solicitud TIN/NIF (deadline 13 feb 2027). ACY Securities daily (sin transacciones). Resúmenes Grok operativos. Ruido claro: 0.", "kind": "insc"},
-    {"agent": "avisador", "msg": "URGENTE: Binance: cierre ordenado entidad Spain 31 dic 2026 — convierte saldos fiat a USDC y retira activos cuanto antes (SEPA suspendido, comisiones a partir del 22 dic). ABANCA: correspondencia pendiente en banca móvil. OKX: indica NIF/TIN antes del 13 feb 2027 o riesgo de restricción. Inscripciones FDA protegidas intactas. ACY daily sin movimientos.", "kind": "alert"},
-    {"agent": "detector", "msg": "0 candidatos a ruido claro en esta pasada. Inbox limpia de promo/newsletter/casino/dating. Solo resúmenes Grok y alertas reales.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 0 en esta pasada. Protegidos intactos (FDA, Binance urgente, ABANCA, OKX, ACY, resúmenes Grok). Total acumulado spam_borrados: 4.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 17 hilos en inbox (resúmenes Grok previos + alertas reales: Binance urgente, ABANCA, OKX, ACY). Formspree/FDA: 2 inscripciones confirmadas (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA. URGENTE Binance cierre entidad Spain 31 dic (convertir a USDC y retirar, SEPA suspendido, comisiones desde 22 dic). ABANCA correspondencia pendiente. OKX solicitud TIN/NIF (deadline 13 feb 2027). ACY Securities daily (posición abierta pequeña). Resúmenes Grok operativos. Ruido claro: 1 (Owlead promo).", "kind": "insc"},
+    {"agent": "avisador", "msg": "URGENTE: Binance: cierre ordenado entidad Spain 31 dic 2026 — convierte saldos fiat a USDC y retira activos cuanto antes (SEPA suspendido, comisiones a partir del 22 dic). ABANCA: correspondencia pendiente en banca móvil. OKX: indica NIF/TIN antes del 13 feb 2027 o riesgo de restricción. Inscripciones FDA protegidas intactas. ACY daily sin transacciones nuevas.", "kind": "alert"},
+    {"agent": "detector", "msg": "1 candidato a ruido claro: Owlead <news@owlead.com> 'What to do to get more customers from ☾' (promo/newsletter, CATEGORY_PROMOTIONS).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 en esta pasada (Owlead promo archivado, quitado INBOX). Protegidos intactos (FDA, Binance urgente, ABANCA, OKX, ACY, resúmenes Grok). Total acumulado spam_borrados: 5.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
