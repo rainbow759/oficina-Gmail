@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-16T22:05:00+01:00",
+  "updated_at": "2026-12-16T23:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 23,
+  "leidos": 19,
   "fda": 2,
-  "importantes": 1,
+  "importantes": 2,
   "spam_borrados": 38,
-  "spam_candidatos": 1,
+  "spam_candidatos": 0,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 23 hilos en inbox. Ruido claro: Creative Fabrica promo wrapping paper. Protegidos: LALIGA incidente seguridad, FDA inscripciones (Paula y Mario), resúmenes Grok operativos.", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 FDA intactas. SEGURIDAD: LALIGA aviso incidente datos personales (18 nov). Ruido claro: 1 (Creative Fabrica marketing). Resúmenes Grok no tocados.", "kind": "insc"},
-    {"agent": "avisador", "msg": "SEGURIDAD: LALIGA incidente - acceso no autorizado a base de aficionados (email/ID y posiblemente alias/nombre/tel/país). No contraseñas ni datos bancarios. Vigila phishing. FDA protegidas. Ninguna otra alerta urgente nueva.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato a ruido claro: Creative Fabrica (hi@creativefabrica.com promo freebies).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 en esta pasada (Creative Fabrica: quitado INBOX). Protegidos intactos (LALIGA, FDA, Grok). Total acumulado spam_borrados: 38.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 19 hilos en inbox. Protegidos: LALIGA incidente seguridad, ticket Santander cajero (ingreso 10 EUR), FDA inscripciones (Paula y Mario). Resúmenes Grok operativos. Sin ruido promo nuevo.", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 FDA intactas. SEGURIDAD: LALIGA aviso incidente datos. RESERVA/FACTURA: Santander ticket digital cajero. Ruido claro: 0. Resúmenes Grok no tocados.", "kind": "insc"},
+    {"agent": "avisador", "msg": "SEGURIDAD: LALIGA incidente - acceso no autorizado a base de aficionados (email/ID y posiblemente alias/nombre/tel/país). No contraseñas ni datos bancarios. Vigila phishing. Nuevo: Ticket Santander ingreso efectivo 10 EUR en cajero (16/12). FDA protegidas. Ninguna otra alerta urgente.", "kind": "alert"},
+    {"agent": "detector", "msg": "0 candidatos a ruido claro en esta pasada. Inbox sin promos/newsletters/casino/dating nuevos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 0 en esta pasada. Protegidos intactos (LALIGA, Santander, FDA, Grok). Total acumulado spam_borrados: 38.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
