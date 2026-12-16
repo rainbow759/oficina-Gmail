@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-16T21:05:00+01:00",
+  "updated_at": "2026-12-16T22:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 25,
+  "leidos": 23,
   "fda": 2,
-  "importantes": 2,
-  "spam_borrados": 37,
-  "spam_candidatos": 2,
+  "importantes": 1,
+  "spam_borrados": 38,
+  "spam_candidatos": 1,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 25 hilos en inbox. Ruido claro: LinkedIn notificaciones, ChatGPT promo. Protegidos: LALIGA incidente seguridad, ticket Santander, FDA inscripciones (anteriores), resúmenes Grok.", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 FDA intactas. SEGURIDAD: LALIGA aviso incidente datos. Ticket real Santander. Ruido claro: 2 (LinkedIn, ChatGPT marketing). Resúmenes operativos Grok no tocados.", "kind": "insc"},
-    {"agent": "avisador", "msg": "SEGURIDAD: LALIGA incidente 18 nov - acceso no autorizado a datos aficionados (email/ID y posiblemente más). Vigila phishing. Ticket Santander: ingreso 10€ en cajero (informativo, protegido). FDA protegidas. Ninguna otra alerta urgente nueva.", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos a ruido claro: LinkedIn (updates-noreply), ChatGPT (noreply@email.openai.com promo).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 en esta pasada (LinkedIn, ChatGPT: quitado INBOX). Protegidos intactos (LALIGA, Santander, FDA, Grok). Total acumulado spam_borrados: 37.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 23 hilos en inbox. Ruido claro: Creative Fabrica promo wrapping paper. Protegidos: LALIGA incidente seguridad, FDA inscripciones (Paula y Mario), resúmenes Grok operativos.", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 FDA intactas. SEGURIDAD: LALIGA aviso incidente datos personales (18 nov). Ruido claro: 1 (Creative Fabrica marketing). Resúmenes Grok no tocados.", "kind": "insc"},
+    {"agent": "avisador", "msg": "SEGURIDAD: LALIGA incidente - acceso no autorizado a base de aficionados (email/ID y posiblemente alias/nombre/tel/país). No contraseñas ni datos bancarios. Vigila phishing. FDA protegidas. Ninguna otra alerta urgente nueva.", "kind": "alert"},
+    {"agent": "detector", "msg": "1 candidato a ruido claro: Creative Fabrica (hi@creativefabrica.com promo freebies).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 en esta pasada (Creative Fabrica: quitado INBOX). Protegidos intactos (LALIGA, FDA, Grok). Total acumulado spam_borrados: 38.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
