@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-16T03:03:00+01:00",
+  "updated_at": "2026-12-16T04:03:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 10,
+  "leidos": 12,
   "fda": 2,
-  "importantes": 4,
-  "spam_borrados": 3,
-  "spam_candidatos": 0,
+  "importantes": 5,
+  "spam_borrados": 4,
+  "spam_candidatos": 1,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 10 hilos en inbox. Formspree/FDA: 2 inscripciones confirmadas (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA. URGENTE Binance cierre entidad Spain 31 dic (convertir a USDC y retirar). ABANCA correspondencia pendiente. OKX solicitud TIN (deadline 13 feb 2027). ACY Securities daily x2 (sin transacciones). Resúmenes Grok operativos. Ruido claro: 0.", "kind": "insc"},
-    {"agent": "avisador", "msg": "URGENTE: Binance: cierre ordenado entidad Spain 31 dic 2026 — convierte saldos fiat a USDC y retira activos cuanto antes (SEPA suspendido). ABANCA: correspondencia pendiente en banca móvil. OKX: indica NIF/TIN antes del 13 feb 2027. Inscripciones FDA protegidas intactas. ACY daily sin movimientos.", "kind": "alert"},
-    {"agent": "detector", "msg": "0 candidatos a ruido claro en esta pasada. Inbox limpio de promo/newsletter/casino/dating.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 0 en esta pasada. Protegidos intactos (FDA, Binance urgente, ABANCA, OKX, ACY, resúmenes Grok). Total acumulado spam_borrados: 3.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 12 hilos en inbox. Formspree/FDA: 2 inscripciones confirmadas (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA. URGENTE Binance cierre entidad Spain 31 dic (convertir a USDC y retirar, SEPA suspendido). ABANCA correspondencia pendiente. OKX solicitud TIN/NIF (deadline 13 feb 2027). ACY Securities daily x2 (sin transacciones). Resúmenes Grok operativos. Ruido claro: 1 promo Creative Fabrica.", "kind": "insc"},
+    {"agent": "avisador", "msg": "URGENTE: Binance: cierre ordenado entidad Spain 31 dic 2026 — convierte saldos fiat a USDC y retira activos cuanto antes (SEPA suspendido, comisiones a partir del 22 dic). ABANCA: correspondencia pendiente en banca móvil. OKX: indica NIF/TIN antes del 13 feb 2027 o riesgo de restricción. Inscripciones FDA protegidas intactas. ACY daily sin movimientos.", "kind": "alert"},
+    {"agent": "detector", "msg": "1 candidato a ruido claro: Creative Fabrica free picks promo (Snowman PNG etc.).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 en esta pasada (Creative Fabrica promo archivado). Protegidos intactos (FDA, Binance urgente, ABANCA, OKX, ACY, resúmenes Grok). Total acumulado spam_borrados: 4.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
