@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-16T15:09:17+01:00",
+  "updated_at": "2026-12-16T16:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 24,
+  "leidos": 25,
   "fda": 2,
-  "importantes": 5,
-  "spam_borrados": 20,
-  "spam_candidatos": 2,
+  "importantes": 4,
+  "spam_borrados": 24,
+  "spam_candidatos": 4,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 24 hilos en inbox (mayoría resúmenes Grok previos + 2 ruido nuevo: Substack follow + beehiiv product). Protegidos: Binance urgente cierre, ABANCA correspondencia, OKX TIN, ACY daily (2). Formspree/FDA: 2 inscripciones confirmadas (Mario + Paula Beltran Maquez).", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA. URGENTE Binance cierre entidad Spain 31 dic (convertir a USDC y retirar, SEPA suspendido, comisiones desde 22 dic). ABANCA correspondencia pendiente. OKX solicitud TIN/NIF (deadline 13 feb 2027). ACY Securities daily. Resúmenes Grok operativos. Ruido claro: 2 (Substack follow notification, beehiiv marketing).", "kind": "insc"},
-    {"agent": "avisador", "msg": "URGENTE: Binance: cierre ordenado entidad Spain 31 dic 2026 — convierte saldos fiat a USDC y retira activos cuanto antes (SEPA suspendido, comisiones a partir del 22 dic). ABANCA: correspondencia pendiente en banca móvil. OKX: indica NIF/TIN antes del 13 feb 2027 o riesgo de restricción. Inscripciones FDA protegidas intactas. ACY daily sin transacciones nuevas.", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos a ruido claro: Substack (Meri followed you) y beehiiv (upload complete / product update).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 en esta pasada (Substack y beehiiv archivados, quitado INBOX). Protegidos intactos (FDA, Binance urgente, ABANCA, OKX, ACY, resúmenes Grok). Total acumulado spam_borrados: 20.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 25 hilos en inbox (mayoría resúmenes Grok previos + 4 ruido nuevo: bunq promo, Great.com slots, Zendrop, Bulk Genetics). Protegidos: LALIGA incidente seguridad datos, OKX TIN, ACY daily confirmation. Formspree/FDA: 2 inscripciones confirmadas (Mario + Paula Beltran Maquez).", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA. SEGURIDAD: LALIGA aviso de acceso no autorizado a base de datos de aficionados (email, ID, posible nombre/teléfono). OKX solicitud TIN/NIF (deadline 13 feb 2027). ACY Securities daily. Resúmenes Grok operativos. Ruido claro: 4 (bunq interés, casino slots, Zendrop AI marketing, Bulk Genetics promo semillas).", "kind": "insc"},
+    {"agent": "avisador", "msg": "SEGURIDAD: LALIGA informa de incidente de seguridad (18 nov) con acceso no autorizado a datos de aficionados (tu email/ID y posiblemente más). Recomienda precaución con posibles suplantaciones. OKX: indica NIF/TIN antes del 13 feb 2027 o riesgo de restricción. Inscripciones FDA protegidas intactas. ACY daily sin transacciones nuevas.", "kind": "alert"},
+    {"agent": "detector", "msg": "4 candidatos a ruido claro: bunq (tipo de interés subido), Great.com (free Christmas slots - casino), Zendrop (AI customers marketing), Bulk Genetics (promo Hindu Kush semillas).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 4 en esta pasada (bunq, Great.com, Zendrop, Bulk Genetics archivados quitando INBOX; Great.com además marcado SPAM). Protegidos intactos (FDA, LALIGA, OKX, ACY, resúmenes Grok). Total acumulado spam_borrados: 24.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
