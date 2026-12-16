@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-16T19:05:00+01:00",
+  "updated_at": "2026-12-16T20:04:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 25,
   "fda": 2,
-  "importantes": 1,
-  "spam_borrados": 31,
-  "spam_candidatos": 1,
+  "importantes": 2,
+  "spam_borrados": 35,
+  "spam_candidatos": 4,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 25 hilos en inbox. Ruido claro: SPINWINNERS casino (giros gratis Mega Casino). Protegidos: LALIGA incidente seguridad datos personales, ticket Santander ingreso 10€ cajero, confirmación ACY trading, resúmenes Grok previos. FDA: 2 inscripciones confirmadas (Mario + Paula).", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 FDA intactas. SEGURIDAD: LALIGA aviso incidente 18 nov (acceso no autorizado a base aficionados: email/ID y posiblemente más). Ticket real Santander (ingreso efectivo). Ruido claro: 1 promo casino agresiva (SPINWINNERS). Resúmenes operativos Grok no tocados.", "kind": "insc"},
-    {"agent": "avisador", "msg": "SEGURIDAD IMPORTANTE: LALIGA informa incidente 18 nov - acceso no autorizado a datos de aficionados (tu email/ID y posiblemente nombre/tel/país). Notificado a AEPD y Policía. Vigila posibles phishing/suplantaciones. No piden contraseñas ni pagos. FDA protegidas. Ninguna otra alerta urgente nueva.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato a ruido claro: SPINWINNERS (minijuego/giros gratis casino Mega Casino).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 en esta pasada (SPINWINNERS: quitado INBOX + marcado SPAM por casino agresivo). Protegidos intactos (LALIGA, Santander, FDA, Grok). Total acumulado spam_borrados: 31.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 25 hilos en inbox. Ruido claro: InfoJobs alertas empleo, LinkedIn notificaciones, Dropship live call, Tablondeanuncios solicitud anuncio. Protegidos: LALIGA incidente seguridad, ticket Santander ingreso 10€ cajero, FDA 2 inscripciones, resúmenes Grok.", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 FDA intactas. SEGURIDAD: LALIGA aviso incidente datos. Ticket real Santander (ingreso efectivo 10€). Ruido claro: 4 (job alerts, LinkedIn, Dropship promo, classifieds notification). Resúmenes operativos Grok no tocados.", "kind": "insc"},
+    {"agent": "avisador", "msg": "SEGURIDAD: LALIGA incidente 18 nov - acceso no autorizado a datos aficionados (email/ID y posiblemente más). Vigila phishing. Ticket Santander: ingreso 10€ en cajero (informativo, protegido). FDA protegidas. Ninguna otra alerta urgente nueva.", "kind": "alert"},
+    {"agent": "detector", "msg": "4 candidatos a ruido claro: InfoJobs (ofertas Vendedor A Coruña), LinkedIn (searches), Dropship (community live call), Tablondeanuncios (solicitud anuncio).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 4 en esta pasada (InfoJobs, LinkedIn, Dropship, Tablondeanuncios: quitado INBOX). Protegidos intactos (LALIGA, Santander, FDA, Grok). Total acumulado spam_borrados: 35.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
