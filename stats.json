@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-16T16:10:00+01:00",
+  "updated_at": "2026-12-16T18:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 25,
   "fda": 2,
-  "importantes": 4,
-  "spam_borrados": 24,
-  "spam_candidatos": 4,
+  "importantes": 1,
+  "spam_borrados": 30,
+  "spam_candidatos": 6,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 25 hilos en inbox (mayoría resúmenes Grok previos + 4 ruido nuevo: bunq promo, Great.com slots, Zendrop, Bulk Genetics). Protegidos: LALIGA incidente seguridad datos, OKX TIN, ACY daily confirmation. Formspree/FDA: 2 inscripciones confirmadas (Mario + Paula Beltran Maquez).", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA. SEGURIDAD: LALIGA aviso de acceso no autorizado a base de datos de aficionados (email, ID, posible nombre/teléfono). OKX solicitud TIN/NIF (deadline 13 feb 2027). ACY Securities daily. Resúmenes Grok operativos. Ruido claro: 4 (bunq interés, casino slots, Zendrop AI marketing, Bulk Genetics promo semillas).", "kind": "insc"},
-    {"agent": "avisador", "msg": "SEGURIDAD: LALIGA informa de incidente de seguridad (18 nov) con acceso no autorizado a datos de aficionados (tu email/ID y posiblemente más). Recomienda precaución con posibles suplantaciones. OKX: indica NIF/TIN antes del 13 feb 2027 o riesgo de restricción. Inscripciones FDA protegidas intactas. ACY daily sin transacciones nuevas.", "kind": "alert"},
-    {"agent": "detector", "msg": "4 candidatos a ruido claro: bunq (tipo de interés subido), Great.com (free Christmas slots - casino), Zendrop (AI customers marketing), Bulk Genetics (promo Hindu Kush semillas).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 4 en esta pasada (bunq, Great.com, Zendrop, Bulk Genetics archivados quitando INBOX; Great.com además marcado SPAM). Protegidos intactos (FDA, LALIGA, OKX, ACY, resúmenes Grok). Total acumulado spam_borrados: 24.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 25 hilos en inbox. Nuevos ruido: OKX retos/premios, El Corte Inglés Navidad, Carrefour cupón, Formspree marketing, InfoJobs ofertas, Oaseeds newsletter. Protegido: LALIGA incidente seguridad datos. Resúmenes Grok previos. FDA: 2 inscripciones confirmadas (Mario + Paula).", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 FDA intactas. SEGURIDAD: LALIGA aviso de acceso no autorizado (18 nov) a base de datos aficionados (email, ID, posible nombre/teléfono/país; sin contraseñas/tarjetas). Resúmenes operativos Grok. Ruido claro: 6 promos/newsletters/marketing (OKX, Corte Inglés, Carrefour, Formspree promo, InfoJobs, Oaseeds).", "kind": "insc"},
+    {"agent": "avisador", "msg": "SEGURIDAD IMPORTANTE: LALIGA informa incidente 18 nov - acceso no autorizado a datos de aficionados (tu email/ID y posiblemente más). Han notificado a AEPD y Policía. Recomienda vigilancia ante posibles suplantaciones/phishing. No piden contraseñas ni pagos. FDA protegidas. Ninguna otra alerta urgente nueva.", "kind": "alert"},
+    {"agent": "detector", "msg": "6 candidatos a ruido claro: OKX (premios retos), El Corte Inglés (regalos Navidad), Carrefour (cupón 8€), Formspree (marketing validación), InfoJobs (22 ofertas), Oaseeds (newsletter historia).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 6 en esta pasada (todos quitando INBOX; ninguno a TRASH/SPAM agresivo). Protegidos intactos (LALIGA, FDA, resúmenes Grok). Total acumulado spam_borrados: 30.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
