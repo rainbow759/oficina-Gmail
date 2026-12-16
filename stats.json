@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-16T10:10:00+01:00",
+  "updated_at": "2026-12-16T11:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 21,
+  "leidos": 20,
   "fda": 2,
-  "importantes": 4,
-  "spam_borrados": 8,
-  "spam_candidatos": 3,
+  "importantes": 5,
+  "spam_borrados": 10,
+  "spam_candidatos": 2,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 21 hilos en inbox (mayoría resúmenes Grok previos + alertas reales: Binance urgente, ABANCA, OKX, ACY, InfoJobs). Formspree/FDA: 2 inscripciones confirmadas (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA. URGENTE Binance cierre entidad Spain 31 dic (convertir a USDC y retirar, SEPA suspendido, comisiones desde 22 dic). ABANCA correspondencia pendiente. OKX solicitud TIN/NIF (deadline 13 feb 2027). ACY Securities daily. Resúmenes Grok operativos. Ruido claro: 3 (Kahoot, LinkedIn Premium, Substack).", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 20 hilos en inbox (mayoría resúmenes Grok previos + alertas reales: Binance urgente, ABANCA, OKX, ACY, 2 InfoJobs). Formspree/FDA: 2 inscripciones confirmadas (Mario 11 dic + Paula Beltran Maquez 12 dic).", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 inscripciones FDA. URGENTE Binance cierre entidad Spain 31 dic (convertir a USDC y retirar, SEPA suspendido, comisiones desde 22 dic). ABANCA correspondencia pendiente. OKX solicitud TIN/NIF (deadline 13 feb 2027). ACY Securities daily (2). Resúmenes Grok operativos. Ruido claro: 2 (InfoJobs alertas empleo A Coruña y Lugo).", "kind": "insc"},
     {"agent": "avisador", "msg": "URGENTE: Binance: cierre ordenado entidad Spain 31 dic 2026 — convierte saldos fiat a USDC y retira activos cuanto antes (SEPA suspendido, comisiones a partir del 22 dic). ABANCA: correspondencia pendiente en banca móvil. OKX: indica NIF/TIN antes del 13 feb 2027 o riesgo de restricción. Inscripciones FDA protegidas intactas. ACY daily sin transacciones nuevas.", "kind": "alert"},
-    {"agent": "detector", "msg": "3 candidatos a ruido claro: Kahoot! feedback survey, LinkedIn Premium member thanks/trial, Substack new follower notification.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 en esta pasada (Kahoot, LinkedIn, Substack archivados, quitado INBOX). Protegidos intactos (FDA, Binance urgente, ABANCA, OKX, ACY, InfoJobs, resúmenes Grok). Total acumulado spam_borrados: 8.", "kind": "clean"}
+    {"agent": "detector", "msg": "2 candidatos a ruido claro: alertas de empleo InfoJobs (A Coruña y Lugo).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 en esta pasada (InfoJobs A Coruña y Lugo archivados, quitado INBOX). Protegidos intactos (FDA, Binance urgente, ABANCA, OKX, ACY, resúmenes Grok). Total acumulado spam_borrados: 10.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
