@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-17T04:03:00+01:00",
+  "updated_at": "2026-12-17T05:03:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 26,
+  "leidos": 25,
   "fda": 2,
-  "importantes": 5,
+  "importantes": 4,
   "spam_borrados": 41,
   "spam_candidatos": 0,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: ~25 hilos en inbox. Protegidos: LALIGA seguridad, Santander ticket cajero 10EUR, ACY Daily Confirmation, Lindy pago fallido, OKX NIF. FDA intactas (2). Mayores Grok reports de pasadas anteriores.", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 FDA. SEGURIDAD: LALIGA incidente datos (18 nov, ID/email afectados). FACTURA: Santander ingreso efectivo 10EUR cajero 16/12 18:18 auth C99D03. STATEMENT: ACY trading (posición Anthropic buy 0.01, P/L +0.39EUR). SERVICIO: Lindy pago no procesado. COMPLIANCE: OKX solicita NIF antes 13 feb 2027. Ruido claro: 0. Grok reports no tocados.", "kind": "insc"},
-    {"agent": "avisador", "msg": "LALIGA: incidente de seguridad 18 nov, datos ID/email extraídos (no passwords/bancarios), atento a phishing. Lindy: pago fallido, actualiza método de pago. OKX: indica NIF (TIN) antes 13/02/2027. Santander: ticket ingreso 10EUR. ACY: daily statement con posición abierta. FDA protegidas.", "kind": "alert"},
-    {"agent": "detector", "msg": "0 candidatos a ruido claro en esta pasada. Inbox limpio de promos/newsletters/casino/dating nuevas.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 0. Protegidos intactos (LALIGA, Santander, ACY, Lindy, OKX, FDA, Grok). Total acumulado spam_borrados: 41.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 25 hilos en inbox. Protegidos activos: LALIGA incidente seguridad, Santander ticket ingreso 10EUR, ACY Daily Confirmation (posición Anthropic), Lindy pago fallido. FDA intactas (2). Mayores reportes Grok de pasadas previas.", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 FDA. SEGURIDAD: LALIGA acceso no autorizado 18 nov (ID/email afectados, no passwords/bancarios). FACTURA: Santander ingreso efectivo 10EUR cajero 16/12 18:18 auth C99D03. STATEMENT: ACY trading (buy Anthropic 0.01 @90.24, floating P/L +0.39EUR). SERVICIO: Lindy último pago no procesado. Ruido claro: 0. Grok reports no tocados.", "kind": "insc"},
+    {"agent": "avisador", "msg": "LALIGA: incidente seguridad 18 nov, datos ID/email extraídos — atento a phishing (no piden contraseñas/pagos). Lindy: pago fallido, actualiza método de pago para que sigan las requests. Santander: ticket digital ingreso 10EUR. ACY: daily statement con posición abierta Anthropic. FDA protegidas.", "kind": "alert"},
+    {"agent": "detector", "msg": "0 candidatos a ruido claro en esta pasada. Inbox sin promos/newsletters/casino/dating nuevas.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 0. Protegidos intactos (LALIGA, Santander, ACY, Lindy, FDA, Grok). Total acumulado spam_borrados: 41.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
