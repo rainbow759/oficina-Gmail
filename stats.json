@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-17T08:05:00+01:00",
+  "updated_at": "2026-12-17T09:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 22,
+  "leidos": 25,
   "fda": 2,
-  "importantes": 3,
+  "importantes": 4,
   "spam_borrados": 41,
   "spam_candidatos": 0,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: ~22 hilos en inbox. Protegidos activos: Lindy pago fallido, Santander ticket ingreso 10EUR, ACY Daily Confirmation (posición Anthropic). FDA intactas (2). Reportes Grok de pasadas previas.", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 FDA. BILLING: Lindy payment didn't go through (actualizar método). FACTURA: Santander ingreso efectivo 10EUR cajero 16/12 18:18 auth C99D03. STATEMENT: ACY trading (buy Anthropic 0.01 @90.24, floating P/L +0.39EUR). Ruido claro: 0. Grok reports no tocados (dudosos).", "kind": "insc"},
-    {"agent": "avisador", "msg": "Lindy: pago fallido, actualiza método de pago para que sigan las requests. Santander: ticket digital ingreso 10EUR. ACY: daily statement con posición abierta Anthropic. FDA protegidas.", "kind": "alert"},
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 25 hilos en inbox. Protegidos activos: Lindy pago fallido, Santander ticket ingreso 10EUR, ACY Daily Confirmation (posición Anthropic), LALIGA incidente seguridad datos. FDA intactas (2). Reportes Grok de pasadas previas.", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 FDA. BILLING: Lindy payment didn't go through (actualizar método). FACTURA: Santander ingreso efectivo 10EUR cajero 16/12 18:18 auth C99D03. STATEMENT: ACY trading (buy Anthropic 0.01 @90.24, floating P/L +0.39EUR). SEGURIDAD: LALIGA acceso no autorizado a datos aficionados (email, ID, posible nombre/tel). Ruido claro: 0. Grok reports no tocados (dudosos).", "kind": "insc"},
+    {"agent": "avisador", "msg": "Lindy: pago fallido, actualiza método de pago. Santander: ticket digital ingreso 10EUR. ACY: daily statement con posición abierta Anthropic. LALIGA: incidente de seguridad que afecta datos personales (revisar recomendaciones). FDA protegidas.", "kind": "alert"},
     {"agent": "detector", "msg": "0 candidatos a ruido claro en esta pasada. Inbox sin promos/newsletters/casino/dating nuevas. Reportes Grok y alertas de cuenta dejados intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 0. Protegidos intactos (Lindy, Santander, ACY, FDA, Grok). Total acumulado spam_borrados: 41.", "kind": "clean"}
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 0. Protegidos intactos (Lindy, Santander, ACY, LALIGA, FDA, Grok). Total acumulado spam_borrados: 41.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
