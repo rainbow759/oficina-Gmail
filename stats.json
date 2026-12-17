@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-17T16:15:00+01:00",
+  "updated_at": "2026-12-17T17:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 6,
+  "leidos": 8,
   "fda": 2,
   "importantes": 5,
-  "spam_borrados": 105,
-  "spam_candidatos": 1,
+  "spam_borrados": 108,
+  "spam_candidatos": 3,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 6 hilos en inbox. Protegidos: LALIGA incidente seguridad, Lindy pago fallido, 2x ACY Daily Confirmation, Santander ticket cajero. FDA intactas (2). Ruido: 1 reporte Grok auto.", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 FDA (Paula Beltran Maquez 3 entradas Tanda 1 paulabelmaq@gmail.com, Mario 1 entrada Tanda 1). SEGURIDAD: LALIGA acceso no autorizado a datos aficionados (email/ID/posible nombre-tel; no passwords/bancos). BILLING: Lindy payment didn't go through. STATEMENT: ACY trading daily (15 y 16 dic). BANK: Santander ticket digital cajero (ingreso 10 EUR). Ruido: 1 reporte automático Grok noreply@x.ai.", "kind": "insc"},
-    {"agent": "avisador", "msg": "LALIGA: incidente de seguridad (datos personales afectados, no contraseñas/bancos). Revisa y desconfía de contactos. Lindy: pago fallido, actualiza método de pago. ACY: daily confirmations. Santander: ticket ingreso cajero. FDA protegidas.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato a ruido claro: reporte automático Grok (noreply@x.ai) de pasada anterior.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (archivado quitando INBOX). Protegidos intactos. Total acumulado spam_borrados: 105.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 8 hilos en inbox. Protegidos: LALIGA incidente seguridad, Lindy pago fallido, 2x ACY Daily Confirmation, Santander ticket cajero. FDA intactas (2). Ruido detectado: 3 (Grok auto, InfoJobs ofertas, Oaseeds promo).", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 FDA (Paula Beltran Maquez 3 entradas Tanda 1 paulabelmaq@gmail.com, Mario 1 entrada Tanda 1). SEGURIDAD: LALIGA acceso no autorizado a datos aficionados. BILLING: Lindy payment didn't go through. STATEMENT: ACY trading daily (15 y 16 dic). BANK: Santander ticket digital cajero. Ruido: Grok noreply@x.ai reporte, InfoJobs ofertas genéricas, Oaseeds marketing seeds.", "kind": "insc"},
+    {"agent": "avisador", "msg": "LALIGA: incidente de seguridad (datos personales afectados, no contraseñas/bancos). Revisa. Lindy: pago fallido, actualiza método de pago. ACY: daily confirmations. Santander: ticket ingreso cajero. FDA protegidas.", "kind": "alert"},
+    {"agent": "detector", "msg": "3 candidatos a ruido claro: reporte automático Grok (noreply@x.ai), InfoJobs ofertas de trabajo, Oaseeds newsletter/marketing.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 (archivados quitando INBOX). Protegidos intactos. Total acumulado spam_borrados: 108.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
