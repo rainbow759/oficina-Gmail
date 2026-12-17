@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-17T02:10:00+01:00",
+  "updated_at": "2026-12-17T03:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 25,
   "fda": 2,
-  "importantes": 4,
-  "spam_borrados": 40,
-  "spam_candidatos": 0,
+  "importantes": 3,
+  "spam_borrados": 41,
+  "spam_candidatos": 1,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 25 hilos en inbox. Protegidos: LALIGA incidente seguridad datos personales (18 nov), ticket Santander ingreso 10 EUR (16/12), ACY Daily Confirmation, Lindy payment failed. FDA intactas (2). Muchos resúmenes Grok previos. Sin ruido claro nuevo.", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 FDA. SEGURIDAD: LALIGA acceso no autorizado base aficionados (ID/email, posible alias/nombre/tel/país; no passwords/bank). FACTURA: Santander ticket digital cajero 10 EUR (16/12 18:18, auth C99D03). STATEMENT: ACY trading daily. SERVICIO: Lindy pago fallido (actualizar billing). Ruido claro: ninguno. Resúmenes Grok no tocados.", "kind": "insc"},
-    {"agent": "avisador", "msg": "SEGURIDAD: LALIGA incidente 18 nov - acceso no autorizado. Vigila phishing (no facilitéis datos/contraseñas/códigos). Ticket Santander: ingreso efectivo 10 EUR cajero (16/12 18:18). Lindy: pago no procesado, actualiza método de pago para que sigan las requests. ACY statement OK. FDA protegidas. Ninguna otra urgente.", "kind": "alert"},
-    {"agent": "detector", "msg": "0 candidatos a ruido claro en esta pasada. No promo/newsletter/casino/dating/ofertas genéricas nuevas. Lindy etiquetado PROMOTIONS pero contenido es aviso de pago fallido de servicio real → no tocado.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 0 en esta pasada. Protegidos intactos (LALIGA, Santander, ACY, Lindy, FDA, Grok). Total acumulado spam_borrados: 40.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 25 hilos en inbox. Protegidos: Lindy payment failed, ACY Daily Confirmation, Santander ticket cajero 10 EUR. FDA intactas (2). Muchos resúmenes Grok previos. Nuevo ruido: Creative Fabrica promo.", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 FDA. SERVICIO: Lindy pago fallido (actualizar billing). STATEMENT: ACY trading daily (posición Anthropic). FACTURA: Santander ticket digital cajero 10 EUR (16/12 18:18, auth C99D03). Ruido claro: 1 promo Creative Fabrica (free PNG picks). Grok reports no tocados.", "kind": "insc"},
+    {"agent": "avisador", "msg": "Lindy: pago no procesado, actualiza método de pago para que sigan las requests. Ticket Santander: ingreso efectivo 10 EUR cajero (16/12 18:18). ACY statement: posición abierta, P/L flotante 0.39 EUR. FDA protegidas. Ninguna otra urgente.", "kind": "alert"},
+    {"agent": "detector", "msg": "1 candidato a ruido claro: Creative Fabrica 'Today's free picks' promo PNG designs.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (Creative Fabrica promo, quitado INBOX). Protegidos intactos (Lindy, Santander, ACY, FDA, Grok). Total acumulado spam_borrados: 41.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
