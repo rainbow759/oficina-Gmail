@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-17T22:04:00+01:00",
+  "updated_at": "2026-12-17T23:04:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 8,
+  "leidos": 9,
   "fda": 2,
-  "importantes": 6,
+  "importantes": 5,
   "spam_borrados": 121,
   "spam_candidatos": 0,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 8 hilos en inbox (incluye 2 reportes previos de Grok). Protegidos: Discord cuenta programada eliminación 18 dic, LALIGA incidente seguridad, Lindy pago fallido, 2x ACY Daily Confirmation, Santander ticket cajero. FDA intactas (2). No ruido claro detectado.", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 FDA (Paula Beltran Maquez 3 entradas Tanda 1 paulabelmaq@gmail.com, Mario 1 entrada Tanda 1). SEGURIDAD/URGENTE: Discord account deletion Dec 18 — login to keep. LALIGA acceso no autorizado a datos aficionados. BILLING: Lindy payment didn't go through. STATEMENT: ACY trading daily (15 y 16 dic). BANK: Santander ticket digital cajero. Sin ruido promo/newsletter/casino/dating.", "kind": "insc"},
-    {"agent": "avisador", "msg": "URGENTE: Discord — tu cuenta (rainbow_52415) programada para eliminación el 18 dic 2026. Inicia sesión para conservarla. LALIGA: incidente de seguridad (datos personales afectados). Revisa. Lindy: pago fallido, actualiza método de pago. ACY: daily confirmations. Santander: ticket ingreso cajero. FDA protegidas.", "kind": "alert"},
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 9 hilos en inbox. Protegidos: Discord cuenta programada eliminación 18 dic (rainbow_52415), LALIGA incidente seguridad datos personales, Lindy pago fallido, 2x ACY Daily Confirmation, Santander ticket cajero. FDA intactas (2). Reportes Grok sistema. No ruido claro.", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 FDA (Paula Beltran Maquez 3 entradas Tanda 1 paulabelmaq@gmail.com, Mario 1 entrada Tanda 1). SEGURIDAD/URGENTE: Discord account deletion Dec 18 — login to keep. LALIGA acceso no autorizado a datos aficionados (email, ID, posible alias/nombre/tel/país; no contraseñas/bancos). BILLING: Lindy payment didn't go through. STATEMENT: ACY trading daily (15 y 16 dic). BANK: Santander ticket ingreso cajero. Sin ruido promo/newsletter/casino/dating.", "kind": "insc"},
+    {"agent": "avisador", "msg": "URGENTE: Discord — tu cuenta (rainbow_52415) programada para eliminación el 18 dic 2026. Inicia sesión para conservarla. LALIGA: incidente de seguridad (datos personales afectados: email/ID y posiblemente más). Revisa y desconfía de contactos. Lindy: pago fallido, actualiza método de pago. ACY: daily confirmations. Santander: ticket ingreso cajero. FDA protegidas.", "kind": "alert"},
     {"agent": "detector", "msg": "0 candidatos a ruido claro. Los reportes de Grok son notificaciones del sistema (no promo/marketing).", "kind": ""},
     {"agent": "limpiador", "msg": "Archivados/eliminados: 0. Protegidos intactos. Total acumulado spam_borrados: 121.", "kind": "clean"}
   ],
