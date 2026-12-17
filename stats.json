@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T01:10:00+01:00",
+  "updated_at": "2026-12-17T02:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 25,
@@ -8,9 +8,9 @@
   "spam_borrados": 40,
   "spam_candidatos": 0,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 25 hilos en inbox. Protegidos: LALIGA incidente seguridad datos personales, ticket Santander ingreso 10 EUR, ACY Daily Confirmation (posición Anthropic), Lindy payment failed (servicio). FDA intactas. Muchos resúmenes Grok previos. Sin ruido claro nuevo.", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 FDA. SEGURIDAD: LALIGA acceso no autorizado base aficionados (ID/email, posible alias/nombre/tel/país; no passwords/bank). FACTURA: Santander ticket digital cajero 10 EUR (16/12). STATEMENT: ACY trading daily (equity ~0.63 EUR). SERVICIO: Lindy pago fallido (actualizar método). Ruido claro: ninguno. Resúmenes Grok no tocados.", "kind": "insc"},
-    {"agent": "avisador", "msg": "SEGURIDAD: LALIGA incidente 18 nov - acceso no autorizado. Vigila phishing (no facilitéis datos). Ticket Santander: ingreso efectivo 10 EUR cajero (16/12 18:18, autorización C99D03). Lindy: pago no procesado, actualiza billing para que sigan las requests. ACY statement OK. FDA protegidas. Ninguna otra urgente.", "kind": "alert"},
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 25 hilos en inbox. Protegidos: LALIGA incidente seguridad datos personales (18 nov), ticket Santander ingreso 10 EUR (16/12), ACY Daily Confirmation, Lindy payment failed. FDA intactas (2). Muchos resúmenes Grok previos. Sin ruido claro nuevo.", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 FDA. SEGURIDAD: LALIGA acceso no autorizado base aficionados (ID/email, posible alias/nombre/tel/país; no passwords/bank). FACTURA: Santander ticket digital cajero 10 EUR (16/12 18:18, auth C99D03). STATEMENT: ACY trading daily. SERVICIO: Lindy pago fallido (actualizar billing). Ruido claro: ninguno. Resúmenes Grok no tocados.", "kind": "insc"},
+    {"agent": "avisador", "msg": "SEGURIDAD: LALIGA incidente 18 nov - acceso no autorizado. Vigila phishing (no facilitéis datos/contraseñas/códigos). Ticket Santander: ingreso efectivo 10 EUR cajero (16/12 18:18). Lindy: pago no procesado, actualiza método de pago para que sigan las requests. ACY statement OK. FDA protegidas. Ninguna otra urgente.", "kind": "alert"},
     {"agent": "detector", "msg": "0 candidatos a ruido claro en esta pasada. No promo/newsletter/casino/dating/ofertas genéricas nuevas. Lindy etiquetado PROMOTIONS pero contenido es aviso de pago fallido de servicio real → no tocado.", "kind": ""},
     {"agent": "limpiador", "msg": "Archivados/eliminados: 0 en esta pasada. Protegidos intactos (LALIGA, Santander, ACY, Lindy, FDA, Grok). Total acumulado spam_borrados: 40.", "kind": "clean"}
   ],
