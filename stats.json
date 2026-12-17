@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-17T10:05:00+01:00",
+  "updated_at": "2026-12-17T11:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 25,
   "fda": 2,
-  "importantes": 4,
-  "spam_borrados": 42,
-  "spam_candidatos": 1,
+  "importantes": 2,
+  "spam_borrados": 50,
+  "spam_candidatos": 8,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 25 hilos en inbox. Protegidos activos: Lindy pago fallido, Santander ticket, ACY Daily Confirmation, LALIGA incidente seguridad. FDA intactas (2). Reportes Grok de pasadas previas.", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 FDA (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). BILLING: Lindy payment didn't go through. FACTURA: Santander ticket digital. STATEMENT: ACY trading daily. SEGURIDAD: LALIGA incidente datos. Ruido claro: ZARA PRE-OWNED promo. InfoJobs job alerts dejado (dudoso). Grok reports no tocados.", "kind": "insc"},
-    {"agent": "avisador", "msg": "Lindy: pago fallido, actualiza método de pago. Santander: ticket digital cajero. ACY: daily confirmation. LALIGA: incidente de seguridad datos personales. FDA protegidas.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato a ruido claro: ZARA PRE-OWNED (promo marketing). InfoJobs dejado por dudoso.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (ZARA PRE-OWNED archivado, quitado INBOX). Protegidos intactos. Total acumulado spam_borrados: 42.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2 días: 25 hilos en inbox. Protegidos activos: Lindy pago fallido, ACY Daily Confirmation. FDA intactas (2). Reportes Grok de pasadas previas y varias promos.", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 FDA (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). BILLING: Lindy payment didn't go through. STATEMENT: ACY trading daily (posición Anthropic abierta). Ruido claro: Metricool, eDreams, El Corte Inglés x2, Skyscanner, Revolut, Booking, BC.GAME (casino). InfoJobs/Indeed job alerts dejado (dudoso). Grok reports no tocados.", "kind": "insc"},
+    {"agent": "avisador", "msg": "Lindy: pago fallido, actualiza método de pago. ACY: daily confirmation con posición abierta. FDA protegidas. Ninguna nueva inscripción.", "kind": "alert"},
+    {"agent": "detector", "msg": "8 candidatos a ruido claro: Metricool marketing, eDreams vuelos, El Corte Inglés (2 promos), Skyscanner, Revolut referral, Booking.com, BC.GAME casino. Job alerts dudosos no listados.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 8 (7 archivados quitando INBOX, BC.GAME también marcado SPAM). Protegidos intactos. Total acumulado spam_borrados: 50.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
