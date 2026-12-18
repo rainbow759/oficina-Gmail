@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-18T22:04:00+01:00",
+  "updated_at": "2026-12-18T23:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 10,
+  "leidos": 9,
   "fda": 2,
   "importantes": 7,
-  "spam_borrados": 189,
+  "spam_borrados": 193,
   "spam_candidatos": 4,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días inbox: 10 hilos. Ruido claro: Dropship promo, LinkedIn update, 2 Grok automation. Protegidos: Discord eliminación HOY, Native Instruments data incident, ABANCA SMS, Revolut fees, Lindy pago fallido, ACY dailies (16-17 dic). FDA intactas (2).", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 FDA (Paula Beltran Maquez 3 entradas Tanda 1 paulabelmaq@gmail.com, Mario 1 entrada Tanda 1). URGENTE: Discord account deletion Dec 18 — login to keep (rainbow_52415). SEGURIDAD: Native Instruments data incident + ABANCA acceso SMS. BILLING: Lindy payment didn't go through. STATEMENT: ACY trading daily x2. INFO: Revolut aclaración comisiones internacionales. Ruido: 4 (promos/automation).", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2 días inbox: 9 hilos. Ruido claro: Coinbase maintenance, 3 Grok automation summaries. Protegidos: Discord eliminación HOY, Native Instruments data incident, ABANCA SMS, Revolut fees, Lindy pago fallido, ACY dailies (16-17 dic). FDA intactas (2).", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 FDA (Paula Beltran Maquez 3 entradas Tanda 1 paulabelmaq@gmail.com, Mario 1 entrada Tanda 1). URGENTE: Discord account deletion Dec 18 — login to keep (rainbow_52415). SEGURIDAD: Native Instruments data incident + ABANCA acceso SMS. BILLING: Lindy payment didn't go through. STATEMENT: ACY trading daily x2. INFO: Revolut aclaración comisiones internacionales. Ruido: 4 (Coinbase + Grok automation).", "kind": "insc"},
     {"agent": "avisador", "msg": "URGENTE HOY: Discord — tu cuenta (rainbow_52415) programada para eliminación el 18 dic 2026. ¡Inicia sesión AHORA para conservarla! SEGURIDAD: Native Instruments incidente de datos (revisa email). ABANCA: acceso banca electrónica requiere código SMS. Lindy: pago fallido, actualiza método de pago. ACY: daily confirmations. Revolut: aclaración fees. FDA protegidas.", "kind": "alert"},
-    {"agent": "detector", "msg": "4 candidatos a ruido claro: Dropship promo, LinkedIn club post, 2 mensajes Grok noreply summaries. Protegidos dejados intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 4 (Dropship + LinkedIn + 2 Grok automation — quitado INBOX). Total acumulado spam_borrados: 189. Protegidos intactos.", "kind": "clean"}
+    {"agent": "detector", "msg": "4 candidatos a ruido claro: Coinbase system maintenance, 3 mensajes Grok noreply summaries. Protegidos dejados intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 4 (Coinbase + 3 Grok automation — quitado INBOX). Total acumulado spam_borrados: 193. Protegidos intactos.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
