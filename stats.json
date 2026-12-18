@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-18T15:09:00+01:00",
+  "updated_at": "2026-12-18T16:06:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 13,
+  "leidos": 10,
   "fda": 2,
-  "importantes": 7,
-  "spam_borrados": 159,
-  "spam_candidatos": 4,
+  "importantes": 6,
+  "spam_borrados": 160,
+  "spam_candidatos": 1,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días inbox: 13 hilos. Nuevos ruido: Bulk Genetics promo, CaixaBank MacBook, LinkedIn update, Skyscanner seguro. Protegidos: Discord eliminación HOY, ABANCA SMS, LALIGA incidente, Lindy pago, ACY dailies, Santander ticket, Grok reports. FDA intactas (2).", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 FDA (Paula Beltran Maquez 3 entradas Tanda 1 paulabelmaq@gmail.com, Mario 1 entrada Tanda 1). URGENTE: Discord account deletion Dec 18 — login to keep. SEGURIDAD: ABANCA acceso SMS obligatorio banca electrónica; LALIGA acceso no autorizado datos aficionados. BILLING: Lindy payment didn't go through. STATEMENT: ACY trading daily (16 y 17 dic). BANK: Santander ticket cajero. Ruido: Bulk Genetics, CaixaBank promo, LinkedIn, Skyscanner.", "kind": "insc"},
-    {"agent": "avisador", "msg": "URGENTE HOY: Discord — tu cuenta (rainbow_52415) programada para eliminación el 18 dic 2026. ¡Inicia sesión AHORA para conservarla! LALIGA: incidente de seguridad (datos personales afectados, cuidado phishing). ABANCA: ahora acceso banca electrónica requiere código SMS (app no cambia). Lindy: pago fallido, actualiza método de pago. ACY: daily confirmations. Santander: ticket ingreso cajero. FDA protegidas.", "kind": "alert"},
-    {"agent": "detector", "msg": "4 candidatos a ruido claro: Bulk Genetics (cannabis promo), CaixaBank MacBook sorteo, LinkedIn profile update, Skyscanner travel insurance. Protegidos dejados intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 4 (Bulk Genetics, CaixaBank, LinkedIn, Skyscanner — quitado INBOX). No TRASH/SPAM (no spam agresivo tipo casino/dating). Total acumulado spam_borrados: 159. Protegidos intactos.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2 días inbox: 10 hilos. Ruido claro: Zendrop T-Shirts Black Friday promo. Protegidos: Discord eliminación HOY, ABANCA SMS, Lindy pago, ACY dailies (16-17 dic), Santander ticket, Grok reports. FDA intactas (2).", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 FDA (Paula Beltran Maquez 3 entradas Tanda 1 paulabelmaq@gmail.com, Mario 1 entrada Tanda 1). URGENTE: Discord account deletion Dec 18 — login to keep (rainbow_52415). SEGURIDAD: ABANCA acceso SMS obligatorio banca electrónica. BILLING: Lindy payment didn't go through. STATEMENT: ACY trading daily. BANK: Santander ticket cajero. Ruido: Zendrop promo.", "kind": "insc"},
+    {"agent": "avisador", "msg": "URGENTE HOY: Discord — tu cuenta (rainbow_52415) programada para eliminación el 18 dic 2026. ¡Inicia sesión AHORA para conservarla! ABANCA: acceso banca electrónica requiere código SMS. Lindy: pago fallido, actualiza método de pago. ACY: daily confirmations. Santander: ticket ingreso cajero. FDA protegidas.", "kind": "alert"},
+    {"agent": "detector", "msg": "1 candidato a ruido claro: Zendrop (T-Shirts Won Black Friday promo). Protegidos dejados intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (Zendrop promo — quitado INBOX). No TRASH/SPAM (no spam agresivo tipo casino/dating). Total acumulado spam_borrados: 160. Protegidos intactos.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
