@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-18T10:05:00+01:00",
+  "updated_at": "2026-12-18T11:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 20,
+  "leidos": 10,
   "fda": 2,
   "importantes": 6,
-  "spam_borrados": 142,
-  "spam_candidatos": 15,
+  "spam_borrados": 146,
+  "spam_candidatos": 4,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: ~20 hilos en inbox. Protegidos: Discord cuenta programada eliminación HOY 18 dic (rainbow_52415), LALIGA incidente seguridad datos aficionados, Lindy pago fallido, 2x ACY Daily Confirmation, Santander ticket cajero ingreso 10EUR. Múltiples reportes Grok sistema. FDA intactas (2). Ruido: InfoJobs alertas empleo Lugo + reportes Grok.", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 FDA (Paula Beltran Maquez 3 entradas Tanda 1 paulabelmaq@gmail.com, Mario 1 entrada Tanda 1). URGENTE/SEGURIDAD: Discord account deletion Dec 18 — login to keep. LALIGA acceso no autorizado a datos aficionados (ID, email, posible nombre/tel/país). BILLING: Lindy payment didn't go through. STATEMENT: ACY trading daily (16 y 17 dic). BANK: Santander ticket ingreso cajero. Ruido: InfoJobs promo empleos, reportes automatización Grok.", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2 días inbox: 10 hilos. Protegidos: Discord cuenta programada eliminación HOY 18 dic (rainbow_52415), LALIGA incidente seguridad datos aficionados, Lindy pago fallido, 2x ACY Daily Confirmation, Santander ticket cajero. Ruido: InfoJobs alertas empleo A Coruña, El Corte Inglés supermercado promo, Zara fashion, reporte Grok automation. FDA intactas (2).", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 FDA (Paula Beltran Maquez 3 entradas Tanda 1 paulabelmaq@gmail.com, Mario 1 entrada Tanda 1). URGENTE/SEGURIDAD: Discord account deletion Dec 18 — login to keep. LALIGA acceso no autorizado a datos aficionados (ID, email, posible nombre/tel/país). BILLING: Lindy payment didn't go through. STATEMENT: ACY trading daily (16 y 17 dic). BANK: Santander ticket ingreso cajero. Ruido: InfoJobs, El Corte Inglés, Zara, Grok report.", "kind": "insc"},
     {"agent": "avisador", "msg": "URGENTE HOY: Discord — tu cuenta (rainbow_52415) programada para eliminación el 18 dic 2026. ¡Inicia sesión AHORA para conservarla! LALIGA: incidente de seguridad (datos personales afectados, cuidado phishing). Lindy: pago fallido, actualiza método de pago. ACY: daily confirmations. Santander: ticket ingreso cajero. FDA protegidas.", "kind": "alert"},
-    {"agent": "detector", "msg": "15 candidatos a ruido claro: 14 reportes Grok noreply@x.ai (status automation) + 1 InfoJobs ofertas Lugo. ACY y otros dejados intactos (dudosas/statements).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 15 (reportes Grok + InfoJobs archivados, quitado INBOX). No TRASH/SPAM (no spam agresivo). Total acumulado spam_borrados: 142. Protegidos intactos.", "kind": "clean"}
+    {"agent": "detector", "msg": "4 candidatos a ruido claro: InfoJobs ofertas empleo, El Corte Inglés promo supermercado, Zara newsletter, reporte Grok noreply@x.ai. ACY y otros dejados intactos (statements/seguridad).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 4 (InfoJobs + El Corte Inglés + Zara + Grok report archivados, quitado INBOX). No TRASH/SPAM (no spam agresivo). Total acumulado spam_borrados: 146. Protegidos intactos.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
