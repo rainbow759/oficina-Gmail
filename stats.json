@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-18T18:10:00+01:00",
+  "updated_at": "2026-12-18T19:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 12,
+  "leidos": 11,
   "fda": 2,
-  "importantes": 6,
-  "spam_borrados": 171,
+  "importantes": 5,
+  "spam_borrados": 177,
   "spam_candidatos": 6,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días inbox: 12 hilos. Ruido claro: bunq promo fiscal, 5 Grok automation summaries. Protegidos: Discord eliminación HOY, ABANCA SMS, Lindy pago, ACY dailies (16-17 dic), Santander ticket. FDA intactas (2).", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 FDA (Paula Beltran Maquez 3 entradas Tanda 1 paulabelmaq@gmail.com, Mario 1 entrada Tanda 1). URGENTE: Discord account deletion Dec 18 — login to keep (rainbow_52415). SEGURIDAD: ABANCA acceso SMS obligatorio banca electrónica. BILLING: Lindy payment didn't go through. STATEMENT: ACY trading daily x2. BANK: Santander ticket cajero. Ruido: 6 (bunq + 5 Grok).", "kind": "insc"},
-    {"agent": "avisador", "msg": "URGENTE HOY: Discord — tu cuenta (rainbow_52415) programada para eliminación el 18 dic 2026. ¡Inicia sesión AHORA para conservarla! ABANCA: acceso banca electrónica requiere código SMS. Lindy: pago fallido, actualiza método de pago. ACY: daily confirmations. Santander: ticket ingreso cajero. FDA protegidas.", "kind": "alert"},
-    {"agent": "detector", "msg": "6 candidatos a ruido claro: bunq (trámites fiscales intereses), Grok noreply summaries (5). Protegidos dejados intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 6 (bunq + 5 Grok — quitado INBOX). Total acumulado spam_borrados: 171. Protegidos intactos.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2 días inbox: 11 hilos. Ruido claro: Chess.com, Steam rebajas, Dropship, Repsol, Creator Spotlight, Grok summary. Protegidos: Discord eliminación HOY, ABANCA SMS, Lindy pago, ACY dailies (16-17 dic). FDA intactas (2).", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 FDA (Paula Beltran Maquez 3 entradas Tanda 1 paulabelmaq@gmail.com, Mario 1 entrada Tanda 1). URGENTE: Discord account deletion Dec 18 — login to keep (rainbow_52415). SEGURIDAD: ABANCA acceso SMS obligatorio banca electrónica. BILLING: Lindy payment didn't go through. STATEMENT: ACY trading daily x2. Ruido: 6 (promos + Grok).", "kind": "insc"},
+    {"agent": "avisador", "msg": "URGENTE HOY: Discord — tu cuenta (rainbow_52415) programada para eliminación el 18 dic 2026. ¡Inicia sesión AHORA para conservarla! ABANCA: acceso banca electrónica requiere código SMS. Lindy: pago fallido, actualiza método de pago. ACY: daily confirmations. FDA protegidas.", "kind": "alert"},
+    {"agent": "detector", "msg": "6 candidatos a ruido claro: Chess.com puzzles, Steam winter sale, Dropship Shopify, Repsol descuento, Creator Spotlight report, Grok noreply summary. Protegidos dejados intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 6 (Chess.com + Steam + Dropship + Repsol + Creator Spotlight + Grok — quitado INBOX). Total acumulado spam_borrados: 177. Protegidos intactos.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
