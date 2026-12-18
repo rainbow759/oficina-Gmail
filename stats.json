@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-18T08:10:00+01:00",
+  "updated_at": "2026-12-18T09:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 17,
+  "leidos": 20,
   "fda": 2,
-  "importantes": 5,
-  "spam_borrados": 125,
-  "spam_candidatos": 1,
+  "importantes": 7,
+  "spam_borrados": 127,
+  "spam_candidatos": 2,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días: 17 hilos en inbox. Protegidos: Discord cuenta programada eliminación HOY 18 dic (rainbow_52415), LALIGA incidente seguridad datos aficionados, Lindy pago fallido, 2x ACY Daily Confirmation, Santander ticket cajero. Múltiples reportes Grok sistema. FDA intactas (2). 1 promo eDreams.", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 FDA (Paula Beltran Maquez 3 entradas Tanda 1 paulabelmaq@gmail.com, Mario 1 entrada Tanda 1). URGENTE/SEGURIDAD: Discord account deletion Dec 18 — login to keep. LALIGA acceso no autorizado a datos aficionados (ID, email, posible nombre/tel). BILLING: Lindy payment didn't go through. STATEMENT: ACY trading daily (16 y 17 dic). BANK: Santander ticket ingreso cajero. Ruido: eDreams promo Prime.", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2 días: ~20 hilos en inbox. Protegidos: Discord cuenta programada eliminación HOY 18 dic (rainbow_52415), LALIGA incidente seguridad datos aficionados, Lindy pago fallido, 2x ACY Daily Confirmation, Santander ticket cajero. Múltiples reportes Grok sistema. FDA intactas (2). Ruido: Indeed job alert, Owlead marketing.", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 FDA (Paula Beltran Maquez 3 entradas Tanda 1 paulabelmaq@gmail.com, Mario 1 entrada Tanda 1). URGENTE/SEGURIDAD: Discord account deletion Dec 18 — login to keep. LALIGA acceso no autorizado a datos aficionados (ID, email, posible nombre/tel/país). BILLING: Lindy payment didn't go through. STATEMENT: ACY trading daily (16 y 17 dic). BANK: Santander ticket ingreso cajero. Ruido: Indeed promo empleos, Owlead newsletter followers.", "kind": "insc"},
     {"agent": "avisador", "msg": "URGENTE HOY: Discord — tu cuenta (rainbow_52415) programada para eliminación el 18 dic 2026. ¡Inicia sesión AHORA para conservarla! LALIGA: incidente de seguridad (datos personales afectados, cuidado phishing). Lindy: pago fallido, actualiza método de pago. ACY: daily confirmations. Santander: ticket ingreso cajero. FDA protegidas.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato a ruido claro: eDreams promo 'viajar de forma más inteligente con Prime'. Reportes Grok dejados intactos (sistema).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (eDreams promo archivado, quitado INBOX). No TRASH. Total acumulado spam_borrados: 125. Protegidos intactos.", "kind": "clean"}
+    {"agent": "detector", "msg": "2 candidatos a ruido claro: Indeed job alert (Recambios Frain etc.), Owlead marketing (followers growth). Reportes Grok dejados intactos (sistema).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (Indeed y Owlead archivados, quitado INBOX). No TRASH. Total acumulado spam_borrados: 127. Protegidos intactos.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
