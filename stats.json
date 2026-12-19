@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-19T11:10:00+01:00",
+  "updated_at": "2026-12-19T12:08:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 12,
+  "leidos": 8,
   "fda": 2,
   "importantes": 7,
-  "spam_borrados": 231,
-  "spam_candidatos": 10,
+  "spam_borrados": 232,
+  "spam_candidatos": 1,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días inbox: 12 hilos. Protegidos: Discord eliminación cuenta (18 dic ya pasado), Native Instruments incidente datos, ABANCA SMS protección, Revolut aclaración comisiones, Santander ticket cajero, ACY dailies (17-18 dic). FDA intactas (2). Ruido detectado: 10 (InfoJobs, Indeed, El Corte Inglés, Zara + 6 Grok automation summaries).", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 FDA (Paula Beltran Maquez 3 entradas Tanda 1 paulabelmaq@gmail.com, Mario 1 entrada Tanda 1). URGENTE: Discord account deletion Dec 18 (ya pasado — verifica estado rainbow_52415 iniciando sesión). SEGURIDAD: Native Instruments incidente datos + ABANCA acceso SMS. STATEMENT: ACY trading daily x2. INFO: Revolut aclaración comisiones + Santander ticket ingreso. Ruido: 10.", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2 días inbox: 8 hilos. Protegidos: Discord eliminación cuenta (18 dic ya pasado), Native Instruments incidente datos, ABANCA SMS protección, Revolut aclaración comisiones, Santander ticket cajero, ACY dailies (17-18 dic). FDA intactas (2). Ruido detectado: 1 (Grok automation summary anterior).", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 FDA (Paula Beltran Maquez 3 entradas Tanda 1 paulabelmaq@gmail.com, Mario 1 entrada Tanda 1). URGENTE: Discord account deletion Dec 18 (ya pasado — verifica estado rainbow_52415 iniciando sesión). SEGURIDAD: Native Instruments incidente datos + ABANCA acceso SMS. STATEMENT: ACY trading daily x2. INFO: Revolut aclaración comisiones + Santander ticket ingreso. Ruido: 1.", "kind": "insc"},
     {"agent": "avisador", "msg": "URGENTE: Discord — cuenta (rainbow_52415) programada para eliminación el 18 dic 2026 (fecha ya pasada). ¡Inicia sesión INMEDIATAMENTE para comprobar si se eliminó! SEGURIDAD: Native Instruments — incidente de datos (revisa email). ABANCA: acceso banca electrónica requiere código SMS. ACY: daily confirmations. Revolut/Santander: info bancaria. FDA protegidas.", "kind": "alert"},
-    {"agent": "detector", "msg": "10 candidatos a ruido claro: InfoJobs oferta A Coruña, Indeed empleos, El Corte Inglés moda, Zara novedades + 6 Grok noreply automation summaries (Discord urgent checks). Protegidos dejados intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 10 (4 marketing/job alerts + 6 Grok automations — quitado INBOX). Total acumulado spam_borrados: 231. Protegidos intactos.", "kind": "clean"}
+    {"agent": "detector", "msg": "1 candidato a ruido claro: Grok noreply automation summary (pasada anterior). Protegidos dejados intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (Grok automation summary — quitado INBOX). Total acumulado spam_borrados: 232. Protegidos intactos.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
