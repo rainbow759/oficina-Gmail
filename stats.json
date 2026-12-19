@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-19T01:06:00+01:00",
+  "updated_at": "2026-12-19T02:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 9,
+  "leidos": 8,
   "fda": 2,
   "importantes": 7,
-  "spam_borrados": 198,
-  "spam_candidatos": 2,
+  "spam_borrados": 199,
+  "spam_candidatos": 1,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días inbox: 9 hilos. Ruido claro: Creative Fabrica free picks promo, Grok automation summary. Protegidos: Discord eliminación cuenta (fecha pasada), Native Instruments data incident, ABANCA SMS protección, Revolut fees, Santander ticket cajero, ACY dailies (17-18 dic). FDA intactas (2).", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 FDA (Paula Beltran Maquez 3 entradas Tanda 1 paulabelmaq@gmail.com, Mario 1 entrada Tanda 1). URGENTE: Discord account deletion Dec 18 (ya pasado — verifica estado rainbow_52415 iniciando sesión). SEGURIDAD: Native Instruments incidente datos (nombre/email/serials, no passwords/pagos) + ABANCA acceso SMS. STATEMENT: ACY trading daily x2. INFO: Revolut aclaración comisiones + Santander ticket. Ruido: 2.", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2 días inbox: 8 hilos. Protegidos: Discord eliminación cuenta (fecha pasada), Native Instruments incidente datos, ABANCA SMS protección, Revolut aclaración comisiones, Santander ticket cajero (ingreso 30€), ACY dailies (17-18 dic). FDA intactas (2). Ruido: Grok automation summary.", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 FDA (Paula Beltran Maquez 3 entradas Tanda 1 paulabelmaq@gmail.com, Mario 1 entrada Tanda 1). URGENTE: Discord account deletion Dec 18 (ya pasado — verifica estado rainbow_52415 iniciando sesión). SEGURIDAD: Native Instruments incidente datos (nombre/email/serials, no passwords/pagos) + ABANCA acceso SMS. STATEMENT: ACY trading daily x2. INFO: Revolut aclaración comisiones + Santander ticket ingreso. Ruido: 1.", "kind": "insc"},
     {"agent": "avisador", "msg": "URGENTE: Discord — cuenta (rainbow_52415) programada para eliminación el 18 dic 2026 (fecha ya pasada). ¡Inicia sesión INMEDIATAMENTE para comprobar si se eliminó! SEGURIDAD: Native Instruments — incidente de datos (revisa email, posible marketing no solicitado). ABANCA: acceso banca electrónica requiere código SMS. ACY: daily confirmations. Revolut/Santander: info bancaria. FDA protegidas.", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos a ruido claro: Creative Fabrica promo free picks, Grok noreply automation summary. Protegidos dejados intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (Creative Fabrica + Grok automation — quitado INBOX). Total acumulado spam_borrados: 198. Protegidos intactos.", "kind": "clean"}
+    {"agent": "detector", "msg": "1 candidato a ruido claro: Grok noreply automation summary (Discord urgent check). Protegidos dejados intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (Grok automation summary — quitado INBOX). Total acumulado spam_borrados: 199. Protegidos intactos.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
