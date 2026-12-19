@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-19T23:10:00+01:00",
+  "updated_at": "2026-12-20T00:04:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 12,
+  "leidos": 11,
   "fda": 2,
-  "importantes": 10,
+  "importantes": 9,
   "spam_borrados": 2,
   "spam_candidatos": 2,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días inbox: 12 hilos. Protegidos: Native Instruments incidente datos, ABANCA SMS protección, Revolut aclaración comisiones, Santander ticket cajero, ACY dailies (17-19 dic), TikTok mensaje personal Nina, Fotocasa alerta piso Aceña de Olga Lugo 650€, InfoJobs 3 ofertas. FDA intactas (2). Ruido detectado: 2 (LinkedIn ZARA + notificación Grok anterior).", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 FDA (Paula Beltran Maquez 3 entradas Tanda 1 paulabelmaq@gmail.com, Mario 1 entrada Tanda 1). SEGURIDAD: Native Instruments incidente de datos + ABANCA acceso SMS. STATEMENT: ACY trading daily x3. INFO: Revolut aclaración comisiones + Santander ticket ingreso. PERSONAL: TikTok DM de Nina. ALERTAS: Fotocasa apartamento Lugo + InfoJobs ofertas. Ruido: 2.", "kind": "insc"},
-    {"agent": "avisador", "msg": "SEGURIDAD: Native Instruments — incidente de datos (revisa email). ABANCA: banca electrónica web requiere código SMS. STATEMENTS: ACY daily confirmations (incl. 19 dic). INFO: Revolut aclaración + Santander ticket cajero. PERSONAL: TikTok mensaje de Nina. Alertas usuario: Fotocasa piso Aceña de Olga Lugo 650€ + InfoJobs 3 ofertas. FDA protegidas intactas.", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos a ruido claro: LinkedIn 'Someone at ZARA you may know' y notificación Grok anterior 'Gmail: 1 noise archived'. Protegidos y alertas usuario dejados intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (archivados quitando INBOX: LinkedIn ZARA + notificación Grok anterior). Ninguno a SPAM/TRASH (no spam agresivo). Total esta pasada: 2. Protegidos intactos.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2 días inbox: 11 hilos. Protegidos: Native Instruments incidente datos (nombre/email/serials), ABANCA SMS protección banca, Revolut aclaración comisiones, Santander ticket cajero, ACY dailies (18-19 dic), TikTok mensaje personal Nina, Fotocasa alerta piso Aceña de Olga Lugo 650€, InfoJobs 3 ofertas. FDA intactas (2). Ruido detectado: 2 (Creative Fabrica promo Navidad + notificación Grok anterior).", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 FDA (Paula Beltran Maquez 3 entradas Tanda 1 paulabelmaq@gmail.com, Mario 1 entrada Tanda 1). SEGURIDAD: Native Instruments incidente de datos (copia limitada dic) + ABANCA acceso SMS. STATEMENT: ACY trading daily x2. INFO: Revolut aclaración + Santander ticket ingreso. PERSONAL: TikTok DM de Nina. ALERTAS: Fotocasa apartamento Lugo + InfoJobs ofertas. Ruido: 2.", "kind": "insc"},
+    {"agent": "avisador", "msg": "SEGURIDAD: Native Instruments — incidente de datos (nombre, email, serials copiados; no pagos/passwords; posible marketing no solicitado). ABANCA: banca electrónica web requiere código SMS. STATEMENTS: ACY daily confirmations (18-19 dic). INFO: Revolut aclaración comisiones internacionales + Santander ticket cajero. PERSONAL: TikTok mensaje de Nina. Alertas usuario: Fotocasa piso Aceña de Olga Lugo 650€ + InfoJobs 3 ofertas. FDA protegidas intactas.", "kind": "alert"},
+    {"agent": "detector", "msg": "2 candidatos a ruido claro: Creative Fabrica 'Special delivery from the North Pole' (promo) y notificación Grok anterior 'Gmail: 2 noise archived'. Protegidos y alertas usuario dejados intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (archivados quitando INBOX: Creative Fabrica promo + notificación Grok anterior). Ninguno a SPAM/TRASH (no spam agresivo). Total esta pasada: 2. Protegidos intactos.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
