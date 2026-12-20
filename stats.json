@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-20T14:15:00+01:00",
+  "updated_at": "2026-12-20T15:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 9,
   "fda": 2,
   "importantes": 7,
-  "spam_borrados": 2,
+  "spam_borrados": 4,
   "spam_candidatos": 2,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 9 hilos. FDA 30d: 2 inscripciones confirmadas (Paula Beltran Maquez 3 ent Tanda1 paulabelmaq@gmail.com, Mario 1 ent). Sin nuevas FDA. Destacados: Skyscanner promo Seoul, Grok auto report previo, Tablón Maria contacto, Renfe ciber, ACY x2, Santander, Revolut, Native Instruments.", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: PERSONAL real Maria Tablón (serranocorroto@hotmail.com). SEGURIDAD: Renfe incidente + Native Instruments data. STATEMENTS: ACY x2. TRANS: Santander ticket. INFO: Revolut aclaración fees. Ruido claro: Skyscanner travel promo (no-reply), Grok auto previous report (noreply@x.ai).", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 9 hilos. FDA 30d: 2 inscripciones confirmadas (Paula Beltran Maquez 3 ent Tanda1 paulabelmaq@gmail.com, Mario 1 ent). Sin nuevas FDA. Destacados: Trade Republic promo inversión, Grok auto report previo (3 msgs), Tablón Maria contacto, Renfe ciber, ACY x2, Santander, Revolut, Native Instruments.", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: PERSONAL real Maria Tablón (serranocorroto@hotmail.com). SEGURIDAD: Renfe incidente + Native Instruments data. STATEMENTS: ACY x2. TRANS: Santander ticket. INFO: Revolut aclaración fees. Ruido claro: Trade Republic 'Crea tu plan de inversión' (news.traderepublic.com), Grok auto previous reports (noreply@x.ai, 3 mensajes).", "kind": "insc"},
     {"agent": "avisador", "msg": "CONTACTO: Mensaje de Maria (serranocorroto@hotmail.com) sobre anuncio Tablondeanuncios — revisa. SEGURIDAD: Renfe incidente de ciberseguridad (cambiar password). Native Instruments account data incident. STATEMENTS ACY Daily x2. TRANS: Santander ticket digital cajero. INFO: Revolut aclaración comisiones internacionales. FDA protegidas sin nuevas.", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos a ruido claro: Skyscanner 'In de kijker: Seoul' (promo), Grok auto '2 archivados, 2 FDA'. Ningún spam ultra-agresivo (casino/dating). Dudosos no tocados.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (ambos archivados quitando INBOX). No a SPAM/TRASH esta pasada. Total esta pasada: 2 (acumulado ~41). Protegidos y dudosos intactos.", "kind": "clean"}
+    {"agent": "detector", "msg": "2 candidatos a ruido claro: Trade Republic promo inversión, Grok auto '2 promo archivados' (3 mensajes en hilo). Ningún spam ultra-agresivo (casino/dating). Dudosos no tocados.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 4 (todos archivados quitando INBOX: Trade Republic + 3 Grok auto). No a SPAM/TRASH esta pasada. Total esta pasada: 4 (acumulado ~45). Protegidos y dudosos intactos.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
