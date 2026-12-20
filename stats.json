@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-20T10:05:00+01:00",
+  "updated_at": "2026-12-20T11:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 9,
+  "leidos": 10,
   "fda": 2,
-  "importantes": 9,
-  "spam_borrados": 31,
-  "spam_candidatos": 10,
+  "importantes": 8,
+  "spam_borrados": 33,
+  "spam_candidatos": 2,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 9 hilos. FDA 30d: 2 inscripciones (Paula 3 ent Tanda1, Mario 1 ent). Destacados: Grok auto, Maria Tablón, Renfe ciber, ACY x2, Santander, Revolut, Native Instruments, ABANCA, Discord, OKX.", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 FDA intactas. SEGURIDAD: Renfe incidente + Native Instruments data + ABANCA protección + Discord account deletion. STATEMENTS: ACY x2. TRANS: Santander ticket. INFO: Revolut aclaración fees + OKX TIN. CONTACTO: Tablón Maria (personal). Ruido claro: promociones ECI/GOIKO/Skyscanner, loans Creditio/Finmercado, dating Liruch, Revolut promo crypto, Grok auto.", "kind": "insc"},
-    {"agent": "avisador", "msg": "SEGURIDAD: Renfe incidente ciberseguridad. Native Instruments account data incident. ABANCA reforzamos protección SMS. Discord: cuenta programada para eliminación el 18 Dec — loguearse para conservar. CONTACTO: Mensaje de Maria vía Tablondeanuncios sobre anuncio. STATEMENTS ACY Daily x2. TRANS: Santander ticket digital. INFO: Revolut aclaración comisiones + OKX requiere TIN. FDA protegidas.", "kind": "alert"},
-    {"agent": "detector", "msg": "10 candidatos a ruido claro: ECI ofertas x2, Creditio, Finmercado, Oaseeds, Revolut crypto promo, Skyscanner, GOIKO, Liruch dating, Grok auto. Ningún spam ultra-agresivo casino. Dudosos no tocados.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 10 (todos archivados quitando INBOX). No a SPAM/TRASH esta pasada. Total esta pasada: 10 (acumulado 31). Protegidos y dudosos intactos.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 10 hilos. FDA 30d: 2 inscripciones confirmadas (Paula Beltran Maquez 3 ent Tanda1 paulabelmaq@gmail.com, Mario 1 ent). Destacados: Zara promo, Grok auto, Maria Tablón, Renfe ciber, ACY x2, Santander, Revolut, Native Instruments, ABANCA.", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 FDA intactas. SEGURIDAD: Renfe incidente + Native Instruments data + ABANCA protección. STATEMENTS: ACY x2. TRANS: Santander ticket. INFO: Revolut aclaración fees. CONTACTO: Tablón Maria (personal real). Ruido claro: Zara Kids newsletter + Grok auto previous report.", "kind": "insc"},
+    {"agent": "avisador", "msg": "SEGURIDAD: Renfe incidente de ciberseguridad. Native Instruments account data incident. ABANCA reforzamos protección con SMS. CONTACTO: Mensaje de Maria vía Tablondeanuncios sobre anuncio. STATEMENTS ACY Daily x2. TRANS: Santander ticket digital cajero. INFO: Revolut aclaración comisiones internacionales. FDA protegidas.", "kind": "alert"},
+    {"agent": "detector", "msg": "2 candidatos a ruido claro: Zara Kids novedades, Grok auto '10 promos archivados'. Ningún spam ultra-agresivo (casino/dating). Dudosos no tocados.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (ambos archivados quitando INBOX). No a SPAM/TRASH esta pasada. Total esta pasada: 2 (acumulado 33). Protegidos y dudosos intactos.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
