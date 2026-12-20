@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-20T17:06:39+01:00",
+  "updated_at": "2026-12-20T18:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 11,
+  "leidos": 9,
   "fda": 2,
   "importantes": 7,
-  "spam_borrados": 4,
-  "spam_candidatos": 4,
+  "spam_borrados": 2,
+  "spam_candidatos": 2,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 11 hilos. FDA 30d: 2 inscripciones confirmadas (Paula Beltran Maquez 3 ent Tanda1 paulabelmaq@gmail.com, Mario 1 ent). Sin nuevas FDA. Destacados: Formspree marketing, Dropship promo, InfoJobs alertas, Grok auto report, Tablón Maria contacto, Renfe ciber, ACY x2, Santander, Revolut, Native Instruments.", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: PERSONAL real Maria Tablón (serranocorroto@hotmail.com). SEGURIDAD: Renfe incidente + Native Instruments data. STATEMENTS: ACY x2. TRANS: Santander ticket. INFO: Revolut aclaración fees. Ruido claro: Formspree 'Your brand...' promo, Dropship, InfoJobs ofertas, Grok auto previous report (noreply@x.ai).", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 9 hilos. FDA 30d: 2 inscripciones confirmadas (Paula Beltran Maquez 3 ent Tanda1 paulabelmaq@gmail.com, Mario 1 ent). Sin nuevas FDA. Destacados: crédito spam Binixo, Grok auto report previo, Maria Tablón, Renfe ciber, ACY x2, Santander, Revolut, Native Instruments.", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: PERSONAL real Maria Tablón (serranocorroto@hotmail.com). SEGURIDAD: Renfe incidente + Native Instruments data. STATEMENTS: ACY x2. TRANS: Santander ticket. INFO: Revolut aclaración fees. Ruido claro: crédito 1700€ aviso@binixo.es (scam agresivo) + Grok auto previous report (noreply@x.ai).", "kind": "insc"},
     {"agent": "avisador", "msg": "CONTACTO: Mensaje de Maria (serranocorroto@hotmail.com) sobre anuncio Tablondeanuncios — revisa. SEGURIDAD: Renfe incidente de ciberseguridad (cambiar password). Native Instruments account data incident. STATEMENTS ACY Daily x2. TRANS: Santander ticket digital cajero. INFO: Revolut aclaración comisiones internacionales. FDA protegidas sin nuevas.", "kind": "alert"},
-    {"agent": "detector", "msg": "4 candidatos a ruido claro: Formspree marketing 'Your brand, from submit to follow-up', Dropship 'Do NOT follow the hype', InfoJobs '5 ofertas de trabajo', Grok auto 'Gmail: 2 more archived, FDA safe'. Ningún spam ultra-agresivo (casino/dating). Dudosos no tocados.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 4 (todos archivados quitando INBOX: Formspree promo + Dropship + InfoJobs + Grok auto). No a SPAM/TRASH esta pasada. Total esta pasada: 4. Protegidos y dudosos intactos.", "kind": "clean"}
+    {"agent": "detector", "msg": "2 candidatos a ruido claro: crédito spam Binixo 'Confirmación de tu crédito por 1700€' (tracking links + filler) y Grok auto 'Gmail: 4 archived, FDA safe'. Ningún otro spam. Dudosos no tocados.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (1 a SPAM + quitado INBOX: crédito Binixo; 1 archivado quitando INBOX: Grok auto). Total esta pasada: 2. Protegidos y dudosos intactos.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
