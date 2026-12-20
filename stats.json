@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-20T12:15:00+01:00",
+  "updated_at": "2026-12-20T13:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 11,
+  "leidos": 10,
   "fda": 2,
-  "importantes": 7,
-  "spam_borrados": 37,
-  "spam_candidatos": 4,
+  "importantes": 8,
+  "spam_borrados": 39,
+  "spam_candidatos": 2,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 11 hilos. FDA 30d: 2 inscripciones confirmadas (Paula Beltran Maquez 3 ent Tanda1 paulabelmaq@gmail.com, Mario 1 ent). Sin nuevas FDA. Destacados: Ofertas Prive Amazon, Tablón reminder + Maria contacto, Grok auto x2, Renfe ciber, ACY x2, Santander, Revolut, Native Instruments, ABANCA.", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: PERSONAL real Maria Tablón (serranocorroto@hotmail.com). SEGURIDAD: Renfe incidente + Native Instruments data + ABANCA protección SMS. STATEMENTS: ACY x2. TRANS: Santander ticket. INFO: Revolut aclaración fees. Ruido claro: Ofertas Prive Amazon, Tablón promo actualizar anuncio, Grok auto previous reports.", "kind": "insc"},
-    {"agent": "avisador", "msg": "CONTACTO: Mensaje de Maria (serranocorroto@hotmail.com) sobre anuncio Tablondeanuncios. SEGURIDAD: Renfe incidente de ciberseguridad. Native Instruments account data incident. ABANCA reforzamos protección con SMS. STATEMENTS ACY Daily x2. TRANS: Santander ticket digital cajero. INFO: Revolut aclaración comisiones internacionales. FDA protegidas sin nuevas.", "kind": "alert"},
-    {"agent": "detector", "msg": "4 candidatos a ruido claro: Ofertas Prive Amazon Navidad, Tablón 'actualiza tu anuncio', Grok auto '2 noise archived' x2. Ningún spam ultra-agresivo (casino/dating). Dudosos no tocados.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 4 (todos archivados quitando INBOX). No a SPAM/TRASH esta pasada. Total esta pasada: 4 (acumulado 37). Protegidos y dudosos intactos.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 10 hilos. FDA 30d: 2 inscripciones confirmadas (Paula Beltran Maquez 3 ent Tanda1 paulabelmaq@gmail.com, Mario 1 ent). Sin nuevas FDA. Destacados: Indeed job alert, Grok auto report, Tablón Maria contacto, Renfe ciber, ACY x2, Santander, Revolut, Native Instruments, ABANCA.", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: PERSONAL real Maria Tablón (serranocorroto@hotmail.com). SEGURIDAD: Renfe incidente + Native Instruments data + ABANCA protección SMS. STATEMENTS: ACY x2. TRANS: Santander ticket. INFO: Revolut aclaración fees. Ruido claro: Indeed job alert (donotreply), Grok auto previous report (noreply@x.ai).", "kind": "insc"},
+    {"agent": "avisador", "msg": "CONTACTO: Mensaje de Maria (serranocorroto@hotmail.com) sobre anuncio Tablondeanuncios — revisa. SEGURIDAD: Renfe incidente de ciberseguridad (cambiar password). Native Instruments account data incident. ABANCA reforzamos protección con SMS. STATEMENTS ACY Daily x2. TRANS: Santander ticket digital cajero. INFO: Revolut aclaración comisiones internacionales. FDA protegidas sin nuevas.", "kind": "alert"},
+    {"agent": "detector", "msg": "2 candidatos a ruido claro: Indeed job alert (marketing/newsletter), Grok auto '4 noise archived'. Ningún spam ultra-agresivo (casino/dating). Dudosos no tocados.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (ambos archivados quitando INBOX). No a SPAM/TRASH esta pasada. Total esta pasada: 2 (acumulado 39). Protegidos y dudosos intactos.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
