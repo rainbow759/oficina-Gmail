@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-20T07:10:00+01:00",
+  "updated_at": "2026-12-20T08:06:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 11,
+  "leidos": 8,
   "fda": 2,
   "importantes": 7,
-  "spam_borrados": 17,
-  "spam_candidatos": 4,
+  "spam_borrados": 18,
+  "spam_candidatos": 1,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días inbox: 11 hilos. Destacados: Grok auto, Renfe ciber, ACY x2, Fotocasa, InfoJobs, TikTok Nina, Santander ticket, Revolut, Native Instruments, ABANCA. FDA 2 (Paula 3 ent Tanda1, Mario 1 ent).", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 FDA intactas. SEGURIDAD: Renfe incidente + Native Instruments data + ABANCA protección. STATEMENTS: ACY x2. TRANS: Santander ticket 30€. INFO: Revolut aclaración fees. Ruido claro: Fotocasa, InfoJobs, TikTok notif, Grok auto.", "kind": "insc"},
-    {"agent": "avisador", "msg": "SEGURIDAD: Renfe incidente ciberseguridad (cambio pass recomendado). Native Instruments account data incident. ABANCA reforzamos protección SMS. STATEMENTS ACY Daily. TRANS: Santander ingreso 30€ ticket. INFO: Revolut aclaración comisiones internacionales. FDA protegidas.", "kind": "alert"},
-    {"agent": "detector", "msg": "4 candidatos a ruido claro: Grok auto-reporte, Fotocasa apartamento Lugo, InfoJobs 3 ofertas, TikTok mensaje Nina (notif servicio). Ningún spam agresivo casino/dating.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 4 (archivados quitando INBOX: Grok, Fotocasa, InfoJobs, TikTok). No a SPAM/TRASH. Total esta pasada: 4 (acumulado 17). Protegidos intactos.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2 días inbox: 8 hilos. Destacados: Grok auto, Renfe ciber, ACY x2, Santander ticket, Revolut, Native Instruments, ABANCA. FDA 2 (Paula 3 ent Tanda1, Mario 1 ent).", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 FDA intactas. SEGURIDAD: Renfe incidente + Native Instruments data + ABANCA protección. STATEMENTS: ACY x2. TRANS: Santander ticket. INFO: Revolut aclaración fees. Ruido claro: Grok auto-reporte.", "kind": "insc"},
+    {"agent": "avisador", "msg": "SEGURIDAD: Renfe incidente ciberseguridad. Native Instruments account data incident. ABANCA reforzamos protección SMS. STATEMENTS ACY Daily x2. TRANS: Santander ticket digital. INFO: Revolut aclaración comisiones internacionales. FDA protegidas.", "kind": "alert"},
+    {"agent": "detector", "msg": "1 candidato a ruido claro: Grok auto-reporte anterior. Ningún spam agresivo casino/dating.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (archivado quitando INBOX: Grok auto). No a SPAM/TRASH. Total esta pasada: 1 (acumulado 18). Protegidos intactos.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
