@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-20T08:06:00+01:00",
+  "updated_at": "2026-12-20T09:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 8,
+  "leidos": 11,
   "fda": 2,
   "importantes": 7,
-  "spam_borrados": 18,
-  "spam_candidatos": 1,
+  "spam_borrados": 21,
+  "spam_candidatos": 3,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días inbox: 8 hilos. Destacados: Grok auto, Renfe ciber, ACY x2, Santander ticket, Revolut, Native Instruments, ABANCA. FDA 2 (Paula 3 ent Tanda1, Mario 1 ent).", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 FDA intactas. SEGURIDAD: Renfe incidente + Native Instruments data + ABANCA protección. STATEMENTS: ACY x2. TRANS: Santander ticket. INFO: Revolut aclaración fees. Ruido claro: Grok auto-reporte.", "kind": "insc"},
-    {"agent": "avisador", "msg": "SEGURIDAD: Renfe incidente ciberseguridad. Native Instruments account data incident. ABANCA reforzamos protección SMS. STATEMENTS ACY Daily x2. TRANS: Santander ticket digital. INFO: Revolut aclaración comisiones internacionales. FDA protegidas.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato a ruido claro: Grok auto-reporte anterior. Ningún spam agresivo casino/dating.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (archivado quitando INBOX: Grok auto). No a SPAM/TRASH. Total esta pasada: 1 (acumulado 18). Protegidos intactos.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2 días inbox: 11 hilos. Destacados: InfoJobs Lugo, Tablón Maria, Grok auto, Owlead, Renfe ciber, ACY x2, Santander, Revolut, Native Instruments, ABANCA. FDA 2 (Paula 3 ent Tanda1, Mario 1 ent).", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 FDA intactas. SEGURIDAD: Renfe incidente + Native Instruments data + ABANCA protección. STATEMENTS: ACY x2. TRANS: Santander ticket. INFO: Revolut aclaración fees. CONTACTO: Tablón Maria (personal, no tocado). Ruido claro: InfoJobs, Grok auto, Owlead.", "kind": "insc"},
+    {"agent": "avisador", "msg": "SEGURIDAD: Renfe incidente ciberseguridad. Native Instruments account data incident. ABANCA reforzamos protección SMS. STATEMENTS ACY Daily x2. TRANS: Santander ticket digital. INFO: Revolut aclaración comisiones internacionales. CONTACTO: Mensaje de Maria vía Tablondeanuncios sobre anuncio. FDA protegidas.", "kind": "alert"},
+    {"agent": "detector", "msg": "3 candidatos a ruido claro: InfoJobs ofertas Lugo, Grok auto-reporte, Owlead marketing. Ningún spam agresivo casino/dating. Tablón dudoso no incluido.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 (archivados quitando INBOX: InfoJobs, Grok auto, Owlead). No a SPAM/TRASH. Total esta pasada: 3 (acumulado 21). Protegidos y dudosos intactos.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
