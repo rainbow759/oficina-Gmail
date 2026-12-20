@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-20T06:05:00+01:00",
+  "updated_at": "2026-12-20T07:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 11,
   "fda": 2,
-  "importantes": 10,
-  "spam_borrados": 13,
-  "spam_candidatos": 3,
+  "importantes": 7,
+  "spam_borrados": 17,
+  "spam_candidatos": 4,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2 días inbox: 11 hilos. Destacados: Grok auto-reporte (3 msgs), Renfe incidente ciberseguridad (IMPORTANT), ACY Daily x2, Fotocasa apartamento Lugo, InfoJobs 3 ofertas, TikTok mensaje Nina, Santander ticket, Revolut aclaración, Native Instruments incidente, ABANCA SMS. FDA 2 intactas (Paula 3 ent, Mario 1 ent).", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: 2 FDA (Paula Beltran Maquez 3 entradas Tanda 1 paulabelmaq@gmail.com, Mario 1 entrada Tanda 1). SEGURIDAD: Renfe incidente + Native Instruments + ABANCA SMS. STATEMENTS: ACY x2. TRANS: Santander ticket. INFO: Revolut aclaración. PERSONAL: TikTok DM Nina. ALERTAS: Fotocasa + InfoJobs. Ruido: 3 Grok auto-reportes.", "kind": "insc"},
-    {"agent": "avisador", "msg": "SEGURIDAD URGENTE: Renfe — incidente ciberseguridad (datos contacto/hash passwords, recomienda cambio pass). Native Instruments account data + ABANCA protección SMS. STATEMENTS ACY. INFO: Revolut aclaración + Santander ticket. PERSONAL: TikTok de Nina. Alertas: Fotocasa Aceña de Olga Lugo 650€ + InfoJobs 3 ofertas. FDA protegidas.", "kind": "alert"},
-    {"agent": "detector", "msg": "3 candidatos a ruido claro: notificaciones Grok auto-reporte 'Gmail: 1 promo archived' (3 msgs en hilo). Ningún spam agresivo (casino/dating). Protegidos y alertas intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 (archivados quitando INBOX: 3 Grok auto-reportes). No a SPAM/TRASH. Total esta pasada: 3 (acumulado 13). Protegidos intactos.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2 días inbox: 11 hilos. Destacados: Grok auto, Renfe ciber, ACY x2, Fotocasa, InfoJobs, TikTok Nina, Santander ticket, Revolut, Native Instruments, ABANCA. FDA 2 (Paula 3 ent Tanda1, Mario 1 ent).", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: 2 FDA intactas. SEGURIDAD: Renfe incidente + Native Instruments data + ABANCA protección. STATEMENTS: ACY x2. TRANS: Santander ticket 30€. INFO: Revolut aclaración fees. Ruido claro: Fotocasa, InfoJobs, TikTok notif, Grok auto.", "kind": "insc"},
+    {"agent": "avisador", "msg": "SEGURIDAD: Renfe incidente ciberseguridad (cambio pass recomendado). Native Instruments account data incident. ABANCA reforzamos protección SMS. STATEMENTS ACY Daily. TRANS: Santander ingreso 30€ ticket. INFO: Revolut aclaración comisiones internacionales. FDA protegidas.", "kind": "alert"},
+    {"agent": "detector", "msg": "4 candidatos a ruido claro: Grok auto-reporte, Fotocasa apartamento Lugo, InfoJobs 3 ofertas, TikTok mensaje Nina (notif servicio). Ningún spam agresivo casino/dating.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 4 (archivados quitando INBOX: Grok, Fotocasa, InfoJobs, TikTok). No a SPAM/TRASH. Total esta pasada: 4 (acumulado 17). Protegidos intactos.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
