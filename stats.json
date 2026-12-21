@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-21T17:17:00+01:00",
+  "updated_at": "2026-12-21T18:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 7,
+  "leidos": 10,
   "fda": 2,
   "importantes": 4,
-  "spam_borrados": 3,
-  "spam_candidatos": 3,
+  "spam_borrados": 6,
+  "spam_candidatos": 6,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 7 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas. Destacados: Apple billing Instagram, ACY Daily x2, Renfe ciberseguridad, promos Kahoot/InfoJobs, Grok auto report.", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: BILLING Apple problema facturación suscripción Instagram Meta One (16,99€), SEGURIDAD Renfe incidente ciberseguridad, STATEMENTS ACY Daily x2 (cuenta real 735464). Ruido claro: Kahoot promo study, InfoJobs ofertas genéricas, Grok auto report (noreply@x.ai).", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE: Problema de facturación Apple/Instagram Meta One Essential (actualiza método de pago para no perder acceso). SEGURIDAD Renfe ciberseguridad (vigila phishing). ACY Daily x2 sin transacciones nuevas, posición abierta. FDA estable sin nuevas.", "kind": "alert"},
-    {"agent": "detector", "msg": "3 candidatos ruido claro: Grok 1a29951841c7a5d6, Kahoot 1a29949a5079ec67, InfoJobs 1a299373a8440fe5. Protegidos (Apple, Renfe, ACY x2) no tocados.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 (archivados quitando INBOX: Grok, Kahoot, InfoJobs). Total esta pasada: 3. Protegidos y dudosos intactos.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 10 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas. Destacados: Apple billing Instagram, ACY Daily x2, Renfe ciberseguridad, promos Casino/Substack/Dropship/Santander/Alsa, Grok auto report.", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: BILLING Apple problema facturación suscripción Instagram Meta One (16,99€), SEGURIDAD Renfe incidente ciberseguridad (IMPORTANT), STATEMENTS ACY Daily x2 (cuenta real 735464). Ruido claro: Emotiva Casino, Substack newsletter, Dropship promo, Santander Pay promo, Alsa abono promo, Grok auto report (noreply@x.ai).", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE: Problema de facturación Apple/Instagram Meta One Essential (actualiza método de pago para no perder acceso). SEGURIDAD Renfe ciberseguridad (cambia contraseña, vigila phishing; datos de contacto y hashes afectados). ACY Daily x2 sin transacciones nuevas. FDA estable sin nuevas.", "kind": "alert"},
+    {"agent": "detector", "msg": "6 candidatos ruido claro: Casino 1a2998d0893df824, Grok 1a299793c2d29143, Substack 1a299741ad5bd439, Dropship 1a29973a171336b5, Santander 1a29970500b7ea0e, Alsa 1a2996e5cdba4303. Protegidos (Apple, Renfe, ACY x2) no tocados.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 6 (archivados quitando INBOX; Casino también marcado SPAM). Total esta pasada: 6. Protegidos y dudosos intactos.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
