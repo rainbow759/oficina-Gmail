@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-21T12:04:00+01:00",
+  "updated_at": "2026-12-21T13:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 5,
+  "leidos": 6,
   "fda": 2,
-  "importantes": 3,
-  "spam_borrados": 2,
+  "importantes": 4,
+  "spam_borrados": 3,
   "spam_candidatos": 2,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 5 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas, Mario). Sin nuevas. Destacados: InfoJobs oferta A Coruña, Grok auto report, ACY Daily x2, Renfe ciberseguridad.", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: SEGURIDAD Renfe incidente ciberseguridad. STATEMENTS ACY Daily x2 (cuenta real 735464). Ruido claro: InfoJobs job alert, Grok auto report (noreply@x.ai).", "kind": "insc"},
-    {"agent": "avisador", "msg": "SEGURIDAD IMPORTANTE: Renfe incidente de ciberseguridad (cambiar password, vigilancia phishing). ACY Daily x2 sin transacciones nuevas. FDA estable sin nuevas inscripciones.", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos ruido claro: InfoJobs oferta, Grok auto report. Protegidos (ACY x2, Renfe) no tocados.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (archivados quitando INBOX: InfoJobs, Grok auto). Total esta pasada: 2. Protegidos y dudosos intactos.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 6 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas. Destacados: Apple billing Instagram, TikTok Nina msg, Grok auto x2, ACY Daily x2, Renfe ciberseguridad.", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: BILLING Apple problema facturación suscripción Instagram (16,99€), SEGURIDAD Renfe incidente ciberseguridad, STATEMENTS ACY Daily x2 (cuenta real 735464). Ruido claro: TikTok notificación, Grok auto reports (noreply@x.ai).", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE: Problema de facturación Apple/Instagram Meta One Essential (actualiza método de pago para no perder acceso). SEGURIDAD Renfe ciberseguridad (vigila phishing). ACY Daily x2 sin transacciones. FDA estable sin nuevas.", "kind": "alert"},
+    {"agent": "detector", "msg": "2 candidatos ruido claro: TikTok Nina message, Grok auto reports (2 msgs). Protegidos (Apple, Renfe, ACY x2) no tocados.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 (archivados quitando INBOX: TikTok 1a298646908ab316, Grok 1a297acca7827efa y 1a2984844907c1ab). Total esta pasada: 3. Protegidos y dudosos intactos.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
