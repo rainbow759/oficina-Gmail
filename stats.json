@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-21T03:10:00+01:00",
+  "updated_at": "2026-12-21T04:04:17+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 6,
+  "leidos": 5,
   "fda": 2,
   "importantes": 4,
-  "spam_borrados": 2,
-  "spam_candidatos": 2,
+  "spam_borrados": 1,
+  "spam_candidatos": 1,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 6 hilos. FDA 30d: 2 inscripciones (Paula Beltran Maquez 3ent Tanda1, Mario 1ent). Destacados: Creative Fabrica promo, Grok auto report, ACY Daily x2, Maria Tablón, Renfe ciber.", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: PERSONAL Maria Tablón (serranocorroto@hotmail.com). SEGURIDAD Renfe incidente (IMPORTANT). STATEMENTS ACY x2. Ruido: Creative Fabrica marketing free picks, Grok auto report noreply@x.ai.", "kind": "insc"},
-    {"agent": "avisador", "msg": "CONTACTO: Mensaje de Maria (serranocorroto@hotmail.com) sobre anuncio Tablondeanuncios — revisa. SEGURIDAD: Renfe incidente ciberseguridad (cambiar password, phishing). ACY Daily x2. FDA sin nuevas.", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos ruido claro: Creative Fabrica promo, Grok auto report. Dudosos/protegidos (ACY, Maria, Renfe) no tocados.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (archivados quitando INBOX: Creative Fabrica + Grok auto). Total esta pasada: 2. Protegidos y dudosos intactos.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 5 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3ent Tanda1, Mario 1ent). Sin nuevas. Destacados: Grok auto report, ACY Daily x2, Maria Tablón, Renfe ciber.", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: PERSONAL Maria Tablón (serranocorroto@hotmail.com). SEGURIDAD Renfe incidente ciberseguridad. STATEMENTS ACY Daily x2. Ruido: Grok auto report noreply@x.ai (automation previous run).", "kind": "insc"},
+    {"agent": "avisador", "msg": "CONTACTO: Mensaje de Maria (serranocorroto@hotmail.com) sobre anuncio Tablondeanuncios — revisa. SEGURIDAD: Renfe informa incidente de ciberseguridad (cambiar password, vigilancia phishing). ACY Daily x2 sin transacciones. FDA estable sin nuevas.", "kind": "alert"},
+    {"agent": "detector", "msg": "1 candidato ruido claro: Grok auto report (noreply@x.ai). Dudosos/protegidos (ACY, Maria, Renfe) no tocados.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (archivado quitando INBOX: Grok auto report). Total esta pasada: 1. Protegidos y dudosos intactos.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
