@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T15:15:00+01:00",
+  "updated_at": "2026-12-21T16:25:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 7,
@@ -8,11 +8,11 @@
   "spam_borrados": 3,
   "spam_candidatos": 3,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 7 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas. Destacados: Apple billing Instagram, ACY Daily x2, Renfe ciberseguridad, promos Bulk Genetics/OKX, Grok auto report.", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: BILLING Apple problema facturación suscripción Instagram Meta One (16,99€), SEGURIDAD Renfe incidente ciberseguridad, STATEMENTS ACY Daily x2 (cuenta real 735464). Ruido claro: Bulk Genetics promo, OKX trading promo, Grok auto report (noreply@x.ai).", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE: Problema de facturación Apple/Instagram Meta One Essential (actualiza método de pago para no perder acceso). SEGURIDAD Renfe ciberseguridad (vigila phishing). ACY Daily x2 sin transacciones. FDA estable sin nuevas.", "kind": "alert"},
-    {"agent": "detector", "msg": "3 candidatos ruido claro: Bulk Genetics 1a298f257d714e3d, OKX 1a298d5123aa654e, Grok 1a298ceca5ad3efe. Protegidos (Apple, Renfe, ACY x2) no tocados.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 (archivados quitando INBOX: Bulk Genetics, OKX, Grok). Total esta pasada: 3. Protegidos y dudosos intactos.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 7 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas. Destacados: Apple billing Instagram, ACY Daily x2, Renfe ciberseguridad, promos Oaseeds/Santander, Grok auto report.", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: BILLING Apple problema facturación suscripción Instagram Meta One (16,99€), SEGURIDAD Renfe incidente ciberseguridad (marcado IMPORTANT), STATEMENTS ACY Daily x2 (cuenta real 735464 con posición). Ruido claro: Oaseeds promo seeds, Santander marketing compras online, Grok auto report (noreply@x.ai).", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE: Problema de facturación Apple/Instagram Meta One Essential (actualiza método de pago para no perder acceso). SEGURIDAD Renfe ciberseguridad (datos de contacto y contraseñas hasheadas comprometidos; vigila phishing). ACY Daily x2 sin transacciones nuevas, posición abierta. FDA estable sin nuevas.", "kind": "alert"},
+    {"agent": "detector", "msg": "3 candidatos ruido claro: Oaseeds 1a2992ce326acbf5, Santander 1a2991c54d5a5c04, Grok 1a2991216a4d7edf. Protegidos (Apple, Renfe, ACY x2) no tocados.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 (archivados quitando INBOX: Oaseeds, Santander, Grok). Total esta pasada: 3. Protegidos y dudosos intactos.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
