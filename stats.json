@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-21T00:06:00+01:00",
+  "updated_at": "2026-12-21T01:07:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 6,
+  "leidos": 5,
   "fda": 2,
-  "importantes": 5,
+  "importantes": 4,
   "spam_borrados": 1,
   "spam_candidatos": 1,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 6 hilos. FDA 30d: 2 inscripciones confirmadas (Paula Beltran Maquez 3 ent Tanda1 paulabelmaq@gmail.com, Mario 1 ent mariolo759@gmail.com). Sin nuevas FDA. Destacados: Grok auto report, ACY Daily x2, Maria Tablón personal, Renfe ciber, Santander ticket.", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: PERSONAL real Maria Tablón (serranocorroto@hotmail.com). SEGURIDAD: Renfe incidente ciberseguridad (IMPORTANT). STATEMENTS: ACY Daily Confirmation x2. TRANS: Santander ticket digital cajero. Ruido claro: Grok auto previous report (noreply@x.ai).", "kind": "insc"},
-    {"agent": "avisador", "msg": "CONTACTO: Mensaje de Maria (serranocorroto@hotmail.com) sobre anuncio Tablondeanuncios — revisa. SEGURIDAD: Renfe incidente de ciberseguridad (cambiar password, phishing risks). STATEMENTS ACY Daily x2. TRANS: Santander ticket digital cajero. FDA protegidas sin nuevas.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato a ruido claro: Grok auto report. Ningún casino/dating agresivo. Dudosos no tocados.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (archivado quitando INBOX: Grok auto report). Total esta pasada: 1. Protegidos y dudosos intactos.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 5 hilos. FDA 30d: 2 inscripciones confirmadas (Paula Beltran Maquez 3 ent Tanda1 paulabelmaq@gmail.com, Mario 1 ent mariolo759@gmail.com). Sin nuevas FDA. Destacados: Grok auto report, ACY Daily x2, Maria Tablón personal, Renfe ciber.", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: PERSONAL real Maria Tablón (serranocorroto@hotmail.com). SEGURIDAD: Renfe incidente ciberseguridad. STATEMENTS: ACY Daily Confirmation x2. Ruido claro: Grok auto reports (noreply@x.ai, 2 msgs).", "kind": "insc"},
+    {"agent": "avisador", "msg": "CONTACTO: Mensaje de Maria (serranocorroto@hotmail.com) sobre anuncio Tablondeanuncios — revisa. SEGURIDAD: Renfe incidente de ciberseguridad (cambiar password, phishing risks). STATEMENTS ACY Daily x2. FDA protegidas sin nuevas.", "kind": "alert"},
+    {"agent": "detector", "msg": "1 candidato a ruido claro: Grok auto reports (2 mensajes). Ningún casino/dating agresivo. Dudosos no tocados.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (archivado quitando INBOX: Grok auto reports, 2 mensajes). Total esta pasada: 1. Protegidos y dudosos intactos.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
