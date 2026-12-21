@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T18:10:00+01:00",
+  "updated_at": "2026-12-21T19:04:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 10,
@@ -8,11 +8,11 @@
   "spam_borrados": 6,
   "spam_candidatos": 6,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 10 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas. Destacados: Apple billing Instagram, ACY Daily x2, Renfe ciberseguridad, promos Casino/Substack/Dropship/Santander/Alsa, Grok auto report.", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: BILLING Apple problema facturación suscripción Instagram Meta One (16,99€), SEGURIDAD Renfe incidente ciberseguridad (IMPORTANT), STATEMENTS ACY Daily x2 (cuenta real 735464). Ruido claro: Emotiva Casino, Substack newsletter, Dropship promo, Santander Pay promo, Alsa abono promo, Grok auto report (noreply@x.ai).", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE: Problema de facturación Apple/Instagram Meta One Essential (actualiza método de pago para no perder acceso). SEGURIDAD Renfe ciberseguridad (cambia contraseña, vigila phishing; datos de contacto y hashes afectados). ACY Daily x2 sin transacciones nuevas. FDA estable sin nuevas.", "kind": "alert"},
-    {"agent": "detector", "msg": "6 candidatos ruido claro: Casino 1a2998d0893df824, Grok 1a299793c2d29143, Substack 1a299741ad5bd439, Dropship 1a29973a171336b5, Santander 1a29970500b7ea0e, Alsa 1a2996e5cdba4303. Protegidos (Apple, Renfe, ACY x2) no tocados.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 6 (archivados quitando INBOX; Casino también marcado SPAM). Total esta pasada: 6. Protegidos y dudosos intactos.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 10 hilos. FDA 30d: sin nuevas (previas Paula Beltran Maquez 3 Tanda1, Mario 1 Tanda1). Destacados: Apple billing Instagram, ACY Daily x2, Renfe ciberseguridad, promos DAZN/TradeRepublic/Chess/Acumbamail/ECI, Grok auto report.", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: BILLING Apple problema facturación suscripción Instagram Meta One (16,99€, actualiza pago), SEGURIDAD Renfe incidente ciberseguridad (IMPORTANT, cambia pass, vigila phishing), STATEMENTS ACY Daily x2 (cuenta 735464, sin transacciones). Ruido claro: DAZN regalos, Trade Republic regalos, Chess.com elf, Acumbamail política, El Corte Inglés 15%, Grok noreply report.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE: Problema de facturación Apple/Instagram Meta One Essential (16,99€; actualiza método de pago para no perder acceso). SEGURIDAD Renfe ciberseguridad (incidente 11-14 dic, datos contacto y hashes afectados; cambia contraseña, vigila phishing/SMS). ACY Daily x2 sin transacciones nuevas. FDA estable sin nuevas inscripciones.", "kind": "alert"},
+    {"agent": "detector", "msg": "6 candidatos ruido claro: DAZN 1a299b09a55949b4, TradeRepublic 1a299aad7557f6e3, Chess.com 1a299a4cf883120e, Grok 1a2999848dbf32c1, Acumbamail 1a299969f26b6bc3, ECI 1a2998c6ae25efbe. Protegidos (Apple, Renfe, ACY x2) no tocados.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 6 (todos archivados quitando INBOX; ninguno a TRASH/SPAM). Total esta pasada: 6. Protegidos y dudosos intactos.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
