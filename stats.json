@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-21T23:05:00+01:00",
+  "updated_at": "2026-12-22T00:15:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 7,
   "fda": 2,
   "importantes": 4,
-  "spam_borrados": 3,
-  "spam_candidatos": 3,
+  "spam_borrados": 2,
+  "spam_candidatos": 2,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 7 hilos. Nuevos: 3 reportes Grok previos (automatización), OKX TIN, Apple billing Instagram, ACY Daily Confirmation, Renfe ciberseguridad. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez, Mario). Sin nuevas.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: BILLING Apple problema facturación suscripción Instagram Meta One (16,99€), COMPLIANCE OKX indica TIN antes 13 feb 2027, STATEMENT ACY Daily, SEGURIDAD Renfe incidente ciberseguridad. RUIDO: 3 reportes Grok noreply@x.ai (automatización previa).", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE: Problema de facturación Apple/Instagram Meta One Essential (16,99€; actualiza método de pago para no perder acceso). OKX: indica número identificación fiscal (TIN) antes 13 feb 2027 o posibles restricciones. SEGURIDAD Renfe ciberseguridad (incidente del 11-14 dic). ACY Daily statement (sin transacciones). FDA estable, sin nuevas inscripciones.", "kind": "alert"},
-    {"agent": "detector", "msg": "3 candidatos ruido claro: reportes Grok de automatización previa (noreply@x.ai). Nada de casino/dating agresivo.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 (reportes Grok). Preferencia archivar (quitar INBOX). Protegidos intactos.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 7 hilos. Nuevos: Creative Fabrica promo Christmas gifts, reporte Grok previo, ACY Daily x2, OKX TIN, Apple billing Instagram, Renfe ciberseguridad. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez, Mario). Sin nuevas.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: BILLING Apple problema facturación suscripción Instagram Meta One (16,99€), COMPLIANCE OKX indica TIN antes 13 feb 2027, STATEMENT ACY Daily x2, SEGURIDAD Renfe incidente ciberseguridad (datos contacto/hash passwords). RUIDO: Creative Fabrica newsletter handmade gifts, reporte Grok noreply@x.ai.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE: Problema de facturación Apple/Instagram Meta One Essential (16,99€; actualiza método de pago para no perder acceso). OKX: indica número identificación fiscal (TIN/NIF) antes 13 feb 2027 o posibles restricciones de cuenta. SEGURIDAD Renfe ciberseguridad (incidente 11-14 dic; posible email/teléfono/hash passwords; cambia contraseña, no datos bancarios). ACY Daily statements (sin transacciones). FDA estable, sin nuevas inscripciones.", "kind": "alert"},
+    {"agent": "detector", "msg": "2 candidatos ruido claro: Creative Fabrica promo (gift bags/tags freebies), reporte Grok de automatización previa (noreply@x.ai). Nada de casino/dating agresivo.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (Creative Fabrica + reporte Grok). Preferencia archivar (quitar INBOX). Protegidos intactos.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
