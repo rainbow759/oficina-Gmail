@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T08:10:00+01:00",
+  "updated_at": "2026-12-21T09:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 5,
@@ -8,11 +8,11 @@
   "spam_borrados": 2,
   "spam_candidatos": 2,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 5 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez, Mario). Sin nuevas. Destacados: LinkedIn newsletter Locker Catania, Grok auto report, ACY Daily x2, Renfe ciber.", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: SEGURIDAD Renfe incidente ciberseguridad (IMPORTANT, cambiar password, vigilancia phishing). STATEMENTS ACY Daily x2 (cuenta real 735464, sin tx). Ruido claro: LinkedIn newsletter (newsletters-noreply), Grok auto report (noreply@x.ai).", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 5 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez, Mario). Sin nuevas. Destacados: InfoJobs ofertas Lugo, Grok auto report Renfe, ACY Daily x2, Renfe ciberseguridad.", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: SEGURIDAD Renfe incidente ciberseguridad (cambiar password, vigilancia phishing). STATEMENTS ACY Daily x2 (cuenta real 735464, sin tx). Ruido claro: InfoJobs job alerts (ofertas@push), Grok auto report (noreply@x.ai).", "kind": "insc"},
     {"agent": "avisador", "msg": "SEGURIDAD: Renfe informa incidente de ciberseguridad (datos contacto/hash passwords; cambiar password, vigilancia phishing/SMS). ACY Daily x2 sin transacciones. FDA estable sin nuevas inscripciones.", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos ruido claro: LinkedIn Locker Catania (newsletter), Grok auto (noreply@x.ai). Protegidos (ACY, Renfe) no tocados.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (archivados quitando INBOX: LinkedIn newsletter + Grok auto report). Total esta pasada: 2. Protegidos y dudosos intactos.", "kind": "clean"}
+    {"agent": "detector", "msg": "2 candidatos ruido claro: InfoJobs ofertas empleo Lugo, Grok auto report. Protegidos (ACY, Renfe) no tocados.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (archivados quitando INBOX: InfoJobs job alert + Grok auto report). Total esta pasada: 2. Protegidos y dudosos intactos.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
