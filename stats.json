@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-21T11:05:00+01:00",
+  "updated_at": "2026-12-21T12:04:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 7,
+  "leidos": 5,
   "fda": 2,
   "importantes": 3,
-  "spam_borrados": 4,
-  "spam_candidatos": 4,
+  "spam_borrados": 2,
+  "spam_candidatos": 2,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 7 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez, Mario). Sin nuevas. Destacados: 2x El Corte Inglés promo, Indeed jobs, Grok auto report, ACY Daily x2, Renfe ciberseguridad.", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: SEGURIDAD Renfe incidente ciberseguridad (acceso no autorizado 11-14 dic, datos contacto/hash passwords; cambiar password, vigilancia phishing). STATEMENTS ACY Daily x2 (cuenta real 735464, sin tx nuevas, posición abierta). Ruido claro: 2x El Corte Inglés (regalos/portátiles), Indeed job alert, Grok auto report (noreply@x.ai).", "kind": "insc"},
-    {"agent": "avisador", "msg": "SEGURIDAD IMPORTANTE: Renfe informa incidente de ciberseguridad (datos de contacto y contraseñas hasheadas comprometidos; cambiar password inmediatamente, extremar precaución phishing/SMS/llamadas). ACY Daily x2 sin transacciones nuevas. FDA estable sin nuevas inscripciones.", "kind": "alert"},
-    {"agent": "detector", "msg": "4 candidatos ruido claro: 2x El Corte Inglés promo, Indeed jobs, Grok auto report. Protegidos (ACY x2, Renfe IMPORTANT) no tocados.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 4 (archivados quitando INBOX: El Corte Inglés x2, Indeed, Grok auto). Total esta pasada: 4. Protegidos y dudosos intactos.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 5 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas, Mario). Sin nuevas. Destacados: InfoJobs oferta A Coruña, Grok auto report, ACY Daily x2, Renfe ciberseguridad.", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: SEGURIDAD Renfe incidente ciberseguridad. STATEMENTS ACY Daily x2 (cuenta real 735464). Ruido claro: InfoJobs job alert, Grok auto report (noreply@x.ai).", "kind": "insc"},
+    {"agent": "avisador", "msg": "SEGURIDAD IMPORTANTE: Renfe incidente de ciberseguridad (cambiar password, vigilancia phishing). ACY Daily x2 sin transacciones nuevas. FDA estable sin nuevas inscripciones.", "kind": "alert"},
+    {"agent": "detector", "msg": "2 candidatos ruido claro: InfoJobs oferta, Grok auto report. Protegidos (ACY x2, Renfe) no tocados.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (archivados quitando INBOX: InfoJobs, Grok auto). Total esta pasada: 2. Protegidos y dudosos intactos.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
