@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-21T14:15:00+01:00",
+  "updated_at": "2026-12-21T15:15:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 5,
+  "leidos": 7,
   "fda": 2,
   "importantes": 4,
-  "spam_borrados": 1,
-  "spam_candidatos": 1,
+  "spam_borrados": 3,
+  "spam_candidatos": 3,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 5 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas. Destacados: Apple billing Instagram, ACY Daily x2, Renfe ciberseguridad, Grok auto report.", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: BILLING Apple problema facturación suscripción Instagram (16,99€), SEGURIDAD Renfe incidente ciberseguridad, STATEMENTS ACY Daily x2 (cuenta real 735464). Ruido claro: Grok auto report (noreply@x.ai).", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 7 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas. Destacados: Apple billing Instagram, ACY Daily x2, Renfe ciberseguridad, promos Bulk Genetics/OKX, Grok auto report.", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: BILLING Apple problema facturación suscripción Instagram Meta One (16,99€), SEGURIDAD Renfe incidente ciberseguridad, STATEMENTS ACY Daily x2 (cuenta real 735464). Ruido claro: Bulk Genetics promo, OKX trading promo, Grok auto report (noreply@x.ai).", "kind": "insc"},
     {"agent": "avisador", "msg": "IMPORTANTE: Problema de facturación Apple/Instagram Meta One Essential (actualiza método de pago para no perder acceso). SEGURIDAD Renfe ciberseguridad (vigila phishing). ACY Daily x2 sin transacciones. FDA estable sin nuevas.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato ruido claro: Grok auto report (1a2988337b21d0c7). Protegidos (Apple, Renfe, ACY x2) no tocados.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (archivado quitando INBOX: Grok 1a2988337b21d0c7). Total esta pasada: 1. Protegidos y dudosos intactos.", "kind": "clean"}
+    {"agent": "detector", "msg": "3 candidatos ruido claro: Bulk Genetics 1a298f257d714e3d, OKX 1a298d5123aa654e, Grok 1a298ceca5ad3efe. Protegidos (Apple, Renfe, ACY x2) no tocados.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 (archivados quitando INBOX: Bulk Genetics, OKX, Grok). Total esta pasada: 3. Protegidos y dudosos intactos.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
