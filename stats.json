@@ -1,18 +1,19 @@
 {
-  "updated_at": "2026-12-21T21:05:00+01:00",
+  "updated_at": "2026-12-21T22:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 6,
+  "leidos": 10,
   "fda": 2,
-  "importantes": 3,
-  "spam_borrados": 0,
-  "spam_candidatos": 0,
+  "importantes": 4,
+  "spam_borrados": 3,
+  "spam_candidatos": 3,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 6 hilos (Grok report previo, OKX TIN, Apple billing Instagram, ACY Daily x2, Renfe ciberseguridad). FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 Tanda1, Mario 1 Tanda1). Sin nuevas.", "kind": ""},
-    {"agent": "analista", "msg": "Todos protegidos: BILLING Apple problema facturación suscripción Instagram Meta One (16,99€), COMPLIANCE OKX indica TIN antes 13 feb 2027, SEGURIDAD Renfe incidente ciberseguridad (marcado IMPORTANT), STATEMENTS ACY Daily x2. Ningún RUIDO claro detectado en inbox reciente.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE: Problema de facturación Apple/Instagram Meta One Essential (16,99€; actualiza método de pago para no perder acceso). OKX: indica número identificación fiscal (TIN) antes 13 feb 2027 o posibles restricciones. SEGURIDAD Renfe ciberseguridad (incidente del 11-14 dic, recomienda cambiar contraseña). FDA estable.", "kind": "alert"},
-    {"agent": "detector", "msg": "0 candidatos ruido claro en esta pasada. Inbox reciente solo tiene protegidos y reports previos. Nada archivado.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 0. Ningún RUIDO claro; todos los hilos recientes son protegidos o reports. Protegidos intactos.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 10 hilos. Nuevos: LinkedIn MANGO job alert, AlphaTheta newsletter, Dropship promo, Grok reports previos, OKX TIN, Apple billing Instagram, ACY Daily x2, Renfe ciberseguridad. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez, Mario). Sin nuevas.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: BILLING Apple problema facturación suscripción Instagram Meta One (16,99€), COMPLIANCE OKX indica TIN antes 13 feb 2027, SEGURIDAD Renfe incidente ciberseguridad, STATEMENTS ACY Daily x2. RUIDO: LinkedIn updates-noreply, AlphaTheta news, Dropship support (promos/marketing).",
+ "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE: Problema de facturación Apple/Instagram Meta One Essential (16,99€; actualiza método de pago para no perder acceso). OKX: indica número identificación fiscal (TIN) antes 13 feb 2027 o posibles restricciones. SEGURIDAD Renfe ciberseguridad (incidente del 11-14 dic). FDA estable, sin nuevas inscripciones.", "kind": "alert"},
+    {"agent": "detector", "msg": "3 candidatos ruido claro: LinkedIn job promo, AlphaTheta newsletter, Dropship marketing. Nada de casino/dating agresivo.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 (LinkedIn, AlphaTheta, Dropship). Preferencia archivar (quitar INBOX). Protegidos intactos.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
