@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-21T05:10:00+01:00",
+  "updated_at": "2026-12-21T06:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 5,
   "fda": 2,
-  "importantes": 4,
-  "spam_borrados": 1,
-  "spam_candidatos": 1,
+  "importantes": 3,
+  "spam_borrados": 3,
+  "spam_candidatos": 3,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 5 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez, Mario). Sin nuevas. Destacados: Grok auto, ACY Daily x2, Maria Tablón, Renfe ciber.", "kind": ""},
-    {"agent": "analista", "msg": "Protegidos: PERSONAL Maria Tablón (serranocorroto@hotmail.com). SEGURIDAD Renfe incidente ciberseguridad. STATEMENTS ACY Daily x2. Ruido: Grok auto report noreply@x.ai.", "kind": "insc"},
-    {"agent": "avisador", "msg": "CONTACTO: Mensaje de Maria (serranocorroto@hotmail.com) sobre anuncio Tablondeanuncios — revisa. SEGURIDAD: Renfe informa incidente de ciberseguridad (cambiar password, vigilancia phishing). ACY Daily x2 sin transacciones. FDA estable sin nuevas.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato ruido claro: Grok auto report (noreply@x.ai). Dudosos/protegidos (ACY, Maria, Renfe) no tocados.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (archivado quitando INBOX: Grok auto report). Total esta pasada: 1. Protegidos y dudosos intactos.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 5 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez, Mario). Sin nuevas. Destacados: Grok auto x2, ACY Daily x2, Maria Tablón dating, Renfe ciber.", "kind": ""},
+    {"agent": "analista", "msg": "Protegidos: SEGURIDAD Renfe incidente ciberseguridad (IMPORTANT). STATEMENTS ACY Daily x2 (cuenta real). Ruido claro: Grok auto reports noreply@x.ai x2 + dating Maria Tablondeanuncios (contacto sexual explícito via anuncio).", "kind": "insc"},
+    {"agent": "avisador", "msg": "SEGURIDAD: Renfe informa incidente de ciberseguridad (datos contacto/hash passwords; cambiar password, vigilancia phishing). ACY Daily x2 sin transacciones. FDA estable sin nuevas inscripciones.", "kind": "alert"},
+    {"agent": "detector", "msg": "3 candidatos ruido claro: 2 Grok auto (noreply@x.ai) + 1 dating Tablondeanuncios (Maria/serranocorroto). Protegidos (ACY, Renfe) no tocados.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 (archivados quitando INBOX: 2 Grok auto + 1 Maria Tablón dating). Total esta pasada: 3. Protegidos y dudosos intactos.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
