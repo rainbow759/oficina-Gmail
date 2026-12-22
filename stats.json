@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T01:10:00+01:00",
+  "updated_at": "2026-12-22T02:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 5,
@@ -8,10 +8,10 @@
   "spam_borrados": 1,
   "spam_candidatos": 1,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 5 hilos. Nuevos: reporte Grok (Apple OKX billing alert), ACY Daily Confirmation x2, OKX indica TIN/NIF, Apple problema facturación suscripción. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez, Mario). Sin nuevas.", "kind": ""},
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 5 hilos. Nuevos: reporte Grok (pasada previa), ACY Daily Confirmation x2, OKX indica TIN/NIF, Apple problema facturación suscripción. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez, Mario). Sin nuevas.", "kind": ""},
     {"agent": "analista", "msg": "PROTEGIDOS: BILLING Apple problema facturación suscripción Instagram Meta One (16,99€), COMPLIANCE OKX indica número identificación fiscal (TIN) antes 13 feb 2027, STATEMENT ACY Daily x2 (sin transacciones). RUIDO: reporte Grok noreply@x.ai de pasada previa.", "kind": "insc"},
     {"agent": "avisador", "msg": "IMPORTANTE: Problema de facturación Apple/Instagram Meta One Essential (16,99€; actualiza método de pago para no perder acceso). OKX: indica TIN/NIF antes 13 feb 2027 o posibles restricciones de cuenta. ACY Daily statements (sin transacciones). FDA estable, sin nuevas inscripciones.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato ruido claro: reporte Grok de automatización previa (noreply@x.ai, Apple OKX billing alert). Nada de casino/dating agresivo.", "kind": ""},
+    {"agent": "detector", "msg": "1 candidato ruido claro: reporte Grok de automatización previa (noreply@x.ai). Nada de casino/dating agresivo.", "kind": ""},
     {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (reporte Grok). Preferencia archivar (quitar INBOX). Protegidos intactos.", "kind": "clean"}
   ],
   "inscritos_fda": [
