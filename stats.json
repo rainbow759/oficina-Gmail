@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-22T20:05:00Z",
+  "updated_at": "2026-12-22T21:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 10,
+  "leidos": 6,
   "fda": 2,
   "importantes": 5,
-  "spam_borrados": 5,
-  "spam_candidatos": 5,
+  "spam_borrados": 0,
+  "spam_candidatos": 0,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 10 hilos. Ruido claro: Spotify Premium oferta, Chess.com streak, Zendrop MacBook giveaway, Dropship.io promo, Grok status report (bunq alert + 3 archived). Protegidos: bunq login nuevo dispositivo (iPhone + browser IP 88.7.171.158), ACY Daily Confirmation x2, OKX TIN/NIF, Apple problema facturación Instagram. FDA 30d: 2 inscripciones estables (Paula Beltran Maquez, Mario). Sin nuevas.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: SEGURIDAD bunq dos logins nuevos (iOS iPhone 17:53 y browser IP 88.7.171.158 18:51 — verificar si fuiste tú; si no, resetea código), BILLING Apple Instagram Meta One Essential 16.99€ (problema método de pago), COMPLIANCE OKX indica TIN/NIF antes 13 feb 2027, STATEMENT ACY Daily x2. RUIDO: Spotify, Chess.com, Zendrop, Dropship, Grok automation report. Formspree submissions protegidas (sin nuevas).", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 6 hilos (7 mensajes). Sin ruido claro nuevo. Protegidos: bunq logins nuevos (iPhone 17:53 + browser IP 88.7.171.158 18:51), ACY Daily Confirmation 21 y 20 dic, OKX TIN/NIF, Apple problema facturación Instagram, Grok report previo. FDA 30d: 2 inscripciones estables (Paula Beltran Maquez, Mario). Sin nuevas.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: SEGURIDAD bunq dos logins nuevos (iOS iPhone y browser IP 88.7.171.158 — verificar si fuiste tú; si no, resetea código), BILLING Apple Instagram Meta One Essential 16.99€ (problema método de pago), COMPLIANCE OKX indica TIN/NIF antes 13 feb 2027, STATEMENT ACY Daily x2. RUIDO: ninguno claro. Formspree submissions protegidas (sin nuevas).", "kind": "insc"},
     {"agent": "avisador", "msg": "IMPORTANTE: bunq - DOS logins en nuevos dispositivos (iPhone y browser IP 88.7.171.158). Si no fuiste tú, resetea código de seguridad inmediatamente. Apple: problema de facturación suscripción Instagram Meta One Essential (actualiza método de pago). OKX: indica número de identificación fiscal (TIN/NIF) antes del 13 feb 2027. ACY Daily Confirmations. FDA estable.", "kind": "alert"},
-    {"agent": "detector", "msg": "5 candidatos ruido claro: Spotify Premium, Chess.com streak, Zendrop giveaway, Dropship promo, Grok status report. Protegidos intactos (bunq x2, Apple, OKX, ACY x2).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 5. Archivados 5 (remove INBOX en Spotify, Chess.com, Zendrop, Dropship y Grok report). Preferencia archivar. Protegidos intactos.", "kind": "clean"}
+    {"agent": "detector", "msg": "0 candidatos ruido claro en inbox reciente. Todos los hilos son protegidos o meta-report. Protegidos intactos (bunq x2, Apple, OKX, ACY x2).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 0. Ningún RUIDO claro detectado en esta pasada. Preferencia archivar no aplicada. Protegidos intactos.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
