@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-22T16:06:00+01:00",
+  "updated_at": "2026-12-22T16:25:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 9,
+  "leidos": 15,
   "fda": 2,
   "importantes": 4,
-  "spam_borrados": 2,
-  "spam_candidatos": 2,
+  "spam_borrados": 11,
+  "spam_candidatos": 11,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 9 hilos. Ruido claro: Zendrop promo, El Corte Inglés 6€ oferta. Protegidos: ACY Daily Confirmation x2 (statements reales, posición Anthropic), OKX TIN/NIF compliance, Apple problema facturación Instagram. Grok reportes previos. FDA 30d: 2 inscripciones estables (Paula Beltran Maquez, Mario). Sin nuevas.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: BILLING Apple Instagram Meta One Essential (16,99€, problema método de pago), COMPLIANCE OKX indica TIN/NIF antes 13 feb 2027 (posibles restricciones), STATEMENT ACY Daily x2. RUIDO: Zendrop marketing, El Corte Inglés promo. Grok status reports dejados.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE: Problema de facturación Apple/Instagram Meta One Essential (16,99€; actualiza método de pago para no perder acceso). OKX: indica número de identificación fiscal (TIN/NIF) antes del 13 feb 2027 o posibles restricciones de cuenta. ACY Daily (posición abierta Anthropic, P/L flotante). FDA estable, sin nuevas inscripciones.", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos ruido claro: Zendrop (Sneaky customers promo), El Corte Inglés (6€ para próxima compra). Protegidos y statements intactos. Grok reports no tocados.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2. Archivados 2 (Zendrop y El Corte Inglés promo; remove INBOX). Preferencia archivar. Protegidos intactos (Apple, OKX TIN, ACY x2, Formspree, Grok).", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 15 hilos. Ruido claro: Crypto.com promo, LinkedIn jobs, Formspree marketing, bunq descuento, InfoJobs ofertas, El Corte Inglés cupón, Oaseeds, Grok status reports x4. Protegidos: ACY Daily Confirmation x2, OKX TIN/NIF, Apple problema facturación. FDA 30d: 2 inscripciones estables (Paula Beltran Maquez, Mario). Sin nuevas.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: BILLING Apple Instagram Meta One Essential (problema método de pago), COMPLIANCE OKX indica TIN/NIF antes 13 feb 2027, STATEMENT ACY Daily x2. RUIDO: promos/marketing/jobs/status reports. Formspree marketing no es inscripción.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE: Problema de facturación Apple/Instagram Meta One Essential (actualiza método de pago). OKX: indica número de identificación fiscal (TIN/NIF) antes del 13 feb 2027. ACY Daily Confirmations (statements). FDA estable, sin nuevas inscripciones.", "kind": "alert"},
+    {"agent": "detector", "msg": "11 candidatos ruido claro: Crypto.com, LinkedIn, Formspree mkt, bunq, InfoJobs, El Corte Inglés, Oaseeds, Grok reports x4. Protegidos intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 11. Archivados 11 (remove INBOX en promos y status). Preferencia archivar. Protegidos intactos (Apple, OKX TIN, ACY x2, Formspree submissions).", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
