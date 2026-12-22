@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-22T10:04:00+01:00",
+  "updated_at": "2026-12-22T11:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 10,
+  "leidos": 6,
   "fda": 2,
   "importantes": 4,
-  "spam_borrados": 6,
-  "spam_candidatos": 6,
+  "spam_borrados": 2,
+  "spam_candidatos": 2,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 10 hilos. Promos/alertas: El Corte Inglés Navidad, Indeed empleos, yaencontre inmuebles, Substack new follower, InfoJobs ofertas, Grok reporte previo. Protegidos: ACY Daily Confirmation x2 (20 y 21 dic), OKX TIN/NIF, Apple facturación. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez, Mario). Sin nuevas.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: BILLING Apple problema facturación suscripción Instagram Meta One Essential (16,99€), COMPLIANCE OKX indica número identificación fiscal (TIN/NIF) antes 13 feb 2027, STATEMENT ACY Daily x2 (sin transacciones). RUIDO: El Corte Inglés, Indeed, yaencontre, Substack, InfoJobs, Grok reporte.", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 6 hilos. InfoJobs ofertas A Coruña, Grok reporte previo agentes, ACY Daily Confirmation x2 (20 y 21 dic), OKX TIN/NIF, Apple facturación. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez, Mario). Sin nuevas.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: BILLING Apple problema facturación suscripción Instagram Meta One Essential (16,99€), COMPLIANCE OKX indica número identificación fiscal (TIN/NIF) antes 13 feb 2027, STATEMENT ACY Daily x2 (sin transacciones). RUIDO: InfoJobs, Grok reporte.", "kind": "insc"},
     {"agent": "avisador", "msg": "IMPORTANTE: Problema de facturación Apple/Instagram Meta One Essential (16,99€; hay problema con método de pago, actualiza para no perder acceso). OKX: indica TIN/NIF antes 13 feb 2027 o posibles restricciones. ACY Daily statements (sin transacciones). FDA estable, sin nuevas inscripciones.", "kind": "alert"},
-    {"agent": "detector", "msg": "6 candidatos ruido claro: El Corte Inglés (elcorteingles@mc.elcorteingles.es), Indeed (donotreply@jobalert.indeed.com), yaencontre (no-reply@envios.yaencontre.com), Substack (no-reply@substack.com), InfoJobs (ofertas@push.infojobs.net), Grok (noreply@x.ai). Protegidos y statements intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 6. Archivados 6 (El Corte Inglés, Indeed, yaencontre, Substack, InfoJobs, Grok; remove INBOX). Preferencia archivar. Protegidos intactos (Apple, OKX, ACY).", "kind": "clean"}
+    {"agent": "detector", "msg": "2 candidatos ruido claro: InfoJobs (ofertas@push.infojobs.net, ofertas empleo), Grok (noreply@x.ai, reporte agentes). Protegidos y statements intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2. Archivados 2 (InfoJobs, Grok; remove INBOX). Preferencia archivar. Protegidos intactos (Apple, OKX, ACY).", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
