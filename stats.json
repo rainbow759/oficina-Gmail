@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-22T12:05:00+01:00",
+  "updated_at": "2026-12-22T13:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 9,
+  "leidos": 7,
   "fda": 2,
-  "importantes": 4,
-  "spam_borrados": 5,
-  "spam_candidatos": 5,
+  "importantes": 3,
+  "spam_borrados": 4,
+  "spam_candidatos": 4,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 9 hilos. Promos Crypto.com, InfoJobs, Trade Republic, Metricool, Grok reporte previo, ACY Daily Confirmation x2 (20 y 21 dic), OKX TIN/NIF, Apple facturación. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez, Mario). Sin nuevas.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: BILLING Apple problema facturación suscripción Instagram Meta One Essential (16,99€), COMPLIANCE OKX indica número identificación fiscal (TIN/NIF) antes 13 feb 2027, STATEMENT ACY Daily x2 (sin transacciones). RUIDO: Crypto.com, InfoJobs, Trade Republic, Metricool, Grok reporte.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE: Problema de facturación Apple/Instagram Meta One Essential (16,99€; hay problema con método de pago, actualiza para no perder acceso). OKX: indica TIN/NIF antes 13 feb 2027 o posibles restricciones. ACY Daily statements (sin transacciones). FDA estable, sin nuevas inscripciones.", "kind": "alert"},
-    {"agent": "detector", "msg": "5 candidatos ruido claro: Crypto.com promo, InfoJobs newsletter, Trade Republic, Metricool, Grok reporte. Protegidos y statements intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 5. Archivados 5 (Crypto.com, InfoJobs, Trade Republic, Metricool, Grok; remove INBOX). Preferencia archivar. Protegidos intactos (Apple, OKX, ACY).", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 7 hilos. Nuevos: GOIKO promo, Skyscanner vuelos, Grok resumen previo. Protegidos previos: ACY Daily x2, OKX TIN, Apple facturación. FDA 30d: 2 inscripciones (Paula Beltran Maquez, Mario). Sin nuevas.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: BILLING Apple problema facturación Instagram Meta One (16,99€), COMPLIANCE OKX TIN/NIF antes 13 feb 2027, STATEMENT ACY Daily x2 (sin transacciones). RUIDO: GOIKO newsletter, Skyscanner ofertas, Grok reporte previo.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE: Problema de facturación Apple/Instagram Meta One Essential (16,99€; problema método de pago, actualiza para no perder acceso). OKX: indica TIN/NIF antes 13 feb 2027 o posibles restricciones de cuenta. ACY Daily (sin transacciones). FDA estable, sin nuevas inscripciones.", "kind": "alert"},
+    {"agent": "detector", "msg": "4 candidatos ruido claro: GOIKO (2 msgs), Skyscanner, Grok resumen. Protegidos y statements intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 4. Archivados 4 (GOIKO x2, Skyscanner, Grok; remove INBOX). Preferencia archivar. Protegidos intactos (Apple, OKX, ACY).", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
