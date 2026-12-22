@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-22T05:04:26+01:00",
+  "updated_at": "2026-12-22T06:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 6,
+  "leidos": 7,
   "fda": 2,
   "importantes": 3,
-  "spam_borrados": 0,
-  "spam_candidatos": 0,
+  "spam_borrados": 3,
+  "spam_candidatos": 3,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 6 hilos. Grok reportes previos (FDA stable), ACY Daily Confirmation x2 (21 y 20 dic), OKX indica TIN/NIF, Apple problema facturación suscripción. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez, Mario). Sin nuevas.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: BILLING Apple problema facturación suscripción Instagram Meta One (16,99€), COMPLIANCE OKX indica número identificación fiscal (TIN) antes 13 feb 2027, STATEMENT ACY Daily x2 (sin transacciones). Reportes Grok son notificaciones de pasadas previas. Sin RUIDO claro en ventana 2d.", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 7 hilos. 3 reportes Grok previos (Apple billing & OKX alert, FDA stable...), ACY Daily Confirmation x2 (21 y 20 dic), OKX indica TIN/NIF, Apple problema facturación suscripción. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez, Mario). Sin nuevas.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: BILLING Apple problema facturación suscripción Instagram Meta One Essential (16,99€), COMPLIANCE OKX indica número identificación fiscal (TIN/NIF) antes 13 feb 2027, STATEMENT ACY Daily x2 (sin transacciones). Reportes Grok son notificaciones de pasadas previas → RUIDO.", "kind": "insc"},
     {"agent": "avisador", "msg": "IMPORTANTE: Problema de facturación Apple/Instagram Meta One Essential (16,99€; actualiza método de pago para no perder acceso). OKX: indica TIN/NIF antes 13 feb 2027 o posibles restricciones de cuenta. ACY Daily statements (sin transacciones). FDA estable, sin nuevas inscripciones.", "kind": "alert"},
-    {"agent": "detector", "msg": "0 candidatos ruido claro en los últimos 2d. Bandeja limpia de promo/newsletter en esta ventana. Protegidos y reportes intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 0. Ningún RUIDO claro para actuar en esta pasada. Preferencia archivar si hubiera. Protegidos intactos.", "kind": "clean"}
+    {"agent": "detector", "msg": "3 candidatos ruido claro: reportes automatizados Grok (noreply@x.ai) de pasadas anteriores. Protegidos y statements intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 3. Archivados 3 reportes Grok (remove INBOX). Preferencia archivar. Protegidos intactos (Apple, OKX, ACY).", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
