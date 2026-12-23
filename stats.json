@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-23T18:10:00+01:00",
+  "updated_at": "2026-12-23T19:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 9,
+  "leidos": 13,
   "fda": 2,
   "importantes": 5,
-  "spam_borrados": 0,
-  "spam_candidatos": 0,
+  "spam_borrados": 7,
+  "spam_candidatos": 7,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 9 hilos (excl. Grok system). Protegidos: Santander ticket ATM 100EUR, bunq logins nuevos (iPhone + browser IP 88.7.171.158), ACY Daily Confirmations (2), OKX TIN/NIF. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez, Mario).", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: SEGURIDAD bunq dos logins nuevos dispositivos, COMPLIANCE OKX indica TIN/NIF antes 13 feb 2027, STATEMENT ACY Daily (2), BANCO Santander ticket digital cajero (ingreso 100EUR). RUIDO: ninguno claro en esta pasada. System Grok intactos.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE: bunq - DOS logins en nuevos dispositivos (iPhone y browser IP 88.7.171.158). Si no fuiste tú, resetea código de seguridad. OKX: indica NIF/TIN antes del 13 feb 2027 o posible restricción de cuenta. Santander: ticket digital cajero ingreso 100,00 EUR. ACY Daily Confirmations (2).", "kind": "alert"},
-    {"agent": "detector", "msg": "0 candidatos ruido claro en inbox reciente. Protegidos y Grok system intactos. Inbox limpio de promo/spam agresivo.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 0. Ningún RUIDO claro detectado en esta pasada. Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 0.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 13 hilos. Incluye protecciones bancarias/seguridad y notificaciones Grok previas. FDA 30d: 2 inscripciones (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1).", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: SEGURIDAD bunq dos logins nuevos (iPhone + browser IP 88.7.171.158), COMPLIANCE OKX indica TIN/NIF antes 13 feb 2027, STATEMENT ACY Daily Confirmations (2), BANCO Santander ticket digital cajero. RUIDO: LinkedIn suggestions, Dropship promo, Grok system notifications (archivadas). Sabadell info fraude IA dejado intacto (duda).", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE: bunq - DOS logins en nuevos dispositivos (iPhone y browser IP 88.7.171.158). Si no fuiste tú, resetea código de seguridad. OKX: indica NIF/TIN antes del 13 feb 2027 o posible restricción. Santander: ticket digital cajero. ACY Daily Confirmations (2). FDA inscripciones previas revisadas.", "kind": "alert"},
+    {"agent": "detector", "msg": "7 candidatos ruido claro: LinkedIn, Dropship, y 5 notificaciones Grok de pasadas anteriores. Protegidos y Sabadell intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 7 (todos archivados quitando INBOX). Preferencia archivar aplicada. Ninguno a SPAM/TRASH. Protegidos intactos. Total esta pasada: 7.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
