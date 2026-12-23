@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-23T20:10:00+01:00",
+  "updated_at": "2026-12-23T20:25:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 8,
+  "leidos": 9,
   "fda": 2,
   "importantes": 5,
   "spam_borrados": 3,
   "spam_candidatos": 3,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 8 hilos. FDA 30d: 2 inscripciones confirmadas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1).", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: SEGURIDAD bunq (logins nuevos iPhone + browser IP 88.7.171.158), BANCO Santander ticket digital cajero, STATEMENT ACY Daily Confirmations (2), Sabadell info fraude IA (dejado por duda, informativo no comercial). RUIDO: InfoJobs alerta empleo, Substack newsletter, Grok notificación previa.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE: bunq - logins en nuevos dispositivos (iPhone y browser IP 88.7.171.158). Verifica si fuiste tú. Santander: ticket digital del cajero. ACY Daily Confirmations (2). FDA inscripciones previas revisadas (Paula 3, Mario 1).", "kind": "alert"},
-    {"agent": "detector", "msg": "3 candidatos ruido claro: InfoJobs oferta empleo, Substack Post, Grok system notification. Protegidos y Sabadell intactos.", "kind": ""},
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 9 hilos. FDA 30d: 2 inscripciones confirmadas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1).", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: SEGURIDAD bunq (logins nuevos iPhone + browser IP 88.7.171.158), BANCO Santander ticket digital cajero (ingreso 100 EUR), STATEMENT ACY Daily Confirmations (2), Sabadell info fraude IA (dejado, informativo no comercial). RUIDO: Corteiz promo Nike Black Widows, Dropship 2027 plan, La Cuponera ofertas Navidad.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE: bunq - logins en nuevos dispositivos (iPhone y browser IP 88.7.171.158). Verifica si fuiste tú. Santander: ticket digital del cajero (ingreso efectivo 100 EUR, 23/12 Workcafe A Coruña). ACY Daily Confirmations (2). FDA inscripciones previas revisadas (Paula 3, Mario 1).", "kind": "alert"},
+    {"agent": "detector", "msg": "3 candidatos ruido claro: Corteiz news, Dropship support, La Cuponera mail. Protegidos y Sabadell intactos.", "kind": ""},
     {"agent": "limpiador", "msg": "Archivados/eliminados: 3 (todos archivados quitando INBOX). Preferencia archivar aplicada. Ninguno a SPAM/TRASH. Protegidos intactos. Total esta pasada: 3.", "kind": "clean"}
   ],
   "inscritos_fda": [
