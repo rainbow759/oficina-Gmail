@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-23T16:08:36+01:00",
+  "updated_at": "2026-12-23T17:15:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 8,
+  "leidos": 12,
   "fda": 2,
-  "importantes": 4,
-  "spam_borrados": 2,
-  "spam_candidatos": 1,
+  "importantes": 5,
+  "spam_borrados": 4,
+  "spam_candidatos": 4,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 8 hilos. Protegidos: Santander ticket ATM 100EUR, bunq logins nuevos (iPhone + browser IP), ACY Daily Confirmations (2), OKX TIN/NIF. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 Tanda 1, Mario 1 Tanda 1).", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: SEGURIDAD bunq dos logins nuevos dispositivos, COMPLIANCE OKX indica TIN/NIF antes 13 feb 2027 (posible restricción si no), STATEMENT ACY Daily (2), BANCO Santander ticket digital cajero. RUIDO: Bulk Genetics promo semillas (Cinderella 99).", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE: bunq - DOS logins en nuevos dispositivos (iPhone y browser IP 88.7.171.158). Si no fuiste tú, resetea código de seguridad. OKX: indica NIF/TIN antes del 13 feb 2027 o posible restricción de cuenta. Santander: ticket digital ingreso 100EUR cajero A Coruña. ACY Daily Confirmations (2).", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato ruido claro: Bulk Genetics 'El viaje a Ámsterdam de 1996' (marketing semillas/cannabis, CATEGORY_PROMOTIONS). Resto protegidos o system Grok. Protegidos intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (Bulk Genetics promo, quitado de INBOX). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 1 (acumulado 2).", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 12 hilos. Protegidos: Santander ticket ATM, bunq logins nuevos (iPhone + browser), ACY Daily Confirmations (2), OKX TIN/NIF. System Grok notifications (3). FDA 30d: 2 inscripciones previas (Paula Beltran Maquez, Mario).", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: SEGURIDAD bunq dos logins nuevos dispositivos, COMPLIANCE OKX indica TIN/NIF antes 13 feb 2027, STATEMENT ACY Daily (2), BANCO Santander ticket digital cajero. RUIDO: Kahoot promo, binixo.es phishing pago suspendido, InfoJobs ofertas, Oaseeds promo. System Grok intactos.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE: bunq - DOS logins en nuevos dispositivos (iPhone y browser IP 88.7.171.158). Si no fuiste tú, resetea código de seguridad. OKX: indica NIF/TIN antes del 13 feb 2027 o posible restricción de cuenta. Santander: ticket digital cajero. ACY Daily Confirmations (2).", "kind": "alert"},
+    {"agent": "detector", "msg": "4 candidatos ruido claro: Kahoot study path promo, binixo.es 'seguridad ha suspendido el pago' (phishing), InfoJobs 9 ofertas, Oaseeds 13 por 12 promo. Protegidos y Grok system intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 4 (Kahoot, InfoJobs, Oaseeds archivados de INBOX; binixo.es phishing archivado + SPAM). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 4.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
