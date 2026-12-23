@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-23T19:05:00+01:00",
+  "updated_at": "2026-12-23T20:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 13,
+  "leidos": 8,
   "fda": 2,
   "importantes": 5,
-  "spam_borrados": 7,
-  "spam_candidatos": 7,
+  "spam_borrados": 3,
+  "spam_candidatos": 3,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 13 hilos. Incluye protecciones bancarias/seguridad y notificaciones Grok previas. FDA 30d: 2 inscripciones (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1).", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: SEGURIDAD bunq dos logins nuevos (iPhone + browser IP 88.7.171.158), COMPLIANCE OKX indica TIN/NIF antes 13 feb 2027, STATEMENT ACY Daily Confirmations (2), BANCO Santander ticket digital cajero. RUIDO: LinkedIn suggestions, Dropship promo, Grok system notifications (archivadas). Sabadell info fraude IA dejado intacto (duda).", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE: bunq - DOS logins en nuevos dispositivos (iPhone y browser IP 88.7.171.158). Si no fuiste tú, resetea código de seguridad. OKX: indica NIF/TIN antes del 13 feb 2027 o posible restricción. Santander: ticket digital cajero. ACY Daily Confirmations (2). FDA inscripciones previas revisadas.", "kind": "alert"},
-    {"agent": "detector", "msg": "7 candidatos ruido claro: LinkedIn, Dropship, y 5 notificaciones Grok de pasadas anteriores. Protegidos y Sabadell intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 7 (todos archivados quitando INBOX). Preferencia archivar aplicada. Ninguno a SPAM/TRASH. Protegidos intactos. Total esta pasada: 7.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 8 hilos. FDA 30d: 2 inscripciones confirmadas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1).", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: SEGURIDAD bunq (logins nuevos iPhone + browser IP 88.7.171.158), BANCO Santander ticket digital cajero, STATEMENT ACY Daily Confirmations (2), Sabadell info fraude IA (dejado por duda, informativo no comercial). RUIDO: InfoJobs alerta empleo, Substack newsletter, Grok notificación previa.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE: bunq - logins en nuevos dispositivos (iPhone y browser IP 88.7.171.158). Verifica si fuiste tú. Santander: ticket digital del cajero. ACY Daily Confirmations (2). FDA inscripciones previas revisadas (Paula 3, Mario 1).", "kind": "alert"},
+    {"agent": "detector", "msg": "3 candidatos ruido claro: InfoJobs oferta empleo, Substack Post, Grok system notification. Protegidos y Sabadell intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 (todos archivados quitando INBOX). Preferencia archivar aplicada. Ninguno a SPAM/TRASH. Protegidos intactos. Total esta pasada: 3.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
