@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-23T12:05:00+01:00",
+  "updated_at": "2026-12-23T13:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 11,
+  "leidos": 6,
   "fda": 2,
-  "importantes": 5,
-  "spam_borrados": 6,
-  "spam_candidatos": 6,
+  "importantes": 4,
+  "spam_borrados": 2,
+  "spam_candidatos": 2,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 11 hilos. Protegidos: bunq logins nuevos (iPhone + browser IP 88.7.171.158), ACY Daily Confirmations (2), OKX TIN/NIF, Apple problema facturación Instagram. FDA 30d: 2 inscripciones estables (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 Tanda 1).", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: SEGURIDAD bunq dos logins nuevos (iPhone y browser IP 88.7.171.158 — verifica si fuiste tú; si no resetea código), BILLING Apple Instagram Meta One Essential 16.99€ (problema método de pago), COMPLIANCE OKX indica TIN/NIF antes 13 feb 2027, STATEMENT ACY Daily (2). RUIDO: Adobe Acrobat promo, Indeed jobs, Substack follow, El Corte Inglés JBL, DAZN Premium, Grok meta report.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE: bunq - DOS logins en nuevos dispositivos (iPhone y browser IP 88.7.171.158). Si no fuiste tú, resetea código de seguridad inmediatamente. Apple: problema de facturación suscripción Instagram Meta One Essential 16,99€ (actualiza método de pago o añade saldo). OKX: indica número de identificación fiscal (TIN/NIF) antes del 13 feb 2027. ACY Daily Confirmations (2).", "kind": "alert"},
-    {"agent": "detector", "msg": "6 candidatos ruido claro: Adobe Acrobat, Indeed empleos, Substack follow, El Corte Inglés promo, DAZN oferta, Grok automation report. Resto protegidos o statements. Protegidos intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 6 (promos Adobe/Indeed/Substack/ElCorte/DAZN + Grok meta, quitados de INBOX). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 6.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 6 hilos. Protegidos: bunq logins nuevos (iPhone + browser IP 88.7.171.158), ACY Daily Confirmations (2), OKX TIN/NIF. FDA 30d: 2 inscripciones estables (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 Tanda 1).", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: SEGURIDAD bunq dos logins nuevos (iPhone y browser IP 88.7.171.158 — verifica si fuiste tú; si no resetea código), COMPLIANCE OKX indica TIN/NIF antes 13 feb 2027, STATEMENT ACY Daily (2). RUIDO: Skyscanner promo precio vuelos A Coruña, Grok meta report previo.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE: bunq - DOS logins en nuevos dispositivos (iPhone y browser IP 88.7.171.158). Si no fuiste tú, resetea código de seguridad inmediatamente. OKX: indica número de identificación fiscal (TIN/NIF) antes del 13 feb 2027. ACY Daily Confirmations (2).", "kind": "alert"},
+    {"agent": "detector", "msg": "2 candidatos ruido claro: Skyscanner promo vuelos, Grok automation report. Resto protegidos o statements. Protegidos intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (Skyscanner promo + Grok meta report, quitados de INBOX). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 2.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
