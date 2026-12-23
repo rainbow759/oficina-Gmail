@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T23:10:00+01:00",
+  "updated_at": "2026-12-24T00:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 8,
@@ -9,10 +9,10 @@
   "spam_candidatos": 1,
   "feed": [
     {"agent": "lector", "msg": "Leídos últimos 2d inbox: 8 hilos. FDA 30d: 2 inscripciones confirmadas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: SEGURIDAD bunq (logins nuevos iPhone + browser IP 88.7.171.158), BANCO Santander ticket digital cajero, STATEMENT ACY Daily Confirmations (2), Sabadell info fraude IA (informativo no comercial). RUIDO: Dropship AutoDS promo dropshipping.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE: bunq - logins en nuevos dispositivos (iPhone y browser IP 88.7.171.158). Verifica si fuiste tú. Santander: ticket digital del cajero. ACY Daily Confirmations (2). Sabadell alerta informativa fraude IA. FDA previas revisadas (Paula 3, Mario 1). No nuevas inscripciones.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato ruido claro: Dropship AutoDS marketing. Protegidos y meta-Grok intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (Dropship archivado quitando INBOX). Preferencia archivar aplicada. Ninguno a SPAM/TRASH. Protegidos intactos. Total esta pasada: 1.", "kind": "clean"}
+    {"agent": "analista", "msg": "PROTEGIDOS: SEGURIDAD bunq (logins nuevos iPhone + browser IP 88.7.171.158 del 22 Dic), BANCO Santander ticket digital cajero (2), STATEMENT ACY Daily Confirmations (2), Sabadell info fraude IA (informativo no comercial). RUIDO: Creative Fabrica Merry Making freebies promo.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE: bunq - logins en nuevos dispositivos (iPhone y browser IP 88.7.171.158 el 22 Dic). Verifica si fuiste tú. Santander: tickets digitales del cajero. ACY Daily Confirmations. Sabadell alerta informativa fraude IA. FDA previas revisadas (Paula 3, Mario 1). No nuevas inscripciones.", "kind": "alert"},
+    {"agent": "detector", "msg": "1 candidato ruido claro: Creative Fabrica marketing freebies. Protegidos y meta-Grok intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (Creative Fabrica archivado quitando INBOX). Preferencia archivar aplicada. Ninguno a SPAM/TRASH. Protegidos intactos. Total esta pasada: 1.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
