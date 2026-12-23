@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-23T14:08:00+01:00",
+  "updated_at": "2026-12-23T15:12:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 6,
+  "leidos": 7,
   "fda": 2,
-  "importantes": 4,
+  "importantes": 5,
   "spam_borrados": 1,
   "spam_candidatos": 1,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 6 hilos. Protegidos: Santander ticket ingreso 100€ ATM A Coruña (Workcafe Cantón Pequeño), bunq logins nuevos (iPhone + browser IP 88.7.171.158), ACY Daily Confirmations (2), OKX TIN/NIF. FDA 30d: 2 inscripciones estables (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 Tanda 1).", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: SEGURIDAD bunq dos logins nuevos (iPhone y browser — verifica si fuiste tú; si no resetea código), COMPLIANCE OKX indica TIN/NIF antes 13 feb 2027, STATEMENT ACY Daily (2), BANCO Santander ticket digital ingreso 100€. RUIDO: Grok meta report previo.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE: bunq - DOS logins en nuevos dispositivos (iPhone y browser IP 88.7.171.158). Si no fuiste tú, resetea código de seguridad inmediatamente. OKX: indica número de identificación fiscal (TIN/NIF) antes del 13 feb 2027. Santander: ticket digital de ingreso de 100€ en cajero Workcafe Cantón Pequeño, A Coruña. ACY Daily Confirmations (2).", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato ruido claro: Grok automation report. Resto protegidos o statements. Protegidos intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (Grok meta report, quitado de INBOX). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 1.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 7 hilos. Protegidos: Santander ticket ATM, bunq logins nuevos (iPhone + browser), ACY Daily Confirmations (2), OKX TIN/NIF. FDA 30d: 2 inscripciones (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 Tanda 1).", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: SEGURIDAD bunq dos logins nuevos, COMPLIANCE OKX indica TIN/NIF antes 13 feb 2027, STATEMENT ACY Daily (2), BANCO Santander ticket digital. RUIDO: TRIBBU promo/app marketing.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE: bunq - DOS logins en nuevos dispositivos (iPhone y browser IP 88.7.171.158). Si no fuiste tú, resetea código de seguridad. OKX: indica NIF/TIN antes del 13 feb 2027. Santander: ticket digital cajero. ACY Daily Confirmations (2).", "kind": "alert"},
+    {"agent": "detector", "msg": "1 candidato ruido claro: TRIBBU 'Un viaje, una sola app' (marketing carpooling). Resto protegidos o system. Protegidos intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (TRIBBU promo, quitado de INBOX). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 1.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
