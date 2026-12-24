@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-24T20:10:00+01:00",
+  "updated_at": "2026-12-24T21:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 14,
+  "leidos": 11,
   "fda": 2,
   "importantes": 9,
-  "spam_borrados": 5,
-  "spam_candidatos": 5,
+  "spam_borrados": 2,
+  "spam_candidatos": 2,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 14 hilos. FDA 30d: 2 inscripciones confirmadas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Apple facturas reales (2), Robinhood órdenes completadas (ANT_STOCK compra + HYPE venta), ACY Daily Confirmations (2) + maintenance notice Dec 25, Santander tickets digitales cajero (2), Sabadell info fraude IA (no comercial). Dispon.es penalización mora dejada intacta por dudosa (posible deuda real). RUIDO: Semrush tracking, Chess.com promo, InfoJobs alerta empleo, LinkedIn profile view, Grok notificación pasada anterior.", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 11 hilos. FDA 30d: 2 inscripciones previas confirmadas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Apple facturas reales (2), Robinhood órdenes completadas (ANT_STOCK compra + HYPE venta), ACY Daily Confirmations (2) + maintenance notice Dec 25, Santander tickets digitales cajero (2), Sabadell info fraude IA (no comercial). Dispon.es penalización mora dejada intacta por dudosa (posible deuda real). RUIDO: eDreams promo vuelos, Grok notificación pasada anterior.", "kind": "insc"},
     {"agent": "avisador", "msg": "IMPORTANTE: Apple facturas reales. Robinhood: órdenes completadas (ANT_STOCK compra, HYPE venta). ACY: aviso mantenimiento data center 25 Dic + statements. Santander: tickets digitales del cajero. Sabadell alerta informativa fraude IA. Posible aviso de mora Dispon.es (préstamo) - revisa si es legítimo. FDA previas revisadas (Paula 3, Mario 1). No nuevas inscripciones.", "kind": "alert"},
-    {"agent": "detector", "msg": "5 candidatos ruido claro: Semrush, Chess.com, InfoJobs, LinkedIn, Grok previa. Dispon.es mora dudosa, no tocada.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 5 (Semrush, Chess.com, InfoJobs, LinkedIn, Grok Office previa). Preferencia archivar aplicada (quitar INBOX). Protegidos y dudosos intactos. Total esta pasada: 5.", "kind": "clean"}
+    {"agent": "detector", "msg": "2 candidatos ruido claro: eDreams promo, Grok previa. Dispon.es mora dudosa, no tocada.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (eDreams promo vuelos, Grok Office previa). Preferencia archivar aplicada (quitar INBOX). Protegidos y dudosos intactos. Total esta pasada: 2.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
