@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T18:10:00+01:00",
+  "updated_at": "2026-12-24T19:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 12,
@@ -9,10 +9,10 @@
   "spam_candidatos": 2,
   "feed": [
     {"agent": "lector", "msg": "Leídos últimos 2d inbox: 12 hilos. FDA 30d: 2 inscripciones confirmadas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Apple facturas reales, Robinhood órdenes completadas (ANT_STOCK compra + HYPE venta), ACY Daily Confirmations (2) + maintenance notice Dec 25, Santander tickets digitales cajero, bunq logins nuevos dispositivos (iPhone + browser IP 88.7.171.158 el 22 Dic), Sabadell info fraude IA (no comercial). Dispon.es penalización mora dejada intacta por dudosa (posible deuda real). RUIDO: TradingView 70% off promo, Grok notificación de pasada anterior.", "kind": "insc"},
+    {"agent": "analista", "msg": "PROTEGIDOS: Apple facturas reales, Robinhood órdenes completadas (ANT_STOCK compra + HYPE venta), ACY Daily Confirmations (2) + maintenance notice Dec 25, Santander tickets digitales cajero, bunq logins nuevos dispositivos (iPhone + browser IP 88.7.171.158 el 22 Dic), Sabadell info fraude IA (no comercial). Dispon.es penalización mora dejada intacta por dudosa (posible deuda real). RUIDO: LinkedIn job promo MANGO, Grok notificación de pasada anterior.", "kind": "insc"},
     {"agent": "avisador", "msg": "IMPORTANTE: Apple facturas reales. Robinhood: órdenes completadas (ANT_STOCK compra, HYPE venta). ACY: aviso mantenimiento data center 25 Dic + statements. Santander: tickets digitales del cajero. bunq: logins en nuevos dispositivos (verifica si fuiste tú - iPhone y browser). Sabadell alerta informativa fraude IA. Posible aviso de mora Dispon.es (préstamo) - revisa si es legítimo. FDA previas revisadas (Paula 3, Mario 1). No nuevas inscripciones.", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos ruido claro: TradingView promo 70% off, notificación Grok de pasada anterior. Dispon.es mora dudosa, no tocada.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (TradingView 70% off promo, Grok Office previa). Preferencia archivar aplicada (quitar INBOX). Protegidos y dudosos intactos. Total esta pasada: 2.", "kind": "clean"}
+    {"agent": "detector", "msg": "2 candidatos ruido claro: LinkedIn job promo MANGO Global Creative, notificación Grok de pasada anterior. Dispon.es mora dudosa, no tocada.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (LinkedIn job promo, Grok Office previa). Preferencia archivar aplicada (quitar INBOX). Protegidos y dudosos intactos. Total esta pasada: 2.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
