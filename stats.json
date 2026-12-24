@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T10:10:00+01:00",
+  "updated_at": "2026-12-24T11:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 13,
@@ -9,10 +9,10 @@
   "spam_candidatos": 3,
   "feed": [
     {"agent": "lector", "msg": "Leídos últimos 2d inbox: 13 hilos. FDA 30d: 2 inscripciones confirmadas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: SEGURIDAD bunq (logins nuevos iPhone + browser IP 88.7.171.158 del 22 Dic), BANCO Santander ticket digital cajero (2), STATEMENT ACY Daily Confirmations (2) + maintenance notice Dec 25 00:00-03:00 UTC (crypto pricing/trading offline), Sabadell info fraude IA (informativo no comercial), Robinhood trades (ANT_STOCK compra + HYPE venta), Apple factura real. Posible deuda Dispon.es (penalización mora) dejada intacta por dudosa. RUIDO: Indeed job alert, InfoJobs ofertas Lugo, notificación Grok previa (noreply@x.ai).", "kind": "insc"},
+    {"agent": "analista", "msg": "PROTEGIDOS: SEGURIDAD bunq (logins nuevos iPhone + browser IP 88.7.171.158 del 22 Dic), BANCO Santander ticket digital cajero (2), STATEMENT ACY Daily Confirmations (2) + maintenance notice Dec 25 00:00-03:00 UTC (crypto pricing/trading offline), Sabadell info fraude IA (informativo no comercial), Robinhood trades (ANT_STOCK compra + HYPE venta), Apple factura real. Posible deuda Dispon.es (penalización mora) dejada intacta por dudosa. RUIDO: DAZN promo NBA París, InfoJobs ofertas A Coruña, notificación Grok previa (noreply@x.ai).", "kind": "insc"},
     {"agent": "avisador", "msg": "IMPORTANTE: bunq - logins en nuevos dispositivos (iPhone y browser IP 88.7.171.158 el 22 Dic). Verifica si fuiste tú. ACY: aviso mantenimiento data center 25 Dic 00:00-03:00 UTC, crypto pricing y trading unavailable; revisa/gestiona posiciones abiertas antes. Santander: tickets digitales del cajero. Robinhood: órdenes completadas (ANT_STOCK compra, HYPE venta). Apple: factura. Sabadell alerta informativa fraude IA. Posible aviso de mora Dispon.es (préstamo) - revisa si es legítimo. FDA previas revisadas (Paula 3, Mario 1). No nuevas inscripciones.", "kind": "alert"},
-    {"agent": "detector", "msg": "3 candidatos ruido claro: Indeed (job alert teletrabajo), InfoJobs (6 ofertas Lugo), 1 notificación Grok de pasada anterior (noreply@x.ai). Deuda Dispon.es dudosa, no tocada.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 (Indeed job + InfoJobs ofertas + 1 Grok notification). Preferencia archivar aplicada (quitar INBOX). Protegidos y dudosos intactos. Total esta pasada: 3.", "kind": "clean"}
+    {"agent": "detector", "msg": "3 candidatos ruido claro: DAZN (promo NBA París), InfoJobs (3 ofertas A Coruña), 1 notificación Grok de pasada anterior (noreply@x.ai). Deuda Dispon.es dudosa, no tocada.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 (DAZN promo + InfoJobs ofertas + 1 Grok notification). Preferencia archivar aplicada (quitar INBOX). Protegidos y dudosos intactos. Total esta pasada: 3.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
