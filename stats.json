@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-24T01:06:00+01:00",
+  "updated_at": "2026-12-24T02:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 8,
+  "leidos": 9,
   "fda": 2,
   "importantes": 5,
   "spam_borrados": 0,
   "spam_candidatos": 0,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 8 hilos. FDA 30d: 2 inscripciones confirmadas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas.", "kind": ""},
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 9 hilos. FDA 30d: 2 inscripciones confirmadas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas.", "kind": ""},
     {"agent": "analista", "msg": "PROTEGIDOS: SEGURIDAD bunq (logins nuevos iPhone + browser IP 88.7.171.158 del 22 Dic), BANCO Santander ticket digital cajero (2), STATEMENT ACY Daily Confirmations (2), Sabadell info fraude IA (informativo no comercial). Meta Grok reports de pasadas anteriores. Sin RUIDO claro.", "kind": "insc"},
     {"agent": "avisador", "msg": "IMPORTANTE: bunq - logins en nuevos dispositivos (iPhone y browser IP 88.7.171.158 el 22 Dic). Verifica si fuiste tú. Santander: tickets digitales del cajero. ACY Daily Confirmations. Sabadell alerta informativa fraude IA. FDA previas revisadas (Paula 3, Mario 1). No nuevas inscripciones.", "kind": "alert"},
     {"agent": "detector", "msg": "0 candidatos ruido claro en esta pasada. Todos protegidos o meta. Protegidos y meta-Grok intactos.", "kind": ""},
