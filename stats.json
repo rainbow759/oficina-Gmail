@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-24T04:05:00+01:00",
+  "updated_at": "2026-12-24T05:03:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 10,
+  "leidos": 9,
   "fda": 2,
-  "importantes": 6,
-  "spam_borrados": 10,
-  "spam_candidatos": 2,
+  "importantes": 5,
+  "spam_borrados": 1,
+  "spam_candidatos": 1,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: ~10 hilos. FDA 30d: 2 inscripciones confirmadas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: SEGURIDAD bunq (logins nuevos iPhone + browser IP 88.7.171.158 del 22 Dic), BANCO Santander ticket digital cajero, STATEMENT ACY Daily Confirmations (2), Sabadell info fraude IA (informativo no comercial), Robinhood trades (ANT_STOCK compra + HYPE venta). RUIDO: Creative Fabrica free picks promo + 1 email Grok noreply de status de pasada anterior.", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 9 hilos. FDA 30d: 2 inscripciones confirmadas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: SEGURIDAD bunq (logins nuevos iPhone + browser IP 88.7.171.158 del 22 Dic), BANCO Santander ticket digital cajero (2), STATEMENT ACY Daily Confirmations (2), Sabadell info fraude IA (informativo no comercial), Robinhood trades (ANT_STOCK compra + HYPE venta). RUIDO: TikTok recarga monedas promo.", "kind": "insc"},
     {"agent": "avisador", "msg": "IMPORTANTE: bunq - logins en nuevos dispositivos (iPhone y browser IP 88.7.171.158 el 22 Dic). Verifica si fuiste tú. Santander: tickets digitales del cajero. ACY Daily Confirmations. Sabadell alerta informativa fraude IA. Robinhood: órdenes completadas (ANT_STOCK y HYPE). FDA previas revisadas (Paula 3, Mario 1). No nuevas inscripciones.", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos ruido claro: Creative Fabrica promo free picks + 1 email Grok noreply de status.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (Creative Fabrica + Grok status anterior). Preferencia archivar aplicada (quitar INBOX). Protegidos intactos. Total esta pasada: 2. Acumulado: 10.", "kind": "clean"}
+    {"agent": "detector", "msg": "1 candidato ruido claro: TikTok promo recarga monedas.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (TikTok). Preferencia archivar aplicada (quitar INBOX). Protegidos intactos. Total esta pasada: 1.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
