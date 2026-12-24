@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-24T22:05:13+01:00",
+  "updated_at": "2026-12-24T23:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 10,
+  "leidos": 11,
   "fda": 2,
-  "importantes": 8,
-  "spam_borrados": 1,
-  "spam_candidatos": 1,
+  "importantes": 9,
+  "spam_borrados": 2,
+  "spam_candidatos": 2,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 10 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Apple facturas reales (2), Robinhood órdenes completadas (ANT_STOCK compra + HYPE venta), ACY Daily Confirmations (2) + maintenance notice Dec 25, Santander tickets digitales cajero (2), Sabadell info fraude IA (no comercial), Dispon.es penalización mora (deuda específica, dejada intacta). RUIDO: Grok notificación pasada anterior.", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 11 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Apple facturas reales (2), Robinhood órdenes completadas (ANT_STOCK compra + HYPE venta), ACY Daily Confirmations (2) + maintenance notice Dec 25, Santander tickets digitales cajero (2), Sabadell info fraude IA (no comercial), Dispon.es penalización mora (deuda específica, dejada intacta). RUIDO: Grok notificación pasada anterior + Creative Fabrica promo free picks.", "kind": "insc"},
     {"agent": "avisador", "msg": "IMPORTANTE: Apple facturas reales. Robinhood: órdenes completadas (ANT_STOCK compra, HYPE venta). ACY: aviso mantenimiento data center 25 Dic + statements. Santander: tickets digitales del cajero. Sabadell alerta informativa fraude IA. Aviso de mora Dispon.es (préstamo) - revisa si es legítimo. FDA previas revisadas (Paula 3, Mario 1). No nuevas inscripciones.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato ruido claro: Grok notificación previa. Dispon.es mora dudosa/real, no tocada.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (Grok Office previa). Preferencia archivar aplicada (quitar INBOX). Protegidos y dudosos intactos. Total esta pasada: 1.", "kind": "clean"}
+    {"agent": "detector", "msg": "2 candidatos ruido claro: Grok notificación previa y Creative Fabrica promo. Dispon.es mora dudosa/real, no tocada.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (Grok Office previa + Creative Fabrica promo). Preferencia archivar aplicada (quitar INBOX). Protegidos y dudosos intactos. Total esta pasada: 2.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
