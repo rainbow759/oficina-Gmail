@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-25T18:40:00+01:00",
+  "updated_at": "2026-12-25T20:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 25,
   "fda": 2,
-  "importantes": 5,
-  "spam_borrados": 1,
-  "spam_candidatos": 1,
+  "importantes": 4,
+  "spam_borrados": 15,
+  "spam_candidatos": 18,
   "feed": [
     {"agent": "lector", "msg": "Leídos últimos 2d inbox: 25 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1 paulabelmaq@gmail.com, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Apple problema facturación suscripción Instagram Meta One (16,99€), Vercel alerta deployment fallido (gmail001 cloning failed), Apple facturas reales, ACY Daily Confirmation + maintenance notice, Dispon.es recordatorio mora préstamo. RUIDO: CORTEIZ NIKE R419 EARLY ACCESS promo. Amovens aviso cierre dejado como dudoso. Grok system reports dejados.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE: Apple - problema de facturación con suscripción Instagram Meta One Essential (actualiza método de pago para no perder acceso). Vercel - Production deployment failed for gmail001 (cloning failed en main). ACY: Daily Confirmation y aviso mantenimiento data center. Recordatorio de mora Dispon.es (préstamo). Apple facturas reales. FDA previas revisadas (Paula 3, Mario 1). No nuevas inscripciones. Bandeja con 1 promo archivada.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato ruido claro: CORTEIZ NIKE R419 EARLY ACCESS (news@corteiz.com). Protegidos y dudosos (Amovens, Dispon, Grok system, facturas/alertas, ACY) dejados intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (CORTEIZ promo NIKE early access). Preferencia archivar aplicada (remove INBOX). Protegidos y dudosos intactos. Total esta pasada: 1.", "kind": "clean"}
+    {"agent": "analista", "msg": "PROTEGIDOS: Apple problema facturación suscripción Instagram Meta One (16,99€), Vercel alerta deployment fallido (gmail001 cloning failed), Apple facturas reales, ACY Daily Confirmation. Amovens aviso cierre 30d dejado como dudoso. Grok system reports, Dropship Christmas promo, LinkedIn notifications clasificados como RUIDO.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE: Apple - problema de facturación con suscripción Instagram Meta One Essential (actualiza método de pago para no perder acceso). Vercel - Production deployment failed for gmail001 (cloning failed en main, commit stats). Apple facturas reales. ACY Daily Confirmation. FDA previas revisadas (Paula 3, Mario 1). No nuevas. Amovens dudoso dejado intacto.", "kind": "alert"},
+    {"agent": "detector", "msg": "18 candidatos ruido claro: Dropship Merry Christmas promo, LinkedIn invitation/notifications, y múltiples Grok automation reports anteriores. Protegidos y dudosos (Amovens, facturas/alertas, ACY, FDA) dejados intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 15 (Dropship promo, LinkedIn, 13 Grok reports antiguos). Preferencia archivar aplicada (remove INBOX). Protegidos y dudosos intactos. Total esta pasada: 15.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
