@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-25T17:06:00+01:00",
+  "updated_at": "2026-12-25T18:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 25,
   "fda": 2,
   "importantes": 6,
-  "spam_borrados": 2,
-  "spam_candidatos": 2,
+  "spam_borrados": 1,
+  "spam_candidatos": 1,
   "feed": [
     {"agent": "lector", "msg": "Leídos últimos 2d inbox: 25 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1 paulabelmaq@gmail.com, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Apple problema facturación suscripción Instagram Meta One (16,99€), Vercel alerta deployment fallido (gmail001), Apple facturas reales, ACY Daily Confirmation + maintenance notice Dec 25, Amovens aviso cierre cuenta inactividad 30d, Dispon.es recordatorio mora préstamo. RUIDO: LinkedIn job alert 'Zentro Basket Madrid hired near you', Oaseeds newsletter marketing cannabis seeds.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE: Apple - problema de facturación con suscripción Instagram Meta One Essential (actualiza método de pago). Vercel - Production deployment failed for gmail001. ACY: Daily Confirmation y aviso mantenimiento data center 25 Dic. Recordatorio de mora Dispon.es (préstamo). Amovens: aviso de cierre de cuenta por inactividad en 30 días. Apple facturas reales. FDA previas revisadas (Paula 3, Mario 1). No nuevas inscripciones. Bandeja con 2 promos archivadas.", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos ruido claro: LinkedIn job promo (messages-noreply@linkedin.com), Oaseeds newsletter marketing (info@oaseeds.com). Protegidos y dudosos (Amovens, Dispon, Grok system, facturas/alertas) dejados intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (LinkedIn job alert, Oaseeds newsletter). Preferencia archivar aplicada (remove INBOX). Protegidos y dudosos intactos. Total esta pasada: 2.", "kind": "clean"}
+    {"agent": "analista", "msg": "PROTEGIDOS: Apple problema facturación suscripción Instagram Meta One (16,99€), Vercel alerta deployment fallido (gmail001), Apple facturas reales, ACY Daily Confirmation + maintenance notice, Amovens aviso cierre cuenta inactividad 30d, Dispon.es recordatorio mora préstamo. RUIDO: Creator Spotlight newsletter (beehiiv). Grok system reports dejados.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE: Apple - problema de facturación con suscripción Instagram Meta One Essential (actualiza método de pago para no perder acceso). Vercel - Production deployment failed for gmail001 (cloning failed). ACY: Daily Confirmation y aviso mantenimiento. Recordatorio de mora Dispon.es (préstamo). Amovens: aviso de cierre de cuenta por inactividad en 30 días. Apple facturas reales. FDA previas revisadas (Paula 3, Mario 1). No nuevas inscripciones. Bandeja con 1 promo archivada.", "kind": "alert"},
+    {"agent": "detector", "msg": "1 candidato ruido claro: Creator Spotlight newsletter (creator-spotlight@mail.beehiiv.com, subject best of 2026). Protegidos y dudosos (Amovens, Dispon, Grok system, facturas/alertas, ACY) dejados intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (Creator Spotlight newsletter). Preferencia archivar aplicada (remove INBOX). Protegidos y dudosos intactos. Total esta pasada: 1.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
