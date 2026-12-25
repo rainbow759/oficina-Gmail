@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-25T10:15:00+01:00",
+  "updated_at": "2026-12-25T11:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 21,
+  "leidos": 24,
   "fda": 2,
-  "importantes": 9,
-  "spam_borrados": 2,
-  "spam_candidatos": 2,
+  "importantes": 8,
+  "spam_borrados": 3,
+  "spam_candidatos": 3,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 21 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1 paulabelmaq@gmail.com, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Apple facturas reales, Robinhood órdenes completadas (ANT_STOCK compra + HYPE venta), ACY Daily Confirmations (2) + maintenance notice Dec 25 (hoy), Santander tickets digitales cajero, Sabadell info fraude IA (no comercial), Dispon.es recordatorio mora préstamo (dejado intacto), Amovens aviso cierre cuenta inactividad 30d (dejado intacto), Grok notificaciones sistema (varios). RUIDO: Substack follow notification, InfoJobs ofertas empleo Lugo.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE: Apple facturas reales. Robinhood: órdenes completadas (ANT_STOCK, HYPE). ACY: aviso mantenimiento data center 25 Dic (hoy) + statements. Santander: tickets digitales del cajero. Sabadell alerta informativa fraude IA. Recordatorio de mora Dispon.es (préstamo) - revisa si es legítimo. Amovens: aviso de cierre de cuenta por inactividad en 30 días. FDA previas revisadas (Paula 3, Mario 1). No nuevas inscripciones. Bandeja con 2 ruidos limpiados.", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos ruido claro: Substack 'olga followed you' (no-reply@substack.com), InfoJobs alerta 4 ofertas Lugo. Amovens y Dispon.es dejados como dudosos/protegidos. Grok system mails intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (Substack follow y InfoJobs job alerts). Preferencia archivar aplicada (remove INBOX). Protegidos y dudosos intactos. Total esta pasada: 2.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 24 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1 paulabelmaq@gmail.com, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Vercel alerta deployment fallido (gmail001, cloning failed en commit 703a655), Apple facturas reales, Robinhood órdenes completadas (ANT_STOCK compra + HYPE venta), ACY Daily Confirmations (2) + maintenance notice Dec 25 (hoy), Santander tickets digitales cajero, Sabadell info fraude IA (no comercial), Dispon.es recordatorio mora préstamo (dejado intacto), Amovens aviso cierre cuenta inactividad 30d (dejado intacto), Grok notificaciones sistema (varios). RUIDO: InfoJobs 3 ofertas A Coruña, Chess.com Happy Holidays, LinkedIn network popular.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE: Vercel - Production deployment failed for gmail001 (cloning failed, commit chore: update Gmail stats). Apple facturas reales. Robinhood: órdenes completadas (ANT_STOCK, HYPE). ACY: aviso mantenimiento data center 25 Dic (hoy) + statements. Santander: tickets digitales del cajero. Sabadell alerta informativa fraude IA. Recordatorio de mora Dispon.es (préstamo) - revisa si es legítimo. Amovens: aviso de cierre de cuenta por inactividad en 30 días. FDA previas revisadas (Paula 3, Mario 1). No nuevas inscripciones. Bandeja con 3 ruidos limpiados.", "kind": "alert"},
+    {"agent": "detector", "msg": "3 candidatos ruido claro: InfoJobs alerta 3 ofertas A Coruña (ofertas@push.infojobs.net), Chess.com Happy Holidays (hi@chess.com), LinkedIn 'is popular in your network' (messages-noreply@linkedin.com). Amovens, Dispon.es y Grok system mails dejados intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 (InfoJobs ofertas, Chess.com promo, LinkedIn notification). Preferencia archivar aplicada (remove INBOX). Protegidos y dudosos intactos. Total esta pasada: 3.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
