@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-25T01:07:56+01:00",
+  "updated_at": "2026-12-25T02:06:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 10,
+  "leidos": 12,
   "fda": 2,
   "importantes": 9,
   "spam_borrados": 0,
   "spam_candidatos": 0,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 10 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Apple facturas reales (2), Robinhood órdenes completadas (ANT_STOCK compra + HYPE venta), ACY Daily Confirmations (2) + maintenance notice Dec 25, Santander tickets digitales cajero (2), Sabadell info fraude IA (no comercial), Dispon.es penalización mora (deuda específica, dejada intacta), Grok notificación pasada anterior (sistema). RUIDO: ninguno claro.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE: Apple facturas reales. Robinhood: órdenes completadas (ANT_STOCK compra, HYPE venta). ACY: aviso mantenimiento data center 25 Dic + statements. Santander: tickets digitales del cajero. Sabadell alerta informativa fraude IA. Aviso de mora Dispon.es (préstamo) - revisa si es legítimo. FDA previas revisadas (Paula 3, Mario 1). No nuevas inscripciones. Notificación Grok de pasada previa presente.", "kind": "alert"},
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 12 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Apple facturas reales (2), Robinhood órdenes completadas (ANT_STOCK compra + HYPE venta), ACY Daily Confirmations (2) + maintenance notice Dec 25, Santander tickets digitales cajero (2), Sabadell info fraude IA (no comercial), Dispon.es penalización mora (deuda específica, dejada intacta), Grok notificaciones sistema (2). RUIDO: ninguno claro.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE: Apple facturas reales. Robinhood: órdenes completadas (ANT_STOCK compra, HYPE venta). ACY: aviso mantenimiento data center 25 Dic + statements. Santander: tickets digitales del cajero. Sabadell alerta informativa fraude IA. Aviso de mora Dispon.es (préstamo) - revisa si es legítimo. FDA previas revisadas (Paula 3, Mario 1). No nuevas inscripciones. Notificaciones Grok de pasadas previas presentes.", "kind": "alert"},
     {"agent": "detector", "msg": "0 candidatos ruido claro. Dispon.es mora dudosa/real, no tocada. Grok sistema no es promo/marketing.", "kind": ""},
     {"agent": "limpiador", "msg": "Archivados/eliminados: 0. Ningún RUIDO claro detectado. Preferencia archivar no aplicada. Protegidos y dudosos intactos. Total esta pasada: 0.", "kind": "clean"}
   ],
