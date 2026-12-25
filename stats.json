@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-25T20:10:00+01:00",
+  "updated_at": "2026-12-25T21:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 25,
+  "leidos": 20,
   "fda": 2,
-  "importantes": 4,
-  "spam_borrados": 15,
-  "spam_candidatos": 18,
+  "importantes": 3,
+  "spam_borrados": 9,
+  "spam_candidatos": 9,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 25 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1 paulabelmaq@gmail.com, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Apple problema facturación suscripción Instagram Meta One (16,99€), Vercel alerta deployment fallido (gmail001 cloning failed), Apple facturas reales, ACY Daily Confirmation. Amovens aviso cierre 30d dejado como dudoso. Grok system reports, Dropship Christmas promo, LinkedIn notifications clasificados como RUIDO.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE: Apple - problema de facturación con suscripción Instagram Meta One Essential (actualiza método de pago para no perder acceso). Vercel - Production deployment failed for gmail001 (cloning failed en main, commit stats). Apple facturas reales. ACY Daily Confirmation. FDA previas revisadas (Paula 3, Mario 1). No nuevas. Amovens dudoso dejado intacto.", "kind": "alert"},
-    {"agent": "detector", "msg": "18 candidatos ruido claro: Dropship Merry Christmas promo, LinkedIn invitation/notifications, y múltiples Grok automation reports anteriores. Protegidos y dudosos (Amovens, facturas/alertas, ACY, FDA) dejados intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 15 (Dropship promo, LinkedIn, 13 Grok reports antiguos). Preferencia archivar aplicada (remove INBOX). Protegidos y dudosos intactos. Total esta pasada: 15.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: ~20 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Apple problema facturación suscripción Instagram Meta One (16,99€), Vercel alerta deployment fallido (gmail001 cloning failed), Amovens aviso cierre cuenta 30d. Facturas Apple, ACY Daily, Robinhood órdenes, Santander tickets, ACY maintenance como reales. Grok system reports, ChatGPT promo, deuda dispon.es clasificados como RUIDO.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE: Apple - problema de facturación con suscripción Instagram Meta One Essential (actualiza método de pago para no perder acceso). Vercel - Production deployment failed for gmail001 (cloning failed en main, commit stats). Amovens - cuenta se cerrará en 30 días si no inicias sesión. FDA previas revisadas (Paula 3, Mario 1). No nuevas.", "kind": "alert"},
+    {"agent": "detector", "msg": "9 candidatos ruido claro: ChatGPT invitación promo, múltiples Grok automation reports, y recobros@dispon.es (préstamo/mora). Protegidos y dudosos dejados intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 9 (8 Grok + ChatGPT archivados remove INBOX, 1 deuda dispon.es archivado + SPAM). Preferencia archivar aplicada. Protegidos y dudosos intactos. Total esta pasada: 9.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
