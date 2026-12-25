@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-25T14:10:00+01:00",
+  "updated_at": "2026-12-25T15:15:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 25,
   "fda": 2,
-  "importantes": 8,
+  "importantes": 9,
   "spam_borrados": 1,
   "spam_candidatos": 1,
   "feed": [
     {"agent": "lector", "msg": "Leídos últimos 2d inbox: 25 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1 paulabelmaq@gmail.com, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Apple problema facturación suscripción Instagram Meta One (16,99€), Vercel alerta deployment fallido (gmail001), Apple facturas reales, Robinhood órdenes completadas (ANT_STOCK compra + HYPE venta), ACY Daily Confirmations + maintenance notice Dec 25, Santander tickets digitales cajero, Dispon.es recordatorio mora préstamo (dejado intacto), Amovens aviso cierre cuenta inactividad 30d (dejado intacto), Grok notificaciones sistema (varios). RUIDO: TikTok notificación DM 'Nina te envió un mensaje' (notification@service.tiktok.com).", "kind": "insc"},
+    {"agent": "analista", "msg": "PROTEGIDOS: Apple problema facturación suscripción Instagram Meta One (16,99€), Vercel alerta deployment fallido (gmail001), Apple facturas reales, Robinhood órdenes completadas (ANT_STOCK compra + HYPE venta), ACY Daily Confirmations + maintenance notice Dec 25, Santander tickets digitales cajero, Dispon.es recordatorio mora préstamo (dejado intacto), Amovens aviso cierre cuenta inactividad 30d (dejado intacto), Grok notificaciones sistema (varios). RUIDO: Bulk Genetics promo 'Esta hierba es tuya?' (info@bulkgenetics.com, cannabis seeds marketing).", "kind": "insc"},
     {"agent": "avisador", "msg": "IMPORTANTE: Apple - problema de facturación con suscripción Instagram Meta One Essential (actualiza método de pago para no perder acceso). Vercel - Production deployment failed for gmail001. Apple facturas reales. Robinhood: órdenes completadas (ANT_STOCK, HYPE). ACY: aviso mantenimiento data center 25 Dic (hoy) + statements. Santander: tickets digitales del cajero. Recordatorio de mora Dispon.es (préstamo) - revisa si es legítimo. Amovens: aviso de cierre de cuenta por inactividad en 30 días. FDA previas revisadas (Paula 3, Mario 1). No nuevas inscripciones. Bandeja con 1 ruido limpiado.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato ruido claro: TikTok notificación social 'Nina te envió un mensaje' (notification@service.tiktok.com). Amovens, Dispon.es, Grok system y facturas/alertas dejados intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (TikTok DM notification). Preferencia archivar aplicada (remove INBOX). Protegidos y dudosos intactos. Total esta pasada: 1.", "kind": "clean"}
+    {"agent": "detector", "msg": "1 candidato ruido claro: Bulk Genetics promo marketing semillas cannabis 'Esta hierba es tuya?' (info@bulkgenetics.com). Amovens, Dispon.es, Grok system y facturas/alertas dejados intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (Bulk Genetics promo). Preferencia archivar aplicada (remove INBOX). Protegidos y dudosos intactos. Total esta pasada: 1.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
