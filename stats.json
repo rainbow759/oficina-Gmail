@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-26T14:10:00+01:00",
+  "updated_at": "2026-12-26T15:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 15,
+  "leidos": 14,
   "fda": 2,
-  "importantes": 11,
-  "spam_borrados": 48,
-  "spam_candidatos": 4,
+  "importantes": 12,
+  "spam_borrados": 50,
+  "spam_candidatos": 2,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 15 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Binance URGENTE cierre entidad Spain (retirar activos antes 28 dic 23:59 UTC), Vercel production deployment failed gmail001, Apple problema facturación suscripción Instagram Meta One (16,99€), Amovens aviso cierre cuenta 30d, Bitpanda última oportunidad confirma datos, iCloud almacenamiento lleno, ACY Daily Confirmation (2), Bolt receipt viaje 9,90€, Tablondeanuncios mensajes personales/copias (3). RUIDO: Chess.com 50% Off Premium, CORTEIZ Happy Boxers Day 20% OFF, Grok automation report.", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 14 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Binance URGENTE cierre entidad Spain (retirar activos antes 28 dic 23:59 UTC), Vercel production deployment failed gmail001, Apple problema facturación suscripción Instagram Meta One (16,99€), Amovens aviso cierre cuenta 30d, Bitpanda última oportunidad confirma datos, iCloud almacenamiento lleno, ACY Daily Confirmation (2), Bolt receipt viaje 9,90€, Tablondeanuncios mensajes personales/copias (3). RUIDO: Zendrop prizes sweepstakes promo, Grok automation report.", "kind": "insc"},
     {"agent": "avisador", "msg": "IMPORTANTE URGENTE: Binance - actualizaciones importantes en cuenta por cierre de la entidad Spain; retirar activos digitales antes del 28 dic 2026 23:59 UTC. Vercel - Production deployment failed for gmail001. Apple - problema de facturación con suscripción Instagram Meta One Essential. Amovens - cuenta se cerrará en 30 días. Bitpanda - última oportunidad para confirmar datos. iCloud - almacenamiento lleno. Bolt viaje 9,90€. FDA previas revisadas (Paula 3, Mario 1). No nuevas. Tablondeanuncios respuestas dejadas intactas.", "kind": "alert"},
-    {"agent": "detector", "msg": "4 candidatos ruido claro: Chess.com promo, CORTEIZ promo, Grok automation reports (2). Protegidos y dudosos (Tablondeanuncios, Bitpanda, Amovens, etc.) dejados intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 4 (remove INBOX en Chess.com promo, CORTEIZ promo y 2 Grok automation reports). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 4. Acumulado: 48.", "kind": "clean"}
+    {"agent": "detector", "msg": "2 candidatos ruido claro: Zendrop prizes promo, Grok automation report. Protegidos y dudosos (Tablondeanuncios, Bitpanda, Amovens, ACY, etc.) dejados intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (remove INBOX en Zendrop promo y Grok automation report). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 2. Acumulado: 50.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
