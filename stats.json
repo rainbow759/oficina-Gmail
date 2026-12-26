@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-26T03:10:00+01:00",
+  "updated_at": "2026-12-26T04:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 13,
+  "leidos": 15,
   "fda": 2,
-  "importantes": 10,
-  "spam_borrados": 28,
+  "importantes": 12,
+  "spam_borrados": 30,
   "spam_candidatos": 2,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 13 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Binance actualizaciones importantes por cierre entidad Spain (retirar activos digitales antes 28 dic 23:59 UTC, servicios terminan 1 ene 2027), Vercel deployment failed gmail001, Apple problema facturación suscripción Instagram Meta One (16,99€), Amovens aviso cierre cuenta 30d por inactividad, Bitpanda última oportunidad confirma datos (trading/retiradas pausarán), iCloud almacenamiento lleno (backups parados), facturas Apple reales, ACY Daily Confirmation + maintenance, Robinhood órdenes ejecutadas. RUIDO: Grok automation reports previos (archivados).", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE URGENTE: Binance - retira activos digitales antes del 28 dic 2026 23:59 UTC por cierre entidad Spain (conversión fiat a USDC si aplica, SEPA suspendida). Apple - problema de facturación con suscripción Instagram Meta One Essential. Vercel - Production deployment failed for gmail001. Amovens - cuenta se cerrará en 30 días si no inicias sesión. Bitpanda - última oportunidad para confirmar datos o el trading se pausará. iCloud - almacenamiento lleno, copias de seguridad detenidas. FDA previas revisadas (Paula 3, Mario 1). No nuevas.", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos ruido claro: Grok automation reports (Binance & Apple alerts). Protegidos y dudosos dejados intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (remove INBOX en los 2 Grok reports). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 2. Acumulado: 28.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 15 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Binance actualizaciones importantes por cierre entidad Spain (retirar activos digitales antes 28 dic 23:59 UTC), Vercel deployment failed gmail001, Apple problema facturación suscripción Instagram Meta One (16,99€), Amovens aviso cierre cuenta 30d por inactividad, Bitpanda última oportunidad confirma datos, iCloud almacenamiento lleno, facturas Apple reales, ACY Daily Confirmation + maintenance. RUIDO: Creative Fabrica free picks promo, Grok automation report.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE URGENTE: Binance - retira activos digitales antes del 28 dic 2026 23:59 UTC por cierre entidad Spain. Apple - problema de facturación con suscripción Instagram Meta One Essential. Vercel - Production deployment failed for gmail001. Amovens - cuenta se cerrará en 30 días. Bitpanda - última oportunidad para confirmar datos. iCloud - almacenamiento lleno. FDA previas revisadas (Paula 3, Mario 1). No nuevas.", "kind": "alert"},
+    {"agent": "detector", "msg": "2 candidatos ruido claro: Creative Fabrica promo newsletter, Grok automation report. Protegidos y dudosos (Tablondeanuncios, etc.) dejados intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (remove INBOX en Creative Fabrica y Grok report). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 2. Acumulado: 30.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
