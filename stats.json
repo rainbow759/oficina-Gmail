@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-26T05:04:00+01:00",
+  "updated_at": "2026-12-26T06:04:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 15,
+  "leidos": 14,
   "fda": 2,
-  "importantes": 12,
-  "spam_borrados": 31,
+  "importantes": 13,
+  "spam_borrados": 32,
   "spam_candidatos": 1,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 15 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Binance actualizaciones importantes por cierre entidad Spain (retirar activos digitales antes 28 dic 23:59 UTC), Vercel deployment failed gmail001, Apple problema facturación suscripción Instagram Meta One (16,99€), Amovens aviso cierre cuenta 30d por inactividad, Bitpanda última oportunidad confirma datos, iCloud almacenamiento lleno, facturas Apple reales, ACY Daily Confirmation + maintenance, Bolt receipt viaje 9,90€. RUIDO: Grok automation report.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE URGENTE: Binance - retira activos digitales antes del 28 dic 2026 23:59 UTC por cierre entidad Spain. Apple - problema de facturación con suscripción Instagram Meta One Essential. Vercel - Production deployment failed for gmail001. Amovens - cuenta se cerrará en 30 días. Bitpanda - última oportunidad para confirmar datos. iCloud - almacenamiento lleno. Bolt viaje 9,90€. FDA previas revisadas (Paula 3, Mario 1). No nuevas.", "kind": "alert"},
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 14 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Binance actualizaciones importantes por cierre entidad Spain (retirar activos digitales antes 28 dic 23:59 UTC), Vercel deployment failed gmail001, Apple problema facturación suscripción Instagram Meta One (16,99€), Amovens aviso cierre cuenta 30d por inactividad, Bitpanda última oportunidad confirma datos, iCloud almacenamiento lleno, facturas Apple reales, ACY Daily Confirmation, Bolt receipt viaje 9,90€, Tablondeanuncios mensajes personales. RUIDO: Grok automation report.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE URGENTE: Binance - retira activos digitales antes del 28 dic 2026 23:59 UTC por cierre entidad Spain. Apple - problema de facturación con suscripción Instagram Meta One Essential. Vercel - Production deployment failed for gmail001. Amovens - cuenta se cerrará en 30 días. Bitpanda - última oportunidad para confirmar datos. iCloud - almacenamiento lleno. Bolt viaje 9,90€. FDA previas revisadas (Paula 3, Mario 1). No nuevas. Tablondeanuncios respuestas dejadas intactas.", "kind": "alert"},
     {"agent": "detector", "msg": "1 candidato ruido claro: Grok automation report. Protegidos y dudosos (Tablondeanuncios, etc.) dejados intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (remove INBOX en Grok report). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 1. Acumulado: 31.", "kind": "clean"}
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (remove INBOX en Grok report). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 1. Acumulado: 32.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
