@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-26T12:10:00+01:00",
+  "updated_at": "2026-12-26T13:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 13,
+  "leidos": 14,
   "fda": 2,
   "importantes": 12,
-  "spam_borrados": 42,
-  "spam_candidatos": 1,
+  "spam_borrados": 44,
+  "spam_candidatos": 2,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 13 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Binance URGENTE cierre entidad Spain (actualizaciones importantes cuenta), Vercel production deployment failed gmail001, Apple problema facturación suscripción Instagram Meta One (16,99€), Amovens aviso cierre cuenta 30d, Bitpanda última oportunidad confirma datos, iCloud almacenamiento lleno, ACY Daily Confirmation (2), Bolt receipt viaje 9,90€, Tablondeanuncios mensajes personales/copias (3). RUIDO: Grok automation report '1 noise archived, Binance urgent'.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE URGENTE: Binance - actualizaciones importantes en cuenta por cierre de la entidad Spain. Vercel - Production deployment failed for gmail001. Apple - problema de facturación con suscripción Instagram Meta One Essential. Amovens - cuenta se cerrará en 30 días. Bitpanda - última oportunidad para confirmar datos. iCloud - almacenamiento lleno. Bolt viaje 9,90€. FDA previas revisadas (Paula 3, Mario 1). No nuevas. Tablondeanuncios respuestas dejadas intactas.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato ruido claro: Grok automation report. Protegidos y dudosos (Tablondeanuncios, Bitpanda, Amovens, etc.) dejados intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (remove INBOX en Grok automation report). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 1. Acumulado: 42.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 14 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Binance URGENTE cierre entidad Spain (retirar activos antes 28 dic), Vercel production deployment failed gmail001, Apple problema facturación suscripción Instagram Meta One (16,99€), Amovens aviso cierre cuenta 30d, Bitpanda última oportunidad confirma datos, iCloud almacenamiento lleno, ACY Daily Confirmation (2), Bolt receipt viaje 9,90€, Tablondeanuncios mensajes personales/copias (3). RUIDO: GOIKO promo 2x1 burgers, Grok automation report.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE URGENTE: Binance - actualizaciones importantes en cuenta por cierre de la entidad Spain; retirar activos digitales antes del 28 dic 2026 23:59 UTC. Vercel - Production deployment failed for gmail001. Apple - problema de facturación con suscripción Instagram Meta One Essential. Amovens - cuenta se cerrará en 30 días. Bitpanda - última oportunidad para confirmar datos. iCloud - almacenamiento lleno. Bolt viaje 9,90€. FDA previas revisadas (Paula 3, Mario 1). No nuevas. Tablondeanuncios respuestas dejadas intactas.", "kind": "alert"},
+    {"agent": "detector", "msg": "2 candidatos ruido claro: GOIKO promo burgers, Grok automation report. Protegidos y dudosos (Tablondeanuncios, Bitpanda, Amovens, etc.) dejados intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (remove INBOX en GOIKO promo y Grok automation report). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 2. Acumulado: 44.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
