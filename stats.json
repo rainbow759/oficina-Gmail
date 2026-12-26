@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-26T19:04:00+01:00",
+  "updated_at": "2026-12-26T20:03:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 13,
+  "leidos": 14,
   "fda": 2,
-  "importantes": 9,
-  "spam_borrados": 57,
-  "spam_candidatos": 2,
+  "importantes": 8,
+  "spam_borrados": 60,
+  "spam_candidatos": 3,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 13 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Binance URGENTE cierre entidad Spain (retirar activos antes 28 dic 23:59 UTC), Vercel production deployment failed gmail001, Apple problema facturación suscripción Instagram Meta One (16,99€), Amovens aviso cierre cuenta 30d, iCloud almacenamiento lleno, ACY Daily Confirmation (2), Bolt receipt viaje 9,90€, Tablondeanuncios mensaje personal de meicorjila + copias propias. RUIDO: Grok automation report, Bitpanda última oportunidad confirma datos (marketing).", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 14 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Binance URGENTE cierre entidad Spain (retirar activos antes 28 dic 23:59 UTC), Vercel production deployment failed gmail001, Apple problema facturación suscripción Instagram Meta One (16,99€), Amovens aviso cierre cuenta 30d, iCloud almacenamiento lleno, ACY Daily Confirmation (2), Bolt receipt viaje 9,90€, Tablondeanuncios mensaje personal de meicorjila + copias propias. RUIDO: Dropship One resolution for 2027, LinkedIn new invitation, Grok automation report pasada anterior.", "kind": "insc"},
     {"agent": "avisador", "msg": "IMPORTANTE URGENTE: Binance - actualizaciones importantes en cuenta por cierre de la entidad Spain; retirar activos digitales antes del 28 dic 2026 23:59 UTC (SEPA suspendido, convertir fiat a USDC). Vercel - Production deployment failed for gmail001. Apple - problema de facturación con suscripción Instagram Meta One Essential. Amovens - cuenta se cerrará en 30 días. iCloud - almacenamiento lleno. Bolt viaje 9,90€. Mensaje personal en Tablondeanuncios. FDA previas revisadas (Paula 3, Mario 1). No nuevas.", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos ruido claro: Grok automation report (pasada anterior), Bitpanda última oportunidad (marketing). Protegidos y dudosos (Tablondeanuncios, Amovens, ACY, etc.) dejados intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (remove INBOX en Grok automation report y Bitpanda última oportunidad). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 2. Acumulado: 57.", "kind": "clean"}
+    {"agent": "detector", "msg": "3 candidatos ruido claro: Dropship marketing, LinkedIn invitation notification, Grok automation report (pasada anterior). Protegidos y dudosos (Tablondeanuncios, Amovens, ACY, iCloud, etc.) dejados intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 (remove INBOX en Dropship, LinkedIn, Grok automation). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 3. Acumulado: 60.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
