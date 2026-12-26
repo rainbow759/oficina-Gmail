@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-26T17:05:00+01:00",
+  "updated_at": "2026-12-26T18:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 13,
+  "leidos": 14,
   "fda": 2,
-  "importantes": 9,
-  "spam_borrados": 53,
+  "importantes": 10,
+  "spam_borrados": 55,
   "spam_candidatos": 2,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 13 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Binance URGENTE cierre entidad Spain (retirar activos antes 28 dic 23:59 UTC), Vercel production deployment failed gmail001, Apple problema facturación suscripción Instagram Meta One (16,99€), Amovens aviso cierre cuenta 30d, Bitpanda última oportunidad confirma datos, iCloud almacenamiento lleno, ACY Daily Confirmation (2), Bolt receipt viaje 9,90€, Tablondeanuncios mensajes personales/copias (3). RUIDO: Formspree marketing promo (Cole), Grok automation report.", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 14 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Binance URGENTE cierre entidad Spain (retirar activos antes 28 dic 23:59 UTC), Vercel production deployment failed gmail001, Apple problema facturación suscripción Instagram Meta One (16,99€), Amovens aviso cierre cuenta 30d, Bitpanda última oportunidad confirma datos, iCloud almacenamiento lleno, ACY Daily Confirmation (2), Bolt receipt viaje 9,90€, Tablondeanuncios mensajes personales/copias (3). RUIDO: Domino's Pizza promo 50% descuento, Grok automation report.", "kind": "insc"},
     {"agent": "avisador", "msg": "IMPORTANTE URGENTE: Binance - actualizaciones importantes en cuenta por cierre de la entidad Spain; retirar activos digitales antes del 28 dic 2026 23:59 UTC (SEPA suspendido, convertir fiat a USDC). Vercel - Production deployment failed for gmail001. Apple - problema de facturación con suscripción Instagram Meta One Essential. Amovens - cuenta se cerrará en 30 días. Bitpanda - última oportunidad para confirmar datos. iCloud - almacenamiento lleno. Bolt viaje 9,90€. FDA previas revisadas (Paula 3, Mario 1). No nuevas. Tablondeanuncios respuestas dejadas intactas.", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos ruido claro: Formspree promo marketing, Grok automation report. Protegidos y dudosos (Tablondeanuncios, Bitpanda, Amovens, ACY, etc.) dejados intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (remove INBOX en Formspree promo y Grok automation report). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 2. Acumulado: 53.", "kind": "clean"}
+    {"agent": "detector", "msg": "2 candidatos ruido claro: Domino's Pizza promo marketing, Grok automation report. Protegidos y dudosos (Tablondeanuncios, Bitpanda, Amovens, ACY, etc.) dejados intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (remove INBOX en Domino's promo y Grok automation report). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 2. Acumulado: 55.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
