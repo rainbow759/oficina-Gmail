@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-26T21:04:00+01:00",
+  "updated_at": "2026-12-26T22:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 12,
   "fda": 2,
-  "importantes": 7,
-  "spam_borrados": 61,
-  "spam_candidatos": 1,
+  "importantes": 8,
+  "spam_borrados": 63,
+  "spam_candidatos": 2,
   "feed": [
     {"agent": "lector", "msg": "Leídos últimos 2d inbox: 12 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Binance URGENTE cierre entidad Spain (retirar activos antes 28 dic 23:59 UTC), Vercel production deployment failed gmail001, Apple problema facturación suscripción Instagram Meta One (16,99€), Amovens aviso cierre cuenta 30d, iCloud almacenamiento lleno, Bolt receipt viaje 9,90€, Tablondeanuncios mensaje personal de meicorjila + copias propias. RUIDO: Grok automation report pasada anterior.", "kind": "insc"},
+    {"agent": "analista", "msg": "PROTEGIDOS: Binance URGENTE cierre entidad Spain (retirar activos antes 28 dic 23:59 UTC), Vercel production deployment failed gmail001, Apple problema facturación suscripción Instagram Meta One (16,99€), Amovens aviso cierre cuenta 30d, iCloud almacenamiento lleno, Bolt receipt viaje 9,90€, Tablondeanuncios mensaje personal de meicorjila + copias propias, ACY Daily Confirmation. RUIDO: 2 Grok automation reports de pasadas anteriores.", "kind": "insc"},
     {"agent": "avisador", "msg": "IMPORTANTE URGENTE: Binance - actualizaciones importantes en cuenta por cierre de la entidad Spain; retirar activos digitales antes del 28 dic 2026 23:59 UTC (SEPA suspendido, convertir fiat a USDC). Vercel - Production deployment failed for gmail001. Apple - problema de facturación con suscripción Instagram Meta One Essential. Amovens - cuenta se cerrará en 30 días. iCloud - almacenamiento lleno. Bolt viaje 9,90€. Mensaje personal en Tablondeanuncios. FDA previas revisadas (Paula 3, Mario 1). No nuevas.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato ruido claro: Grok automation report (pasada anterior). Protegidos y dudosos (Tablondeanuncios, Amovens, ACY, iCloud, etc.) dejados intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (remove INBOX en Grok automation report). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 1. Acumulado: 61.", "kind": "clean"}
+    {"agent": "detector", "msg": "2 candidatos ruido claro: Grok automation reports (pasadas anteriores). Protegidos y dudosos (Tablondeanuncios, Amovens, ACY, iCloud, etc.) dejados intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (remove INBOX en 2 Grok automation reports). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 2. Acumulado: 63.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
