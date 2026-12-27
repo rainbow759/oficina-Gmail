@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-27T02:05:00+01:00",
+  "updated_at": "2026-12-27T03:03:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 13,
   "fda": 2,
   "importantes": 5,
-  "spam_borrados": 70,
-  "spam_candidatos": 1,
+  "spam_borrados": 74,
+  "spam_candidatos": 4,
   "feed": [
     {"agent": "lector", "msg": "Leídos últimos 2d inbox: 13 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Binance URGENTE cierre entidad Spain (retirar activos antes 28 dic 23:59 UTC), Vercel production deployment failed gmail001, Apple problema facturación suscripción Instagram Meta One (16,99€), Amovens aviso cierre cuenta 30d, iCloud almacenamiento lleno, Bolt receipt viaje 9,90€, Tablondeanuncios mensajes personales/copias, ACY Daily Confirmation (varios), Santander ticket digital cajero. RUIDO: Grok automation report 'Binance urgent + 2 noise'.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE URGENTE: Binance - actualizaciones importantes en cuenta por cierre de la entidad Spain; retirar activos digitales antes del 28 dic 2026 23:59 UTC. Vercel - Production deployment failed for gmail001 (cloning failed). Apple - problema de facturación con suscripción Instagram Meta One Essential. Amovens - cuenta se cerrará en 30 días. iCloud - almacenamiento lleno. Transaccionales (Bolt, Santander, ACY) y personales Tablondeanuncios protegidos. FDA sin nuevas.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato ruido claro: Grok automation report previo. Protegidos y dudosos (Tablondeanuncios, Amovens, ACY, iCloud, Santander, Binance, etc.) dejados intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (remove INBOX en Grok automation report). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 1. Acumulado: 70.", "kind": "clean"}
+    {"agent": "analista", "msg": "PROTEGIDOS: Binance URGENTE cierre entidad Spain (retirar activos antes 28 dic 23:59 UTC), Vercel production deployment failed gmail001, Apple problema facturación suscripción Instagram, Amovens aviso cierre cuenta 30d, iCloud almacenamiento lleno, Bolt receipt, ACY Daily Confirmation, Santander ticket cajero. RUIDO: Grok automation report + 3 Tablondeanuncios dating/adult (copias y mensaje con link spam).", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE URGENTE: Binance - actualizaciones importantes en cuenta por cierre de la entidad Spain; retirar activos digitales antes del 28 dic 2026 23:59 UTC. Vercel - Production deployment failed for gmail001. Apple - problema de facturación con suscripción Instagram. Amovens - cuenta se cerrará en 30 días. iCloud - almacenamiento lleno. FDA sin nuevas.", "kind": "alert"},
+    {"agent": "detector", "msg": "4 candidatos ruido claro: Grok automation report previo + 3 mensajes Tablondeanuncios (dating/adult classifieds, uno con link spam d8tok). Protegidos y dudosos dejados intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 4 (remove INBOX en Grok automation + 3 Tablondeanuncios dating). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 4. Acumulado: 74.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
