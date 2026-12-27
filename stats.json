@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-27T17:06:00+01:00",
+  "updated_at": "2026-12-27T18:08:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 10,
   "fda": 2,
-  "importantes": 7,
-  "spam_borrados": 99,
+  "importantes": 4,
+  "spam_borrados": 100,
   "spam_candidatos": 1,
   "feed": [
     {"agent": "lector", "msg": "Leídos últimos 2d inbox: 10 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
     {"agent": "analista", "msg": "PROTEGIDOS: Binance URGENTE cierre entidad Spain (retirar activos antes 28 dic 23:59 UTC), Apple problema facturación suscripción iCloud, iCloud almacenamiento lleno, Bolt receipt viaje, ACY Daily Confirmation (2, cuenta real), Santander ticket cajero, conversación personal con Maria Atalaya, notificación tablondeanuncios relacionada. RUIDO: Grok self-notification de pasada anterior.", "kind": "insc"},
     {"agent": "avisador", "msg": "IMPORTANTE URGENTE: Binance - actualizaciones importantes en cuenta por cierre de la entidad Spain; retirar activos digitales antes del 28 dic 2026 23:59 UTC (mañana!). Apple - problema de facturación con suscripción iCloud+ (actualizar método de pago para no perder acceso). iCloud - almacenamiento lleno. FDA sin nuevas.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato ruido claro: Grok self 'Binance urgent + 3 archivados' (1a2b8123a3e5213e). Protegidos y dudosos dejados intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (remove INBOX en Grok self-notification). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 1. Acumulado: 99.", "kind": "clean"}
+    {"agent": "detector", "msg": "1 candidato ruido claro: Grok self 'Binance urgent + FDA clean' (1a2b846e70b6aae5). Protegidos y dudosos dejados intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (remove INBOX en Grok self-notification). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 1. Acumulado: 100.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
