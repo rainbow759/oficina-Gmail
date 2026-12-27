@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-27T19:10:00+01:00",
+  "updated_at": "2026-12-27T20:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 10,
+  "leidos": 12,
   "fda": 2,
-  "importantes": 5,
-  "spam_borrados": 2,
-  "spam_candidatos": 2,
+  "importantes": 8,
+  "spam_borrados": 3,
+  "spam_candidatos": 3,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 10 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Binance URGENTE cierre entidad Spain (retirar activos antes 28 dic 23:59 UTC), Apple problema facturación suscripción iCloud+, iCloud almacenamiento lleno, Bolt receipt viaje, ACY Daily Confirmation (cuenta real), Santander ticket cajero, conversación personal con Maria Atalaya + notif tablondeanuncios relacionada. RUIDO: Grok self-notifications de pasadas anteriores.", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 12 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Binance URGENTE cierre entidad Spain (retirar activos antes 28 dic 23:59 UTC), Apple problema facturación suscripción iCloud+, iCloud almacenamiento lleno, Bolt receipt viaje, ACY Daily Confirmation x2 (cuenta real), Santander ticket cajero, conversación personal con Maria Atalaya + notif tablondeanuncios relacionada. RUIDO: Dropship marketing Q5, LinkedIn invitation notification, Grok self-notification.", "kind": "insc"},
     {"agent": "avisador", "msg": "IMPORTANTE URGENTE: Binance - actualizaciones importantes en cuenta por cierre de la entidad Spain; RETIRAR activos digitales antes del 28 dic 2026 23:59 UTC (¡mañana!). Apple - problema de facturación con suscripción iCloud+ 200GB (actualizar método de pago para no perder acceso). iCloud - almacenamiento lleno. FDA sin nuevas.", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos ruido claro: Grok self 'Binance urgent + FDA clean' (1a2b846e70b6aae5 y 1a2b88033ce2ba3d). Protegidos y dudosos dejados intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (remove INBOX en 2 Grok self-notifications). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 2. Acumulado previo ~100.", "kind": "clean"}
+    {"agent": "detector", "msg": "3 candidatos ruido claro: Dropship (1a2b8e226120a8f6), LinkedIn (1a2b8bae122f053e), Grok self (1a2b8ae283b33995). Protegidos y dudosos dejados intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 (remove INBOX en Dropship, LinkedIn y Grok self). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 3.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
