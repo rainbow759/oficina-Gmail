@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-27T23:10:00+01:00",
+  "updated_at": "2026-12-28T00:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 11,
   "fda": 2,
-  "importantes": 4,
+  "importantes": 5,
   "spam_borrados": 2,
   "spam_candidatos": 2,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 11 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada. Binance no en inbox (ya gestionado).", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Apple problema facturación suscripción iCloud+ (urgente actualizar pago), iCloud almacenamiento lleno, conversación personal Maria Atalaya + notif tablondeanuncios, LinkedIn invitación Xavi Viña (entrenador Deportivo), ACY Daily Confirmation x2, Santander ticket, Bolt receipt. RUIDO: eDreams promo viajes, Grok self-notification.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE: Apple - problema de facturación con suscripción iCloud+ 200GB (2,99€). Hay problema con método de pago; actualiza o añade saldo para no perder acceso a iCloud. iCloud - almacenamiento lleno (sin backups). FDA sin nuevas. Binance urgente previo ya no en inbox.", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos ruido claro: eDreams promo (1a2b96b7c9846c12), Grok self (1a2b953700829053). Protegidos y dudosos (personal, receipts, alertas, LinkedIn) dejados intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (remove INBOX en eDreams y Grok self). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 2.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 11 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Apple problema facturación suscripción iCloud+ (urgente actualizar pago), iCloud almacenamiento lleno, conversación personal Maria Atalaya + notif tablondeanuncios, LinkedIn invitación Xavi Viña (entrenador Deportivo), ACY Daily Confirmation x2, Santander ticket, Bolt receipt. RUIDO: Creative Fabrica promo All Access, Grok self-notification.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE: Apple - problema de facturación con suscripción iCloud+ 200GB (2,99€). Hay problema con método de pago; actualiza o añade saldo para no perder acceso a iCloud. iCloud - almacenamiento lleno (sin backups). FDA sin nuevas. Conversación personal con Maria Atalaya pendiente.", "kind": "alert"},
+    {"agent": "detector", "msg": "2 candidatos ruido claro: Creative Fabrica promo (1a2b9a492b565121), Grok self (1a2b98d87f5fabd1). Protegidos y dudosos (personal, receipts, alertas, LinkedIn, ACY) dejados intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (remove INBOX en Creative Fabrica y Grok self). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 2.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
