@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-27T06:10:00+01:00",
+  "updated_at": "2026-12-27T07:04:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 10,
   "fda": 2,
   "importantes": 9,
-  "spam_borrados": 78,
-  "spam_candidatos": 1,
+  "spam_borrados": 80,
+  "spam_candidatos": 2,
   "feed": [
     {"agent": "lector", "msg": "Leídos últimos 2d inbox: 10 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Binance URGENTE cierre entidad Spain (retirar activos antes 28 dic 23:59 UTC), Vercel production deployment failed gmail001, Apple problema facturación suscripción Instagram, Amovens aviso cierre cuenta 30d, iCloud almacenamiento lleno, Bolt receipt, ACY Daily Confirmation (2), Santander ticket cajero. RUIDO: Grok automation report.", "kind": "insc"},
+    {"agent": "analista", "msg": "PROTEGIDOS: Binance URGENTE cierre entidad Spain (retirar activos antes 28 dic 23:59 UTC), Vercel production deployment failed gmail001, Apple problema facturación suscripción Instagram, Amovens aviso cierre cuenta 30d, iCloud almacenamiento lleno, Bolt receipt, ACY Daily Confirmation (2), Santander ticket cajero. RUIDO: 2 reportes automación Grok.", "kind": "insc"},
     {"agent": "avisador", "msg": "IMPORTANTE URGENTE: Binance - actualizaciones importantes en cuenta por cierre de la entidad Spain; retirar activos digitales antes del 28 dic 2026 23:59 UTC (mañana). Vercel - Production deployment failed for gmail001. Apple - problema de facturación con suscripción Instagram. Amovens - cuenta se cerrará en 30 días. iCloud - almacenamiento lleno. FDA sin nuevas.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato ruido claro: Grok automation report (1 noise archived). Protegidos y dudosos dejados intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (remove INBOX en Grok report). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 1. Acumulado: 78.", "kind": "clean"}
+    {"agent": "detector", "msg": "2 candidatos ruido claro: reportes automación Grok (archivados). Protegidos y dudosos dejados intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (remove INBOX en reportes Grok). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 2. Acumulado: 80.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
