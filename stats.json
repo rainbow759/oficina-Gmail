@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-27T21:05:00+01:00",
+  "updated_at": "2026-12-27T22:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 11,
   "fda": 2,
-  "importantes": 7,
+  "importantes": 5,
   "spam_borrados": 2,
   "spam_candidatos": 2,
   "feed": [
     {"agent": "lector", "msg": "Leídos últimos 2d inbox: 11 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Binance URGENTE cierre entidad Spain (retirar activos antes 28 dic 23:59 UTC), Apple problema facturación suscripción iCloud+, iCloud almacenamiento lleno, Bolt receipt, ACY Daily Confirmation x2, Santander ticket, conversación personal Maria Atalaya + notif tablondeanuncios relacionada. RUIDO: TikTok notification, Grok self-notification anterior.", "kind": "insc"},
+    {"agent": "analista", "msg": "PROTEGIDOS: Binance URGENTE cierre entidad Spain (retirar activos antes 28 dic 23:59 UTC), Apple problema facturación suscripción iCloud+, iCloud almacenamiento lleno, Bolt receipt, ACY Daily Confirmation x2, Santander ticket, conversación personal Maria Atalaya + notif tablondeanuncios relacionada. RUIDO: Dropship promo, Grok self-notification.", "kind": "insc"},
     {"agent": "avisador", "msg": "IMPORTANTE URGENTE: Binance - actualizaciones importantes en cuenta por cierre de la entidad Spain; RETIRAR activos digitales antes del 28 dic 2026 23:59 UTC (¡mañana!). Apple - problema de facturación con suscripción iCloud+ 200GB (actualizar método de pago para no perder acceso). iCloud - almacenamiento lleno. FDA sin nuevas.", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos ruido claro: TikTok Nina mensaje (1a2b9084f17a812c), Grok self anterior (1a2b8e5e5fc6e676). Protegidos y dudosos (personal, receipts, alertas) dejados intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (remove INBOX en TikTok y Grok self). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 2.", "kind": "clean"}
+    {"agent": "detector", "msg": "2 candidatos ruido claro: Dropship promo (1a2b94f6596786ab), Grok self (1a2b91c283752812). Protegidos y dudosos (personal, receipts, alertas) dejados intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (remove INBOX en Dropship y Grok self). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 2.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
