@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-28T19:10:00+01:00",
+  "updated_at": "2026-12-28T20:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 8,
+  "leidos": 11,
   "fda": 2,
-  "importantes": 4,
-  "spam_borrados": 2,
-  "spam_candidatos": 2,
+  "importantes": 5,
+  "spam_borrados": 4,
+  "spam_candidatos": 4,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 8 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Apple problema facturación iCloud+ 200GB (urgente, pendiente), conversación personal Maria Atalaya + notif tablondeanuncios, Santander ticket ATM, ACY Daily Confirmation x2. RUIDO: 2 notificaciones Grok de pasadas anteriores de agentes (automation summaries).", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE: Apple - problema de facturación con suscripción iCloud+ 200GB (2,99€). Actualiza método de pago o añade saldo para no perder acceso. Conversación personal con Maria Atalaya pendiente de respuesta. FDA sin nuevas.", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos ruido claro: Grok noreply@x.ai Apple iCloud+ urgent (1a2bdb08851f6e23), Grok noreply@x.ai Apple iCloud+ billing urgent (1a2bd8e13f278a61). Protegidos y dudosos (personal, receipts, alertas Apple/Santander/ACY, Formspree) dejados intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (remove INBOX en los 2 Grok notifications). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 2 (acumulado razonable ~36).", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 11 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Apple problema facturación iCloud+ 200GB (urgente), OKX TIN/NIF compliance (antes 13 feb 2027), Intrum/BSabadell expediente 6668062 (contacto urgente), conversación personal Maria Atalaya, Santander ticket ATM, ACY Daily Confirmation x2. RUIDO: LinkedIn invitations, InfoJobs oferta, Grok agents summary, Tablondeanuncios notif.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE: Apple - problema de facturación iCloud+ 200GB (2,99€). OKX requiere NIF/TIN antes del 13 feb 2027 o restringe funciones. Intrum/BSabadell expediente 6668062: contactar 815058712 o sabadellpagofacil.com. Conversación personal con Maria Atalaya pendiente. FDA sin nuevas.", "kind": "alert"},
+    {"agent": "detector", "msg": "4 candidatos ruido claro: LinkedIn (1a2bdea52dabc2e9), InfoJobs (1a2bde87756ffc6f), Grok agents (1a2bdd56e4f96124), Tablondeanuncios notif (1a2b814d33879e4f). Protegidos y dudosos (personal, receipts, alertas Apple/OKX/Intrum/Santander/ACY, Formspree) dejados intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 4 (remove INBOX en LinkedIn, InfoJobs, Grok, Tablondeanuncios). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 4.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
