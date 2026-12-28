@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-28T20:10:00+01:00",
+  "updated_at": "2026-12-28T21:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 11,
+  "leidos": 10,
   "fda": 2,
-  "importantes": 5,
-  "spam_borrados": 4,
-  "spam_candidatos": 4,
+  "importantes": 7,
+  "spam_borrados": 2,
+  "spam_candidatos": 2,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 11 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Apple problema facturación iCloud+ 200GB (urgente), OKX TIN/NIF compliance (antes 13 feb 2027), Intrum/BSabadell expediente 6668062 (contacto urgente), conversación personal Maria Atalaya, Santander ticket ATM, ACY Daily Confirmation x2. RUIDO: LinkedIn invitations, InfoJobs oferta, Grok agents summary, Tablondeanuncios notif.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE: Apple - problema de facturación iCloud+ 200GB (2,99€). OKX requiere NIF/TIN antes del 13 feb 2027 o restringe funciones. Intrum/BSabadell expediente 6668062: contactar 815058712 o sabadellpagofacil.com. Conversación personal con Maria Atalaya pendiente. FDA sin nuevas.", "kind": "alert"},
-    {"agent": "detector", "msg": "4 candidatos ruido claro: LinkedIn (1a2bdea52dabc2e9), InfoJobs (1a2bde87756ffc6f), Grok agents (1a2bdd56e4f96124), Tablondeanuncios notif (1a2b814d33879e4f). Protegidos y dudosos (personal, receipts, alertas Apple/OKX/Intrum/Santander/ACY, Formspree) dejados intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 4 (remove INBOX en LinkedIn, InfoJobs, Grok, Tablondeanuncios). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 4.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 10 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Apple problema facturación iCloud+ 200GB (urgente), OKX TIN/NIF compliance (antes 13 feb 2027), Intrum/BSabadell expediente 6668062 (contacto urgente), conversación personal Maria Atalaya, Santander ticket ATM, ACY Daily Confirmation x2, Coinbase mantenimiento programado 8 ene 2027 (info, no acción). RUIDO: Fotocasa promo dúplex, Grok agents summary.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE: Apple - problema de facturación iCloud+ 200GB (2,99€). OKX requiere NIF/TIN antes del 13 feb 2027. Intrum/BSabadell expediente 6668062: contactar. Conversación personal con Maria Atalaya. Coinbase mantenimiento 8 ene 2027 (sin acción). FDA sin nuevas.", "kind": "alert"},
+    {"agent": "detector", "msg": "2 candidatos ruido claro: Fotocasa (1a2be26e41d8062b), Grok agents (1a2be0c296390aa1). Protegidos y dudosos (personal, receipts, alertas Apple/OKX/Intrum/Santander/ACY/Coinbase, Formspree) dejados intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (remove INBOX en Fotocasa y Grok agents). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 2.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
