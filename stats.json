@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-28T09:10:00+01:00",
+  "updated_at": "2026-12-28T10:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 8,
   "fda": 2,
-  "importantes": 2,
-  "spam_borrados": 4,
+  "importantes": 3,
+  "spam_borrados": 6,
   "spam_candidatos": 2,
   "feed": [
     {"agent": "lector", "msg": "Leídos últimos 2d inbox: 8 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez, Mario). Sin nuevas en esta pasada.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Apple problema facturación suscripción iCloud+ (urgente actualizar pago), conversación personal Maria Atalaya + notif tablondeanuncios, ACY Daily Confirmation x2, Santander ticket. RUIDO: InfoJobs alerta empleo Lugo, Grok self-notification de pasada anterior.", "kind": "insc"},
+    {"agent": "analista", "msg": "PROTEGIDOS: Apple problema facturación suscripción iCloud+ (urgente actualizar pago), conversación personal Maria Atalaya + notif tablondeanuncios, ACY Daily Confirmation x2, Santander ticket. RUIDO: Indeed alerta empleo, Grok self-notification.", "kind": "insc"},
     {"agent": "avisador", "msg": "IMPORTANTE: Apple - problema de facturación con suscripción iCloud+ 200GB (2,99€). Hay problema con método de pago; actualiza o añade saldo para no perder acceso a iCloud. Conversación personal con Maria Atalaya pendiente de respuesta. FDA sin nuevas.", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos ruido claro: InfoJobs job alert (1a2bbafe1b97725b), Grok self-notification (1a2bb80d06c0a4b6). Protegidos y dudosos (personal, receipts, alertas, ACY) dejados intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (remove INBOX en InfoJobs y Grok self). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 2 (acumulado 4).", "kind": "clean"}
+    {"agent": "detector", "msg": "2 candidatos ruido claro: Indeed job alert (1a2bbd16b4f12cd1), Grok self-notification (1a2bbbad2f8b2234). Protegidos y dudosos (personal, receipts, alertas, ACY) dejados intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (remove INBOX en Indeed y Grok self). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 2 (acumulado 6).", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
