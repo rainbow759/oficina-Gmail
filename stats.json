@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-28T01:07:00+01:00",
+  "updated_at": "2026-12-28T02:07:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 9,
   "fda": 2,
-  "importantes": 4,
+  "importantes": 5,
   "spam_borrados": 1,
   "spam_candidatos": 1,
   "feed": [
     {"agent": "lector", "msg": "Leídos últimos 2d inbox: 9 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
     {"agent": "analista", "msg": "PROTEGIDOS: Apple problema facturación suscripción iCloud+ (urgente actualizar pago), conversación personal Maria Atalaya + notif tablondeanuncios, LinkedIn invitación Xavi Viña (entrenador Deportivo), ACY Daily Confirmation x2, Santander ticket, Bolt receipt. RUIDO: Grok self-notification.", "kind": "insc"},
     {"agent": "avisador", "msg": "IMPORTANTE: Apple - problema de facturación con suscripción iCloud+ 200GB (2,99€). Hay problema con método de pago; actualiza o añade saldo para no perder acceso a iCloud. FDA sin nuevas. Conversación personal con Maria Atalaya y LinkedIn invitación pendientes.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato ruido claro: Grok self-notification (1a2b9c5d0c3ad99f). Protegidos y dudosos (personal, receipts, alertas, LinkedIn, ACY) dejados intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (remove INBOX en Grok self). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 1.", "kind": "clean"}
+    {"agent": "detector", "msg": "1 candidato ruido claro: Grok self-notification (1a2ba01a2c1890f7). Protegidos y dudosos (personal, receipts, alertas, LinkedIn, ACY) dejados intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (remove INBOX en Grok self 1a2ba01a2c1890f7). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 1.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
