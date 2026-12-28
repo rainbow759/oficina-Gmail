@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-28T22:05:00+01:00",
+  "updated_at": "2026-12-28T23:06:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 11,
+  "leidos": 8,
   "fda": 2,
-  "importantes": 7,
-  "spam_borrados": 2,
-  "spam_candidatos": 2,
+  "importantes": 6,
+  "spam_borrados": 0,
+  "spam_candidatos": 0,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 11 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Apple problema facturación iCloud+ 200GB, OKX TIN/NIF compliance (antes 13 feb 2027), Intrum/BSabadell expediente 6668062, conversación personal Maria Atalaya (Moreno), Santander ticket ATM, ACY Daily Confirmation x2, Coinbase mantenimiento programado 8 ene 2027. RUIDO: Dropship promo, LinkedIn job posting.", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 8 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Apple problema facturación iCloud+ 200GB, OKX TIN/NIF compliance (antes 13 feb 2027), Intrum/BSabadell expediente 6668062, conversación personal Maria Atalaya (Moreno), Santander ticket ATM, ACY Daily Confirmation, Coinbase mantenimiento programado 8 ene 2027, Grok agent reports. Ningún RUIDO claro (promo/newsletter/casino/dating) en inbox actual.", "kind": "insc"},
     {"agent": "avisador", "msg": "IMPORTANTE: Apple - problema de facturación iCloud+ 200GB (2,99€). OKX requiere NIF/TIN antes del 13 feb 2027. Intrum/BSabadell expediente 6668062: contactar. Conversación personal con Maria Atalaya. Coinbase mantenimiento 8 ene 2027 (sin acción). FDA sin nuevas.", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos ruido claro: Dropship (1a2be7618c2e28fa), LinkedIn (1a2be4b3a19c089d). Protegidos y dudosos (personal, receipts, alertas Apple/OKX/Intrum/Santander/ACY/Coinbase, Formspree, Grok agents) dejados intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (remove INBOX en Dropship y LinkedIn). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 2.", "kind": "clean"}
+    {"agent": "detector", "msg": "0 candidatos ruido claro en inbox actual (post-limpieza previa). Protegidos y dudosos (personal, receipts, alertas Apple/OKX/Intrum/Santander/ACY/Coinbase, Formspree, Grok agents) dejados intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 0. Ningún RUIDO claro detectado en esta pasada. Preferencia archivar aplicada cuando corresponda. Protegidos intactos. Total esta pasada: 0.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
