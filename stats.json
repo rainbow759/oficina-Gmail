@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-28T18:15:00+01:00",
+  "updated_at": "2026-12-28T19:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 10,
+  "leidos": 8,
   "fda": 2,
-  "importantes": 5,
-  "spam_borrados": 34,
-  "spam_candidatos": 3,
+  "importantes": 4,
+  "spam_borrados": 2,
+  "spam_candidatos": 2,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 10 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Apple problema facturación iCloud+ 200GB (urgente), conversación personal Maria Atalaya + notif tablondeanuncios, Santander ticket ATM, ACY Daily Confirmation x2. RUIDO: La Cuponera promo, Substack newsletter, El Corte Inglés oferta Navidad. Grok notif previa dejada intacta.", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 8 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Apple problema facturación iCloud+ 200GB (urgente, pendiente), conversación personal Maria Atalaya + notif tablondeanuncios, Santander ticket ATM, ACY Daily Confirmation x2. RUIDO: 2 notificaciones Grok de pasadas anteriores de agentes (automation summaries).", "kind": "insc"},
     {"agent": "avisador", "msg": "IMPORTANTE: Apple - problema de facturación con suscripción iCloud+ 200GB (2,99€). Actualiza método de pago o añade saldo para no perder acceso. Conversación personal con Maria Atalaya pendiente de respuesta. FDA sin nuevas.", "kind": "alert"},
-    {"agent": "detector", "msg": "3 candidatos ruido claro: La Cuponera (1a2bd83702ae05af), Substack (1a2bd7b656021a52), El Corte Inglés (1a2bd76c07dabbf3). Protegidos y dudosos (personal, receipts, alertas Apple/Santander/ACY, Formspree inscriptions, Grok notif) dejados intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 (remove INBOX en los 3). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 3 (acumulado 34).", "kind": "clean"}
+    {"agent": "detector", "msg": "2 candidatos ruido claro: Grok noreply@x.ai Apple iCloud+ urgent (1a2bdb08851f6e23), Grok noreply@x.ai Apple iCloud+ billing urgent (1a2bd8e13f278a61). Protegidos y dudosos (personal, receipts, alertas Apple/Santander/ACY, Formspree) dejados intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (remove INBOX en los 2 Grok notifications). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 2 (acumulado razonable ~36).", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
