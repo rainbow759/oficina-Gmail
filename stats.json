@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-28T12:06:16+01:00",
+  "updated_at": "2026-12-28T13:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 9,
+  "leidos": 10,
   "fda": 2,
-  "importantes": 3,
-  "spam_borrados": 10,
-  "spam_candidatos": 2,
+  "importantes": 4,
+  "spam_borrados": 16,
+  "spam_candidatos": 6,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 9 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Apple problema facturación iCloud+ (urgente/seguridad), conversación personal Maria Atalaya + notif tablondeanuncios, Santander ticket ATM, ACY Daily Confirmation x2. RUIDO: 2 promos El Corte Inglés (auriculares gaming y ordenador Intel).", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE: Apple - problema de facturación con suscripción iCloud+ 200GB (2,99€). Actualiza método de pago o añade saldo para no perder acceso. Conversación personal con Maria Atalaya (oferta discreta) pendiente. FDA sin nuevas.", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos ruido claro: El Corte Inglés promo auriculares (1a2bc29cf87f7cac), El Corte Inglés promo ordenador (1a2bc1beaad86c7e). Protegidos y dudosos (personal, receipts, alertas Apple/Santander/ACY, Formspree, Grok notifications) dejados intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (remove INBOX en 2 promos El Corte Inglés). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 2 (acumulado 10).", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 10 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Apple problema facturación iCloud+ 200GB (urgente, UNREAD), conversación personal Maria Atalaya + notif tablondeanuncios, Santander ticket ATM, ACY Daily Confirmation x2. RUIDO: El Corte Inglés promo TV, Alsa Venta Flash, 4 notificaciones Grok previas de agentes.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE: Apple - problema de facturación con suscripción iCloud+ 200GB (2,99€). Actualiza método de pago o añade saldo para no perder acceso. Conversación personal con Maria Atalaya pendiente de respuesta. FDA sin nuevas.", "kind": "alert"},
+    {"agent": "detector", "msg": "6 candidatos ruido claro: El Corte Inglés promo TV (1a2bc8aa1f9e2e1a), Alsa promo (1a2bc55741bebb98), Grok notifs (1a2bc592318162f7, 1a2bbbad2f8b2234, 1a2bbe9ea93ea38a, 1a2bc1cb0665d55d). Protegidos y dudosos (personal, receipts, alertas Apple/Santander/ACY, Formspree) dejados intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 6 (remove INBOX en 6: 2 promos + 4 notifs Grok). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 6 (acumulado 16).", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
