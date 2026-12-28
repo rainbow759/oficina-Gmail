@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-28T06:05:00+01:00",
+  "updated_at": "2026-12-28T07:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 7,
   "fda": 2,
   "importantes": 2,
-  "spam_borrados": 4,
-  "spam_candidatos": 4,
+  "spam_borrados": 1,
+  "spam_candidatos": 1,
   "feed": [
     {"agent": "lector", "msg": "Leídos últimos 2d inbox: 7 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez, Mario). Sin nuevas en esta pasada.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Apple problema facturación suscripción iCloud+ (urgente actualizar pago), conversación personal Maria Atalaya + notif tablondeanuncios, ACY Daily Confirmation x2, Santander ticket. RUIDO: Grok self-notifications de pasadas anteriores sobre Apple iCloud.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE: Apple - problema de facturación con suscripción iCloud+ 200GB (2,99€). Hay problema con método de pago; actualiza o añade saldo para no perder acceso a iCloud. Conversación personal con Maria Atalaya pendiente. FDA sin nuevas.", "kind": "alert"},
-    {"agent": "detector", "msg": "4 candidatos ruido claro: Grok self-notifications (1a2ba36fe6d2c7df, 1a2ba66854e5cd91, 1a2ba9c49209fa16, 1a2bad3a7c2c23db). Protegidos y dudosos (personal, receipts, alertas, ACY) dejados intactos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 4 (remove INBOX en Grok self 1a2ba36fe6d2c7df + 1a2ba66854e5cd91 + 1a2ba9c49209fa16 + 1a2bad3a7c2c23db). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 4.", "kind": "clean"}
+    {"agent": "analista", "msg": "PROTEGIDOS: Apple problema facturación suscripción iCloud+ (urgente actualizar pago), conversación personal Maria Atalaya + notif tablondeanuncios, ACY Daily Confirmation x2, Santander ticket. RUIDO: Grok self-notification de pasada anterior sobre Apple iCloud.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE: Apple - problema de facturación con suscripción iCloud+ 200GB (2,99€). Hay problema con método de pago; actualiza o añade saldo para no perder acceso a iCloud. Conversación personal con Maria Atalaya pendiente de respuesta. FDA sin nuevas.", "kind": "alert"},
+    {"agent": "detector", "msg": "1 candidato ruido claro: Grok self-notification (1a2bb0a7eac2bee0). Protegidos y dudosos (personal, receipts, alertas, ACY) dejados intactos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (remove INBOX en Grok self 1a2bb0a7eac2bee0). Preferencia archivar aplicada. Protegidos intactos. Total esta pasada: 1.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
