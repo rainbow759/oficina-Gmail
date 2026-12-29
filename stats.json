@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-29T19:04:00+01:00",
+  "updated_at": "2026-12-29T20:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 25,
   "fda": 2,
   "importantes": 2,
-  "spam_borrados": 23,
-  "spam_candidatos": 3,
+  "spam_borrados": 24,
+  "spam_candidatos": 1,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 25 hilos. Protegidos: recordatorio Booksy cita La Trama Barber Studio mañana 30 dic 16:00, ACY Securities Daily Confirmation 28 dic. FDA 30d: 2 inscripciones previas, sin nuevas. Ruido detectado: Roast Jobs promo, Semrush Position Tracking, Substack follow notification.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Booksy reserva/recordatorio (RESERVA), ACY Securities statement real (cuenta). RUIDO claro: Roast Jobs live abroad promo, Semrush marketing update, Substack social notification. Reportes Grok sistema no tocados. Sin nuevas FDA ni personales nuevos.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Cita barbería La Trama Barber Studio mañana mié 30 dic 2026 a las 16:00 (Corte de pelo, Avenida Arteixo 17, A Coruña). ACY Daily Confirmation 28 dic (sin transacciones). Sin nuevas FDA ni alertas urgentes nuevas en inbox.", "kind": "alert"},
-    {"agent": "detector", "msg": "3 candidatos ruido claro: msg_id 1a2c2f69a7462089 (Roast Jobs promo), 1a2c2e85f87aa925 (Semrush Position Tracking), 1a2c2e2da3849a2b (Substack follow). Promos/newsletters/notificaciones genéricas.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 en esta pasada (Roast Jobs, Semrush, Substack). Acumulado: 23. Solo archive (quité INBOX), sin TRASH. Dudosos, reportes Grok y protegidos no tocados.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 25 hilos. Protegidos: recordatorio Booksy cita La Trama Barber Studio mañana 30 dic 16:00, ACY Securities Daily Confirmation 28 dic. FDA 30d: 2 inscripciones previas, sin nuevas. Ruido detectado: InfoJobs ofertas Vendedor A Coruña.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Booksy reserva/recordatorio (RESERVA), ACY Securities statement real (cuenta). RUIDO claro: InfoJobs alerta empleo ofertas genéricas. Reportes Grok sistema no tocados. Sin nuevas FDA ni personales nuevos.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Cita barbería La Trama Barber Studio mañana mié 30 dic 2026 a las 16:00 (Corte de pelo, Avenida Arteixo 17, A Coruña). ACY Daily Confirmation 28 dic (sin transacciones nuevas, posición abierta). Sin nuevas FDA ni alertas urgentes nuevas en inbox.", "kind": "alert"},
+    {"agent": "detector", "msg": "1 candidato ruido claro: msg_id 1a2c30ed4148b418 (InfoJobs ofertas Vendedor). Promo/ofertas genéricas.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 en esta pasada (InfoJobs). Acumulado: 24. Solo archive (quité INBOX), sin TRASH. Dudosos, reportes Grok y protegidos no tocados.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
