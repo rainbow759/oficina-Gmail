@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-29T20:05:00+01:00",
+  "updated_at": "2026-12-29T21:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 25,
   "fda": 2,
-  "importantes": 2,
-  "spam_borrados": 24,
-  "spam_candidatos": 1,
+  "importantes": 1,
+  "spam_borrados": 27,
+  "spam_candidatos": 3,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 25 hilos. Protegidos: recordatorio Booksy cita La Trama Barber Studio mañana 30 dic 16:00, ACY Securities Daily Confirmation 28 dic. FDA 30d: 2 inscripciones previas, sin nuevas. Ruido detectado: InfoJobs ofertas Vendedor A Coruña.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Booksy reserva/recordatorio (RESERVA), ACY Securities statement real (cuenta). RUIDO claro: InfoJobs alerta empleo ofertas genéricas. Reportes Grok sistema no tocados. Sin nuevas FDA ni personales nuevos.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Cita barbería La Trama Barber Studio mañana mié 30 dic 2026 a las 16:00 (Corte de pelo, Avenida Arteixo 17, A Coruña). ACY Daily Confirmation 28 dic (sin transacciones nuevas, posición abierta). Sin nuevas FDA ni alertas urgentes nuevas en inbox.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato ruido claro: msg_id 1a2c30ed4148b418 (InfoJobs ofertas Vendedor). Promo/ofertas genéricas.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 en esta pasada (InfoJobs). Acumulado: 24. Solo archive (quité INBOX), sin TRASH. Dudosos, reportes Grok y protegidos no tocados.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 25 hilos. Protegidos: recordatorio Booksy cita La Trama Barber Studio mañana 30 dic 16:00. FDA 30d: 2 inscripciones previas, sin nuevas. Ruido detectado: Chess.com streak, OpenAI ofertas, Proton raffle.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Booksy reserva/recordatorio (RESERVA). RUIDO claro: Chess.com, OpenAI promo, Proton promo. Reportes Grok sistema no tocados. Sin nuevas FDA ni personales nuevos.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Cita barbería La Trama Barber Studio mañana mié 30 dic 2026 a las 16:00 (Corte de pelo con Alejandro, Avenida Arteixo 17, A Coruña, 16€). Sin nuevas FDA ni alertas urgentes nuevas en inbox.", "kind": "alert"},
+    {"agent": "detector", "msg": "3 candidatos ruido claro: msg_id 1a2c353b8949d7f3 (Chess.com), 1a2c350ce59fa074 (OpenAI), 1a2c34fe66b59a02 (Proton). Promo/newsletters.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 en esta pasada (Chess.com, OpenAI, Proton). Acumulado: 27. Solo archive (quité INBOX), sin TRASH. Dudosos, reportes Grok y protegidos no tocados.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
