@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-29T23:05:00+01:00",
+  "updated_at": "2026-12-30T00:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 25,
   "fda": 2,
   "importantes": 1,
-  "spam_borrados": 28,
-  "spam_candidatos": 1,
+  "spam_borrados": 30,
+  "spam_candidatos": 2,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 25 hilos (mayoría reportes Grok sistema + 1 Booksy + 1 LinkedIn). Protegido: recordatorio Booksy cita La Trama Barber Studio mañana 30 dic 16:00. FDA 30d: 2 inscripciones previas, sin nuevas. Ruido detectado: 1.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Booksy reserva/recordatorio (RESERVA). RUIDO claro: LinkedIn People You May Know (promo/marketing). Reportes Grok sistema no tocados. Sin nuevas FDA ni personales nuevos.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Cita barbería La Trama Barber Studio mañana mié 30 dic 2026 a las 16:00 (Corte de pelo con Alejandro, Avenida Arteixo 17, A Coruña, 16€). Sin nuevas FDA ni alertas urgentes.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato ruido claro: LinkedIn PYMK from messages-noreply@linkedin.com.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 en esta pasada (LinkedIn promo archivado). Acumulado: 28. Nada más tocado.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 25 hilos (mayoría reportes Grok sistema + Booksy recordatorio + ACY statement + 2 promos). FDA 30d: 2 inscripciones previas, sin nuevas. Ruido detectado: 2.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Booksy reserva/recordatorio (RESERVA, cita mañana 30 dic 16:00). ACY Daily Confirmation (statement trading real). RUIDO claro: Creative Fabrica promo y eDreams marketing. Reportes Grok sistema no tocados. Sin nuevas FDA ni personales nuevos.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Cita barbería La Trama Barber Studio mañana mié 30 dic 2026 a las 16:00 (Corte de pelo con Alejandro, Avenida Arteixo 17, A Coruña, 16€). ACY statement diario (sin transacciones nuevas, posición pequeña Anthropic). Sin nuevas FDA ni alertas urgentes.", "kind": "alert"},
+    {"agent": "detector", "msg": "2 candidatos ruido claro: Creative Fabrica (hi@creativefabrica.com, win Bambu Lab) y eDreams (es@e.edreams.com, promo viajes).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 en esta pasada (Creative Fabrica y eDreams promos archivados, quitado INBOX). Acumulado: 30. Nada más tocado.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
