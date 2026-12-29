@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-29T16:07:00+01:00",
+  "updated_at": "2026-12-29T17:07:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 25,
   "fda": 2,
-  "importantes": 6,
-  "spam_borrados": 15,
-  "spam_candidatos": 0,
+  "importantes": 2,
+  "spam_borrados": 19,
+  "spam_candidatos": 4,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 25 hilos (mayores reportes Grok sistema + protegidos). Nuevo: recordatorio Booksy cita La Trama Barber Studio mañana 30 dic 16:00. Protegidos activos: OKX NIF/TIN, Intrum/BSabadell expediente 6668062, Coinbase mantenimiento 8 ene 2027, ACY Daily Confirmations (2), conversación personal Maria Atalaya. FDA 30d: 2 inscripciones previas, sin nuevas.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Booksy reserva confirmada/recordatorio (RESERVA), OKX requiere NIF/TIN antes 13 feb 2027 (SEGURIDAD/URGENTE), Intrum/BSabadell expediente 6668062 contactar urgente (cuenta), Coinbase mantenimiento programado, ACY Securities statements reales, personal real Maria Atalaya (thread Moreno). RUIDO claro: ninguno en esta pasada. Reportes Grok sistema no tocados.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Cita barbería La Trama Barber Studio mañana mié 30 dic 2026 a las 16:00 (Corte de pelo, 16€, Alejandro). OKX: indica NIF/TIN antes del 13 feb 2027 o posibles restricciones. Intrum/BSabadell exp. 6668062: contactar ya (tel 815058712 o sabadellpagofacil.com). Coinbase: mantenimiento 8 ene 2027. ACY statements diarios. Conversación personal con Maria Atalaya. Sin nuevas FDA.", "kind": "alert"},
-    {"agent": "detector", "msg": "0 candidatos ruido claro en inbox reciente. Todo protegido o reportes de sistema Grok. Ningún promo/newsletter/casino/dating nuevo.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 0 en esta pasada. Ningún ruido claro para actuar. Acumulado previo: 15. Dudosos y reportes no tocados.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 25 hilos (mayores reportes Grok sistema + nuevos). Protegidos: recordatorio Booksy cita La Trama Barber Studio mañana 30 dic 16:00 (corte 16€ Alejandro), ACY Securities Daily Confirmation 28 dic. FDA 30d: 2 inscripciones previas, sin nuevas. Ruido detectado: LinkedIn jobs, InfoJobs ofertas, Oaseeds promo, Zendrop SAVE $370.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Booksy reserva/recordatorio (RESERVA), ACY Securities statement real (cuenta). RUIDO claro: LinkedIn hiring alert, InfoJobs 12 ofertas, Oaseeds marketing vaqueros, Zendrop promo $370. Reportes Grok sistema no tocados. Sin nuevas FDA ni personales nuevos.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Cita barbería La Trama Barber Studio mañana mié 30 dic 2026 a las 16:00 (Corte de pelo, 16€, Alejandro, Avenida Arteixo 17, A Coruña). ACY Securities Daily Confirmation 28 dic (sin transacciones). Sin nuevas FDA ni alertas urgentes nuevas en esta pasada.", "kind": "alert"},
+    {"agent": "detector", "msg": "4 candidatos ruido claro: msg_ids 1a2c277df75da564 (LinkedIn), 1a2c26a20b360301 (InfoJobs), 1a2c25fb49ccbfa3 (Oaseeds), 1a2c258080c04a26 (Zendrop). Todos promo/ofertas genéricas.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 4 en esta pasada (LinkedIn, InfoJobs, Oaseeds, Zendrop). Acumulado: 19. Ningún TRASH, solo archive. Dudosos y reportes no tocados.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
