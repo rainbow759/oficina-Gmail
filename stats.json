@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-29T01:10:00+01:00",
+  "updated_at": "2026-12-29T02:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 10,
+  "leidos": 11,
   "fda": 2,
   "importantes": 7,
   "spam_borrados": 0,
   "spam_candidatos": 0,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 10 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Apple problema facturación iCloud+ 200GB, OKX TIN/NIF compliance (antes 13 feb 2027), Intrum/BSabadell expediente 6668062 (contactar 815058712), conversación personal Maria Atalaya (Moreno), ACY Daily Confirmations (2), Coinbase mantenimiento programado 8 ene 2027, Grok agent reports. RUIDO: ninguno claro detectado.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE: Apple - problema de facturación iCloud+ 200GB (2,99€). OKX requiere NIF/TIN antes del 13 feb 2027. Intrum/BSabadell expediente 6668062: contactar urgentemente al 815058712 o sabadellpagofacil.com. Conversación personal con Maria Atalaya. Coinbase mantenimiento 8 ene 2027 (sin acción). FDA sin nuevas.", "kind": "alert"},
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 11 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Apple problema facturación iCloud+ 200GB (2,99€), OKX TIN/NIF compliance (antes 13 feb 2027), Intrum/BSabadell expediente 6668062 (contactar 815058712), conversación personal Maria Atalaya (Moreno), ACY Daily Confirmations (2), Coinbase mantenimiento programado 8 ene 2027, Grok agent reports. RUIDO: ninguno claro detectado.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE: Apple - problema de facturación iCloud+ 200GB. OKX requiere NIF/TIN antes del 13 feb 2027. Intrum/BSabadell expediente 6668062: contactar urgentemente al 815058712 o sabadellpagofacil.com. Conversación personal con Maria Atalaya. Coinbase mantenimiento 8 ene 2027 (sin acción). FDA sin nuevas.", "kind": "alert"},
     {"agent": "detector", "msg": "0 candidatos ruido claro. Todos los hilos son protegidos (facturas, compliance, personal, statements, notificaciones sistema). Dudosos/Grok reports dejados intactos.", "kind": ""},
     {"agent": "limpiador", "msg": "Archivados/eliminados: 0. Ningún RUIDO claro detectado en esta pasada. Protegidos y dudosos dejados intactos. Total esta pasada: 0.", "kind": "clean"}
   ],
