@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-29T15:06:00+01:00",
+  "updated_at": "2026-12-29T16:07:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 25,
   "fda": 2,
-  "importantes": 5,
+  "importantes": 6,
   "spam_borrados": 15,
-  "spam_candidatos": 1,
+  "spam_candidatos": 0,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 25 hilos (mayoría reportes Grok sistema). Nuevo ruido: Zendrop promo 'Someone wins a year of Zendrop Plus today'. Protegidos: OKX NIF/TIN urgente, Intrum/BSabadell expediente 6668062, Coinbase mantenimiento 8 ene 2027, ACY Daily Confirmations (2), conversación personal Maria Atalaya. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez, Mario). Sin nuevas.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: OKX requiere NIF/TIN antes 13 feb 2027 (posibles restricciones), Intrum/BSabadell expediente 6668062 (contactar urgente 815058712 o sabadellpagofacil.com), Coinbase mantenimiento programado 8 ene 2027, ACY Securities daily statements, personal real Maria Atalaya (thread Moreno). RUIDO claro: Zendrop <support@zendrop.com> promo sorteo Plus. Reportes Grok sistema dejados.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE para Mario: OKX - indica tu número de identificación fiscal (NIF/TIN) antes del 13 feb 2027 o posibles restricciones de cuenta. Intrum/BSabadell expediente 6668062: contactar lo antes posible (tel 815058712 o sabadellpagofacil.com). Coinbase: mantenimiento programado 8 ene 2027. ACY statements diarios sin transacciones. Conversación personal con Maria Atalaya. FDA sin nuevas inscripciones.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato ruido claro: Zendrop <support@zendrop.com> 'Someone wins a year of Zendrop Plus today' (promo marketing). Resto protegidos o reportes sistema Grok.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (Zendrop promo archivado quitando INBOX). Ningún spam agresivo. Dudosos y reportes Grok no tocados. Acumulado: 15.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 25 hilos (mayores reportes Grok sistema + protegidos). Nuevo: recordatorio Booksy cita La Trama Barber Studio mañana 30 dic 16:00. Protegidos activos: OKX NIF/TIN, Intrum/BSabadell expediente 6668062, Coinbase mantenimiento 8 ene 2027, ACY Daily Confirmations (2), conversación personal Maria Atalaya. FDA 30d: 2 inscripciones previas, sin nuevas.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Booksy reserva confirmada/recordatorio (RESERVA), OKX requiere NIF/TIN antes 13 feb 2027 (SEGURIDAD/URGENTE), Intrum/BSabadell expediente 6668062 contactar urgente (cuenta), Coinbase mantenimiento programado, ACY Securities statements reales, personal real Maria Atalaya (thread Moreno). RUIDO claro: ninguno en esta pasada. Reportes Grok sistema no tocados.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Cita barbería La Trama Barber Studio mañana mié 30 dic 2026 a las 16:00 (Corte de pelo, 16€, Alejandro). OKX: indica NIF/TIN antes del 13 feb 2027 o posibles restricciones. Intrum/BSabadell exp. 6668062: contactar ya (tel 815058712 o sabadellpagofacil.com). Coinbase: mantenimiento 8 ene 2027. ACY statements diarios. Conversación personal con Maria Atalaya. Sin nuevas FDA.", "kind": "alert"},
+    {"agent": "detector", "msg": "0 candidatos ruido claro en inbox reciente. Todo protegido o reportes de sistema Grok. Ningún promo/newsletter/casino/dating nuevo.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 0 en esta pasada. Ningún ruido claro para actuar. Acumulado previo: 15. Dudosos y reportes no tocados.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
