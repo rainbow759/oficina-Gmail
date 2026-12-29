@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-29T04:03:00+01:00",
+  "updated_at": "2026-12-29T05:04:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 14,
   "fda": 2,
   "importantes": 7,
-  "spam_borrados": 1,
-  "spam_candidatos": 1,
+  "spam_borrados": 0,
+  "spam_candidatos": 0,
   "feed": [
     {"agent": "lector", "msg": "Leídos últimos 2d inbox: 14 hilos. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez 3 entradas Tanda 1, Mario 1 entrada Tanda 1). Sin nuevas inscripciones en esta pasada.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Apple problema facturación iCloud+ 200GB (2,99€), OKX TIN/NIF compliance (antes 13 feb 2027), Intrum/BSabadell expediente 6668062, conversación personal Maria Atalaya (Moreno), ACY Daily Confirmations (2), Coinbase mantenimiento programado 8 ene 2027, Grok agent reports. RUIDO: Creative Fabrica free picks promo.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE: Apple - problema de facturación iCloud+ 200GB. OKX requiere NIF/TIN antes del 13 feb 2027. Intrum/BSabadell expediente 6668062: contactar urgentemente. Conversación personal con Maria Atalaya. Coinbase mantenimiento 8 ene 2027 (sin acción). FDA sin nuevas.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato ruido claro: Creative Fabrica Today's free picks (marketing/promo newsletter). Resto protegidos o sistema (Grok reports).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (Creative Fabrica promo, quitado INBOX). Ningún spam agresivo. Total esta pasada: 1.", "kind": "clean"}
+    {"agent": "analista", "msg": "PROTEGIDOS: Apple problema facturación iCloud+ 200GB (2,99€), OKX TIN/NIF compliance (antes 13 feb 2027), Intrum/BSabadell expediente 6668062, conversación personal Maria Atalaya (Moreno), ACY Daily Confirmations (2), Coinbase mantenimiento programado 8 ene 2027, Grok agent reports. RUIDO: ninguno claro en esta pasada.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE: Apple - problema de facturación iCloud+ 200GB. OKX requiere NIF/TIN antes del 13 feb 2027. Intrum/BSabadell expediente 6668062: contactar urgentemente (tel 815058712). Conversación personal con Maria Atalaya. Coinbase mantenimiento 8 ene 2027 (sin acción). FDA sin nuevas.", "kind": "alert"},
+    {"agent": "detector", "msg": "0 candidatos ruido claro en inbox reciente. Resto protegidos o reportes de sistema (Grok).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 0. Ningún spam o promo claro para limpiar en esta pasada.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
