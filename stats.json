@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-29T10:03:00+01:00",
+  "updated_at": "2026-12-29T11:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 22,
   "fda": 2,
   "importantes": 6,
-  "spam_borrados": 4,
+  "spam_borrados": 7,
   "spam_candidatos": 3,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 22 hilos (reportes Grok, protegidos + 3 ruido: Bitget, Substack, InfoJobs). FDA 30d: 2 inscripciones previas (Paula Beltran Maquez, Mario). Sin nuevas.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Apple problema facturación iCloud+ 200GB, OKX TIN/NIF antes 13 feb 2027, Intrum/BSabadell expediente 6668062, conversación personal Maria Atalaya, ACY Daily Confirmations (2), Coinbase mantenimiento 8 ene 2027, reportes Grok sistema. RUIDO: Bitget aviso EEE (promo1.bitget.com), Substack new follower, InfoJobs 4 ofertas Lugo.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE: Apple - problema de facturación iCloud+ 200GB (2,99€), actualiza método de pago. OKX requiere NIF/TIN antes del 13 feb 2027 o restricciones. Intrum/BSabadell expediente 6668062: contactar urgentemente (tel 815058712). Conversación personal con Maria Atalaya. Coinbase mantenimiento programado 8 ene 2027. ACY statements diarios. FDA sin nuevas.", "kind": "alert"},
-    {"agent": "detector", "msg": "3 candidatos ruido claro: Bitget <notification@promo1.bitget.com> aviso EEE, Substack no-reply new follower, InfoJobs ofertas@push 4 ofertas empleo Lugo. Resto protegidos o sistema Grok.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 (Bitget, Substack, InfoJobs archivados quitando INBOX). Ningún spam agresivo. Dudosos no tocados. Acumulado: 4.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 22 hilos (mayía reportes Grok sistema, protegidos financieros/personales + 3 ruido nuevo: InfoJobs x2, El Corte Inglés). FDA 30d: 2 inscripciones previas (Paula Beltran Maquez, Mario). Sin nuevas.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Apple problema facturación iCloud+ 200GB (actualiza pago), OKX TIN/NIF antes 13 feb 2027, Intrum/BSabadell expediente 6668062, conversación personal Maria Atalaya, ACY Daily Confirmations (2), Coinbase mantenimiento 8 ene 2027, reportes Grok sistema. RUIDO: InfoJobs 3 ofertas A Coruña, InfoJobs salarios Administración, El Corte Inglés iPhone 18 promo.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE: Apple - problema de facturación iCloud+ 200GB (2,99€), actualiza método de pago para no perder acceso. OKX requiere NIF/TIN antes del 13 feb 2027 o restricciones. Intrum/BSabadell expediente 6668062: contactar urgentemente (tel 815058712). Conversación personal con Maria Atalaya. Coinbase mantenimiento programado 8 ene 2027. ACY statements diarios. FDA sin nuevas.", "kind": "alert"},
+    {"agent": "detector", "msg": "3 candidatos ruido claro: InfoJobs <ofertas@push.infojobs.net> 3 ofertas A Coruña, InfoJobs <noreply@newsbz.infojobs.net> salarios Administración, El Corte Inglés <elcorteingles@mc.elcorteingles.es> iPhone 18 promo. Resto protegidos o sistema Grok.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 (InfoJobs A Coruña, InfoJobs salarios, El Corte Inglés archivados quitando INBOX). Ningún spam agresivo. Dudosos no tocados. Acumulado: 7.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
