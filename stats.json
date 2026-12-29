@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-29T14:10:00+01:00",
+  "updated_at": "2026-12-29T15:06:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 25,
   "fda": 2,
   "importantes": 5,
-  "spam_borrados": 14,
+  "spam_borrados": 15,
   "spam_candidatos": 1,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 25 hilos (mayoría reportes Grok sistema). Nuevo ruido: Substack follow notification Marina. Protegidos: OKX NIF/TIN urgente, Intrum/BSabadell expediente 6668062, Coinbase mantenimiento 8 ene 2027, ACY Daily Confirmations (2), conversación personal Maria Atalaya. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez, Mario). Sin nuevas.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: OKX requiere NIF/TIN antes 13 feb 2027 (posibles restricciones), Intrum/BSabadell expediente 6668062 (contactar urgente 815058712), Coinbase mantenimiento programado 8 ene 2027, ACY Securities daily statements, personal real Maria Atalaya (thread Moreno). RUIDO claro: Substack <no-reply@substack.com> Marina followed you. Reportes Grok sistema dejados.", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 25 hilos (mayoría reportes Grok sistema). Nuevo ruido: Zendrop promo 'Someone wins a year of Zendrop Plus today'. Protegidos: OKX NIF/TIN urgente, Intrum/BSabadell expediente 6668062, Coinbase mantenimiento 8 ene 2027, ACY Daily Confirmations (2), conversación personal Maria Atalaya. FDA 30d: 2 inscripciones previas (Paula Beltran Maquez, Mario). Sin nuevas.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: OKX requiere NIF/TIN antes 13 feb 2027 (posibles restricciones), Intrum/BSabadell expediente 6668062 (contactar urgente 815058712 o sabadellpagofacil.com), Coinbase mantenimiento programado 8 ene 2027, ACY Securities daily statements, personal real Maria Atalaya (thread Moreno). RUIDO claro: Zendrop <support@zendrop.com> promo sorteo Plus. Reportes Grok sistema dejados.", "kind": "insc"},
     {"agent": "avisador", "msg": "IMPORTANTE para Mario: OKX - indica tu número de identificación fiscal (NIF/TIN) antes del 13 feb 2027 o posibles restricciones de cuenta. Intrum/BSabadell expediente 6668062: contactar lo antes posible (tel 815058712 o sabadellpagofacil.com). Coinbase: mantenimiento programado 8 ene 2027. ACY statements diarios sin transacciones. Conversación personal con Maria Atalaya. FDA sin nuevas inscripciones.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato ruido claro: Substack <no-reply@substack.com> 'Marina followed you on Substack' (notification follow). Resto protegidos o reportes sistema Grok.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (Substack follow notification archivado quitando INBOX). Ningún spam agresivo. Dudosos y reportes Grok no tocados. Acumulado: 14.", "kind": "clean"}
+    {"agent": "detector", "msg": "1 candidato ruido claro: Zendrop <support@zendrop.com> 'Someone wins a year of Zendrop Plus today' (promo marketing). Resto protegidos o reportes sistema Grok.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (Zendrop promo archivado quitando INBOX). Ningún spam agresivo. Dudosos y reportes Grok no tocados. Acumulado: 15.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
