@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-30T21:05:00+01:00",
+  "updated_at": "2026-12-30T22:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 10,
+  "leidos": 8,
   "fda": 2,
-  "importantes": 4,
-  "spam_borrados": 4,
-  "spam_candidatos": 4,
+  "importantes": 5,
+  "spam_borrados": 2,
+  "spam_candidatos": 2,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 10 hilos. LinkedIn reacción, Klarna promo, CORTEIZ marketing, Grok system report anterior, Booksy inasistencia cita 16:00, Glovo recibo McD, Google datos Glovo, ACY Daily x2, Booksy recordatorio. FDA 30d: 2 inscripciones previas (Mario + Paula Beltran Maquez), sin nuevas.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Booksy RESERVA/inasistencia (no-show HOY 30 dic 16:00 La Trama, posible cargo depósito). Glovo RECIBO real (McDonald's entregado). Google SEGURIDAD (datos compartidos Glovo). ACY statements x2. Booksy recordatorio. RUIDO claro: 4 (LinkedIn updates, Klarna promo, CORTEIZ fashion, Grok noreply@x.ai system).", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 8 hilos. Dropship marketing, Grok system report anterior, Booksy inasistencia cita 16:00, Glovo recibo McD, Google datos Glovo, ACY Daily x2, Booksy recordatorio. FDA 30d: 2 inscripciones previas (Mario + Paula Beltran Maquez), sin nuevas.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Booksy RESERVA/inasistencia (no-show HOY 30 dic 16:00 La Trama, posible cargo depósito). Glovo RECIBO real (McDonald's entregado). Google SEGURIDAD (datos compartidos Glovo). ACY statements x2. Booksy recordatorio. RUIDO claro: 2 (Dropship promo dropship.io, Grok noreply@x.ai system report).", "kind": "insc"},
     {"agent": "avisador", "msg": "IMPORTANTE para Mario: 1) Booksy: inasistencia a cita La Trama Barber Studio HOY mié 30 dic 2026 16:00 (Av. Arteixo 17, A Coruña) - el negocio puede cobrar el depósito según política. 2) Recibo Glovo McDonald's entregado. 3) Google: datos de cuenta compartidos con Glovo. ACY statements diarios. Sin nuevas FDA.", "kind": "alert"},
-    {"agent": "detector", "msg": "4 candidatos ruido claro: LinkedIn updates-noreply reacción post, Klarna noreply@hello.klarna.com promo dinero, CORTEIZ news@corteiz.com BOLO online, Grok noreply@x.ai system report. Resto protegidos (Booksy + Glovo + Google + ACY).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 4 en esta pasada (LinkedIn, Klarna, CORTEIZ, Grok system; quitado INBOX). Nada dudoso tocado. Preferencia archivar, sin TRASH.", "kind": "clean"}
+    {"agent": "detector", "msg": "2 candidatos ruido claro: Dropship support@dropship.io promo 'December 30th 2027' / claim store, Grok noreply@x.ai system report anterior. Resto protegidos (Booksy + Glovo + Google + ACY).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 en esta pasada (Dropship promo, Grok system; quitado INBOX). Nada dudoso tocado. Preferencia archivar, sin TRASH.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
