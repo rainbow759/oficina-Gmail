@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-30T16:05:00+01:00",
+  "updated_at": "2026-12-30T17:06:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 9,
+  "leidos": 13,
   "fda": 2,
-  "importantes": 8,
-  "spam_borrados": 1,
-  "spam_candidatos": 1,
+  "importantes": 9,
+  "spam_borrados": 4,
+  "spam_candidatos": 4,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 9 hilos (Glovo recibo McDonald's entregado, Grok system report, Google Glovo data share, ACY Daily Confirmation x2, Booksy cita HOY 16:00, Coinbase maintenance, OKX TIN, Intrum/BSabadell). FDA 30d: 2 inscripciones previas (Mario + Paula Beltran Maquez), sin nuevas.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Glovo RECIBO real (pedido McD entregado 36€). Google SEGURIDAD (datos compartidos Glovo). ACY statements x2. Booksy RESERVA (cita HOY mié 30 dic 2026 16:00 La Trama Barber Studio). Coinbase notice (maintenance 8 ene 2027). OKX URGENTE (enviar NIF/TIN antes 13 feb 2027). Intrum/BSabadell URGENTE (expediente 6668062). RUIDO claro: 1 (Grok noreply@x.ai system report).", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE para Mario: 1) Cita barbería La Trama Barber Studio HOY mié 30 dic 2026 a las 16:00 (Av. Arteixo 17, A Coruña). 2) OKX: enviar Número de Identificación Fiscal (TIN) antes del 13 feb 2027. 3) Intrum/BSabadell Expediente 6668062: contactar 815058712 o sabadellpagofacil.com. ACY statements diarios. Coinbase maintenance viernes 8 ene 2027. Google: datos compartidos con Glovo. Recibo Glovo McDonald's entregado. Sin nuevas FDA.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato ruido claro (Grok noreply@x.ai system report). Resto protegidos (Glovo + Google + ACY + Booksy + Coinbase + OKX + Intrum).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 en esta pasada (Grok system report, quitado INBOX). Nada dudoso tocado. Preferencia archivar, sin TRASH.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 13 hilos. Incluye Formspree onboarding, InfoJobs ofertas, Booksy inasistencia cita 16:00, Oaseeds newsletter, Grok system, Glovo recibo McD, Google datos Glovo, ACY Daily x2, Booksy recordatorio, Coinbase maintenance, OKX TIN, Intrum/BSabadell. FDA 30d: 2 inscripciones previas (Mario + Paula Beltran Maquez), sin nuevas.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Booksy RESERVA/inasistencia (cita HOY 30 dic 16:00 La Trama, no-show, posible cargo). Glovo RECIBO real (McDonald's entregado). Google SEGURIDAD (datos compartidos Glovo). ACY statements x2. Booksy recordatorio. Coinbase notice (maintenance 8 ene 2027). OKX URGENTE (enviar NIF/TIN antes 13 feb 2027). Intrum/BSabadell URGENTE (expediente 6668062). RUIDO claro: 4 (Formspree onboarding marketing, InfoJobs ofertas, Oaseeds newsletter, Grok noreply@x.ai system).", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE para Mario: 1) Booksy: inasistencia a cita La Trama Barber Studio HOY mié 30 dic 2026 16:00 (Av. Arteixo 17, A Coruña) - posible cargo por política cancelación. 2) OKX: enviar Número de Identificación Fiscal (TIN) antes del 13 feb 2027. 3) Intrum/BSabadell Expediente 6668062: contactar 815058712 o sabadellpagofacil.com. ACY statements diarios. Coinbase maintenance viernes 8 ene 2027. Google: datos compartidos con Glovo. Recibo Glovo McDonald's entregado. Sin nuevas FDA.", "kind": "alert"},
+    {"agent": "detector", "msg": "4 candidatos ruido claro: Formspree onboarding (cole.reply@formspree.io), InfoJobs ofertas@push, Oaseeds info@oaseeds.com newsletter, Grok noreply@x.ai system report. Resto protegidos (Booksy + Glovo + Google + ACY + Coinbase + OKX + Intrum).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 4 en esta pasada (Formspree onboarding, InfoJobs, Oaseeds, Grok system; quitado INBOX). Nada dudoso tocado. Preferencia archivar, sin TRASH.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
