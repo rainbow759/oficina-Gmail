@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-30T09:05:00+01:00",
+  "updated_at": "2026-12-30T10:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 25,
   "fda": 2,
-  "importantes": 5,
+  "importantes": 2,
   "spam_borrados": 15,
   "spam_candidatos": 15,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 25 hilos (mayoría reportes Grok sistema previos + Booksy recordatorio cita HOY 16:00 + ACY Daily Confirmation + Coinbase/OKX/Intrum). FDA 30d: 2 inscripciones previas (Mario + Paula Beltran Maquez), sin nuevas. Ruido detectado: 15 reportes sistema.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Booksy reserva/recordatorio (RESERVA, cita HOY mié 30 dic 2026 16:00 La Trama Barber Studio, Corte con Alejandro, 16€, Avenida Arteixo 17). ACY Daily Confirmation (statement trading real). Coinbase maintenance notice (SEGURIDAD). OKX NIF request (IMPORTANTE). Intrum/BSabadell notice (IMPORTANTE). RUIDO claro: 15 reportes Grok noreply@x.ai (automation sistema).", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Cita barbería La Trama Barber Studio HOY mié 30 dic 2026 a las 16:00 (Corte de pelo con Alejandro, Avenida Arteixo 17, A Coruña, 16€). ACY statement diario (sin transacciones nuevas). Alertas: Coinbase mantenimiento 8 ene 2027, OKX NIF hasta 13 feb 2027, Intrum BSabadell expediente 6668062. Sin nuevas FDA.", "kind": "alert"},
-    {"agent": "detector", "msg": "15 candidatos ruido claro (reportes Grok sistema previos). Resto protegidos (Booksy + ACY + Coinbase + OKX + Intrum).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 15 en esta pasada (reportes Grok sistema, quitado INBOX). Acumulado previo: 31. Nada dudoso tocado.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 25 hilos (mayores reportes Grok sistema + promos 50K/Chess.com/InfoJobs + Booksy recordatorio cita HOY 16:00 + ACY Daily Confirmation). FDA 30d: 2 inscripciones previas (Mario + Paula Beltran Maquez), sin nuevas.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Booksy reserva/recordatorio (RESERVA, cita HOY mié 30 dic 2026 16:00 La Trama Barber Studio, Corte con Alejandro, 16€, Avenida Arteixo 17). ACY Daily Confirmation (statement trading real, posición abierta Anthropic). RUIDO claro: 15 (promos + reportes Grok noreply@x.ai).", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Cita barbería La Trama Barber Studio HOY mié 30 dic 2026 a las 16:00 (Corte de pelo con Alejandro, Avenida Arteixo 17, A Coruña, 16€). ACY statement diario (sin transacciones nuevas, equity ~0.81 EUR). Sin nuevas FDA.", "kind": "alert"},
+    {"agent": "detector", "msg": "15 candidatos ruido claro (promos 50K Trade, Chess.com, InfoJobs + reportes Grok sistema). Resto protegidos (Booksy + ACY).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 15 en esta pasada (promos y reportes sistema, quitado INBOX). Nada dudoso tocado.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
