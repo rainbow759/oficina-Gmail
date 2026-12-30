@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-30T19:05:00+01:00",
+  "updated_at": "2026-12-30T20:03:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 11,
+  "leidos": 10,
   "fda": 2,
-  "importantes": 3,
-  "spam_borrados": 2,
-  "spam_candidatos": 2,
+  "importantes": 2,
+  "spam_borrados": 3,
+  "spam_candidatos": 3,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 11 hilos. Incluye Substack promo, Grok system report, Booksy inasistencia cita 16:00, Glovo recibo McD, Google datos Glovo, ACY Daily x2, Booksy recordatorio, Coinbase maintenance, OKX TIN, Intrum/BSabadell. FDA 30d: 2 inscripciones previas (Mario + Paula Beltran Maquez), sin nuevas.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Booksy RESERVA/inasistencia (cita HOY 30 dic 16:00 La Trama, no-show, posible cargo). Glovo RECIBO real (McDonald's entregado). Google SEGURIDAD (datos compartidos Glovo). ACY statements x2. Booksy recordatorio. Coinbase notice (maintenance 8 ene 2027). OKX URGENTE (enviar NIF/TIN antes 13 feb 2027). Intrum/BSabadell URGENTE (expediente 6668062). RUIDO claro: 2 (Substack promo, Grok noreply@x.ai system).", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE para Mario: 1) Booksy: inasistencia a cita La Trama Barber Studio HOY mié 30 dic 2026 16:00 (Av. Arteixo 17, A Coruña) - posible cargo por política cancelación. 2) OKX: enviar Número de Identificación Fiscal (TIN) antes del 13 feb 2027 (o posible restricción). 3) Intrum/BSabadell Expediente 6668062: contactar 815058712 o sabadellpagofacil.com. ACY statements diarios. Coinbase maintenance viernes 8 ene 2027. Google: datos compartidos con Glovo. Recibo Glovo McDonald's entregado. Sin nuevas FDA.", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos ruido claro: Substack post@substack.com promo/newsletter, Grok noreply@x.ai system report. Resto protegidos (Booksy + Glovo + Google + ACY + Coinbase + OKX + Intrum).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 en esta pasada (Substack promo, Grok system; quitado INBOX). Nada dudoso tocado. Preferencia archivar, sin TRASH.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 10 hilos. Incluye InfoJobs alerta empleo, Dropship promo, Grok system report anterior, Booksy inasistencia cita 16:00, Glovo recibo McD, Google datos Glovo, ACY Daily x2, Booksy recordatorio, Coinbase maintenance. FDA 30d: 2 inscripciones previas (Mario + Paula Beltran Maquez), sin nuevas.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Booksy RESERVA/inasistencia (cita HOY 30 dic 16:00 La Trama, no-show, posible cargo). Glovo RECIBO real (McDonald's entregado). Google SEGURIDAD (datos compartidos Glovo). ACY statements x2. Booksy recordatorio. Coinbase notice (maintenance 8 ene 2027). RUIDO claro: 3 (InfoJobs job alert, Dropship marketing, Grok noreply@x.ai system).", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE para Mario: 1) Booksy: inasistencia a cita La Trama Barber Studio HOY mié 30 dic 2026 16:00 (Av. Arteixo 17, A Coruña) - posible cargo por política cancelación. 2) Recibo Glovo McDonald's entregado. Google: datos compartidos con Glovo. ACY statements diarios. Coinbase maintenance viernes 8 ene 2027. Sin nuevas FDA.", "kind": "alert"},
+    {"agent": "detector", "msg": "3 candidatos ruido claro: InfoJobs ofertas@push.infojobs.net alerta empleo, Dropship support@dropship.io promo, Grok noreply@x.ai system report. Resto protegidos (Booksy + Glovo + Google + ACY + Coinbase).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 en esta pasada (InfoJobs, Dropship, Grok system; quitado INBOX). Nada dudoso tocado. Preferencia archivar, sin TRASH.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
