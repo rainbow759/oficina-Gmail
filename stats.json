@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-30T07:04:00+01:00",
+  "updated_at": "2026-12-30T08:04:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 25,
   "fda": 2,
   "importantes": 2,
-  "spam_borrados": 31,
+  "spam_borrados": 0,
   "spam_candidatos": 0,
   "feed": [
     {"agent": "lector", "msg": "Leídos últimos 2d inbox: 25 hilos (mayoría reportes Grok sistema previos + Booksy recordatorio cita HOY 16:00 + ACY Daily Confirmation). FDA 30d: 2 inscripciones previas (Mario + Paula Beltran Maquez), sin nuevas. Ruido detectado: 0.", "kind": ""},
     {"agent": "analista", "msg": "PROTEGIDOS: Booksy reserva/recordatorio (RESERVA, cita HOY mié 30 dic 2026 16:00 La Trama Barber Studio, Corte con Alejandro, 16€, Avenida Arteixo 17). ACY Daily Confirmation (statement trading real, sin transacciones). RUIDO claro: ninguno. Reportes Grok sistema no tocados. Sin nuevas FDA ni personales nuevos.", "kind": "insc"},
     {"agent": "avisador", "msg": "IMPORTANTE para Mario: Cita barbería La Trama Barber Studio HOY mié 30 dic 2026 a las 16:00 (Corte de pelo con Alejandro, Avenida Arteixo 17, A Coruña, 16€). ACY statement diario (sin transacciones nuevas). Sin nuevas FDA ni alertas urgentes de seguridad. Inbox tiene reportes de agentes previos.", "kind": "alert"},
     {"agent": "detector", "msg": "0 candidatos ruido claro. Resto reportes sistema o protegidos (Booksy + ACY).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 0 en esta pasada. Acumulado: 31. Nada dudoso tocado.", "kind": "clean"}
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 0 en esta pasada. Acumulado previo: 31. Nada dudoso tocado.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
