@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-30T00:05:00+01:00",
+  "updated_at": "2026-12-30T01:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 25,
   "fda": 2,
-  "importantes": 1,
+  "importantes": 2,
   "spam_borrados": 30,
-  "spam_candidatos": 2,
+  "spam_candidatos": 0,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 25 hilos (mayoría reportes Grok sistema + Booksy recordatorio + ACY statement + 2 promos). FDA 30d: 2 inscripciones previas, sin nuevas. Ruido detectado: 2.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Booksy reserva/recordatorio (RESERVA, cita mañana 30 dic 16:00). ACY Daily Confirmation (statement trading real). RUIDO claro: Creative Fabrica promo y eDreams marketing. Reportes Grok sistema no tocados. Sin nuevas FDA ni personales nuevos.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Cita barbería La Trama Barber Studio mañana mié 30 dic 2026 a las 16:00 (Corte de pelo con Alejandro, Avenida Arteixo 17, A Coruña, 16€). ACY statement diario (sin transacciones nuevas, posición pequeña Anthropic). Sin nuevas FDA ni alertas urgentes.", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos ruido claro: Creative Fabrica (hi@creativefabrica.com, win Bambu Lab) y eDreams (es@e.edreams.com, promo viajes).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 en esta pasada (Creative Fabrica y eDreams promos archivados, quitado INBOX). Acumulado: 30. Nada más tocado.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 25 hilos (mayoría reportes Grok sistema + Booksy recordatorio cita hoy + ACY statement + OKX/Coinbase notices). FDA 30d: 2 inscripciones previas, sin nuevas. Ruido detectado: 0.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Booksy reserva/recordatorio (RESERVA, cita HOY 30 dic 16:00 La Trama). ACY Daily Confirmation (statement trading real, posición Anthropic). OKX NIF (alerta fiscal, deadline 13 feb). Coinbase maintenance (aviso sistema). RUIDO claro: ninguno. Reportes Grok sistema no tocados. Sin nuevas FDA ni personales nuevos.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Cita barbería La Trama Barber Studio HOY mié 30 dic 2026 a las 16:00 (Corte de pelo con Alejandro, Avenida Arteixo 17, A Coruña, 16€). OKX: indicar NIF antes del 13 feb 2027. ACY statement diario (sin transacciones nuevas, posición pequeña). Sin nuevas FDA ni alertas urgentes de seguridad.", "kind": "alert"},
+    {"agent": "detector", "msg": "0 candidatos ruido claro en esta pasada. Inbox limpia de promo/newsletter/casino/dating.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 0 en esta pasada. Nada tocado (sin ruido claro). Acumulado: 30.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
