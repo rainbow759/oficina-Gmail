@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T23:10:00+01:00",
+  "updated_at": "2027-01-01T00:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 11,
@@ -8,11 +8,11 @@
   "spam_borrados": 1,
   "spam_candidatos": 1,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 11 hilos. Nuevo promo SparkTraffic sale Dec 31. Google CapCut/Glovo, Binance retiros Spain, Sellfy breach, Santander avisos (recibo impagado ECIVP), Scompi cese, ACY statements, Booksy inasistencia, Glovo pedido. FDA 30d: 2 existentes, sin nuevas.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Sellfy SEGURIDAD breach (email+hashed pw, Dec 22). Santander URGENTE: recibo FINANCIERA EL CORTE INGLES ECIVP005197849254 no imputado por falta de saldo cuenta ***7943. Binance SEGURIDAD/FINANCIERO: retiros disponibles hasta 15 ene 2027 (Spain wind-down, retirar ASAP). Scompi cese 31 dic. Booksy RESERVA no-show La Trama. Google SEGURIDAD datos compartidos CapCut/Glovo. ACY/Glovo recibos reales. RUIDO: SparkTraffic marketing promo New Year sale.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE para Mario: 1) Santander: recibo ECIVP005197849254 FINANCIERA EL CORTE INGLES no cobrado por falta de saldo en ***7943 - revisar cuenta urgentemente. 2) Sellfy: data breach 22 dic, emails/hashed passwords - cambia passwords reusados, cuidado phishing. 3) Binance Spain: ya puedes retirar activos digitales, hasta 15 ene 2027 máx (hazlo pronto). 4) Scompi cesa hoy 31 dic: reembolso saldo posible si aplica. 5) Booksy: inasistencia cita La Trama Barber Studio 30 dic 16:00 (pueden cobrar depósito). 6) Google: datos compartidos con CapCut y Glovo.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato ruido claro: SparkTraffic 'Double website traffic until Dec 31' (message_id 1a2cdf046426738a) - promo marketing sale credits. Resto protegidos (banco, seguridad, reserva, recibos, avisos oficiales).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 en esta pasada. Archivado (remove INBOX) promo SparkTraffic. Ningún spam agresivo para TRASH.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 11 hilos. Promo Creative Fabrica Cricut, ACY statements, Google CapCut/Glovo, Binance retiros, Sellfy breach, Santander avisos, Scompi cese, Booksy inasistencia, Glovo pedido. FDA 30d: 2 existentes, sin nuevas.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Sellfy SEGURIDAD breach. Santander URGENTE avisos importantes (posible recibo). Binance SEGURIDAD/FINANCIERO: retiros disponibles. Scompi cese. Booksy RESERVA no-show. Google SEGURIDAD datos compartidos. ACY/Glovo recibos reales. RUIDO: Creative Fabrica promo New Year giveaway.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE para Mario: 1) Santander: varios avisos importantes - revisar cuenta. 2) Sellfy: data breach - cambia passwords. 3) Binance Spain: retira activos digitales antes del 15 ene 2027. 4) Scompi cesa: reembolso si aplica. 5) Booksy: inasistencia La Trama 30 dic 16:00. 6) Google: datos compartidos CapCut/Glovo.", "kind": "alert"},
+    {"agent": "detector", "msg": "1 candidato ruido claro: Creative Fabrica 'Last day of 2026: win a Cricut Maker 4' (message_id 1a2ce3ef971470b3) - promo marketing. Resto protegidos.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 en esta pasada. Archivado (remove INBOX) promo Creative Fabrica. Ningún spam agresivo para TRASH.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
