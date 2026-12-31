@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-31T06:05:00+01:00",
+  "updated_at": "2026-12-31T07:04:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 8,
+  "leidos": 7,
   "fda": 2,
   "importantes": 5,
-  "spam_borrados": 7,
-  "spam_candidatos": 7,
+  "spam_borrados": 1,
+  "spam_candidatos": 1,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: ~8 hilos (1 thread Grok system x7 msgs + ACY Daily x2, Booksy inasistencia, Glovo recibo, Google datos, Booksy recordatorio). FDA 30d: 2 inscripciones previas (Mario + Paula Beltran Maquez), sin nuevas.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Booksy RESERVA/inasistencia (no-show 30 dic 16:00 La Trama, riesgo depósito). Glovo RECIBO real (McDonald's). Google SEGURIDAD (datos compartidos Glovo). ACY statements diarios x2. Booksy recordatorio. RUIDO: 7 msgs Grok noreply@x.ai system reports.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE para Mario: 1) Booksy: inasistencia a cita La Trama Barber Studio 30 dic 2026 16:00 (Av. Arteixo 17, A Coruña) - puede cobrar depósito. 2) Recibo Glovo McDonald's entregado. 3) Google: datos de cuenta compartidos con Glovo el 30 dic. ACY diarios. Sin nuevas FDA.", "kind": "alert"},
-    {"agent": "detector", "msg": "7 candidatos ruido: Grok noreply@x.ai 'Booksy no-show deposit risk' system reports (7 msgs). Resto protegidos. Ningún promo/newsletter/casino/dating nuevo.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 7 en esta pasada (Grok system reports x7; quitado INBOX). Nada dudoso tocado. Preferencia archivar, sin TRASH.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 7 hilos (Grok system Booksy alert, ACY Daily x2, Booksy inasistencia, Glovo recibo, Google datos, Booksy recordatorio). FDA 30d: 2 inscripciones previas (Mario + Paula Beltran Maquez), sin nuevas.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Booksy RESERVA/inasistencia (no-show 30 dic 16:00 La Trama, riesgo depósito). Glovo RECIBO real (McDonald's). Google SEGURIDAD (datos compartidos Glovo). ACY statements diarios x2. Booksy recordatorio. RUIDO: 1 msg Grok noreply@x.ai system report.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE para Mario: 1) Booksy: inasistencia a cita La Trama Barber Studio 30 dic 2026 16:00 (Av. Arteixo 17, A Coruña) - puede cobrar depósito. 2) Recibo Glovo McDonald's entregado (36€). 3) Google: datos de cuenta compartidos con Glovo el 30 dic. ACY diarios. Sin nuevas FDA.", "kind": "alert"},
+    {"agent": "detector", "msg": "1 candidato ruido: Grok noreply@x.ai 'Booksy deposit risk alert' system report. Resto protegidos. Ningún promo/newsletter/casino/dating nuevo.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 en esta pasada (Grok system report; quitado INBOX). Nada dudoso tocado. Preferencia archivar, sin TRASH.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
