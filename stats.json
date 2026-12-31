@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-31T12:04:00+01:00",
+  "updated_at": "2026-12-31T13:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 10,
+  "leidos": 11,
   "fda": 2,
-  "importantes": 5,
-  "spam_borrados": 3,
-  "spam_candidatos": 3,
+  "importantes": 7,
+  "spam_borrados": 4,
+  "spam_candidatos": 4,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 10 hilos. FDA 30d: 2 inscripciones existentes (Mario, Paula Beltran Maquez), sin nuevas.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Booksy RESERVA/inasistencia 30 dic 16:00 La Trama (depósito riesgo). Booksy recordatorio cita. Google SEGURIDAD datos compartidos con Glovo. ACY Securities Daily Confirmation x2. Glovo RECIBO pedido. RUIDO: Amazon Ofertas Prive promo, Prestanue préstamo 1000€, Grok system report Booksy deposit. Scompi cese actividad (dudoso, no tocado).", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE para Mario: 1) Booksy inasistencia cita La Trama Barber Studio 30 dic 2026 16:00 (Av. Arteixo 17, A Coruña) - puede cobrar depósito. 2) Recordatorio cita previa. 3) Google: datos de cuenta compartidos con Glovo el 30 dic. 4) ACY statements diarios. 5) Recibo Glovo. Sin nuevas FDA. Scompi: cese actividad, revisar si reembolso.", "kind": "alert"},
-    {"agent": "detector", "msg": "3 candidatos ruido claro: Amazon Ofertas Prive promo, Prestanue loan offer, Grok system automation report.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 en esta pasada (Amazon promo, Prestanue préstamo, Grok report; quitado INBOX + SPAM). Nada dudoso tocado. Preferencia archivar + SPAM en agresivos.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 11 hilos (Alsa promo, Sellfy breach, Santander avisos x4, Grok reports x3, Scompi, ACY x2, Booksy inasistencia+recordatorio, Glovo, Google). FDA 30d: 2 existentes, sin nuevas.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Sellfy SEGURIDAD data breach (cambiar passwords si reusados). Santander URGENTE: recibo El Corte Inglés no imputado por falta de saldo cuenta ***7943. Booksy RESERVA inasistencia 30 dic 16:00 La Trama (posible cobro depósito). Booksy recordatorio. Google SEGURIDAD datos compartidos con Glovo. ACY statements. Glovo recibo. Scompi cese actividad (posible reembolso, dudoso no tocado). RUIDO: Alsa año 2026 newsletter, Grok system Booksy alerts.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE para Mario: 1) Santander: recibo FINANCIERA EL CORTE INGLES ECIVP005197849254 no cobrado por falta de saldo en ***7943 - revisar cuenta. 2) Sellfy: data breach 22 dic, emails/hashed passwords expuestos - cambia passwords reusados, cuidado con phishing. 3) Booksy inasistencia cita La Trama Barber Studio 30 dic 2026 16:00 (Av. Arteixo 17) - pueden cobrar depósito. 4) Recordatorio cita previa. 5) Google: datos compartidos con Glovo 30 dic. 6) Scompi cesa 31 dic, reembolso saldo posible (responder con IBAN si antiguo). Sin nuevas FDA.", "kind": "alert"},
+    {"agent": "detector", "msg": "4 candidatos ruido claro: Alsa newsletter año 2026, 3x Grok system Booksy deposit risk reports.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 4 en esta pasada (Alsa promo + 3 Grok reports; quitado INBOX). Nada dudoso tocado (Scompi dejado). Preferencia archivar.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
