@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-31T11:05:00+01:00",
+  "updated_at": "2026-12-31T12:04:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 11,
+  "leidos": 10,
   "fda": 2,
-  "importantes": 6,
-  "spam_borrados": 4,
-  "spam_candidatos": 4,
+  "importantes": 5,
+  "spam_borrados": 3,
+  "spam_candidatos": 3,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 11 hilos. FDA 30d: 2 inscripciones existentes (Mario, Paula Beltran Maquez), sin nuevas.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Booksy RESERVA/inasistencia 30 dic 16:00 La Trama (puede cobrar depósito). Glovo RECIBO McDonald's. Google SEGURIDAD datos compartidos. ACY Securities Daily Confirmation x2. Booksy recordatorio. Scompi cese actividad (posible reembolso, dudoso → no tocado). RUIDO: Metricool newsletter, InfoJobs alerta empleo, Spotify promo, Grok system report.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE para Mario: 1) Booksy inasistencia cita La Trama Barber Studio 30 dic 2026 16:00 (Av. Arteixo 17, A Coruña) - puede cobrar depósito. 2) Recibo Glovo McDonald's entregado. 3) Google: datos de cuenta compartidos con Glovo el 30 dic. 4) ACY statements diarios. 5) Scompi: cese de actividad 31 dic, posible reembolso de saldo (responder si aplica). Sin nuevas FDA.", "kind": "alert"},
-    {"agent": "detector", "msg": "4 candidatos ruido claro: Metricool promo, InfoJobs newsletter, Spotify promo, Grok system report. Scompi dudoso (no incluido).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 4 en esta pasada (Metricool, InfoJobs, Spotify, Grok; quitado INBOX). Nada dudoso tocado. Preferencia archivar, sin TRASH.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 10 hilos. FDA 30d: 2 inscripciones existentes (Mario, Paula Beltran Maquez), sin nuevas.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Booksy RESERVA/inasistencia 30 dic 16:00 La Trama (depósito riesgo). Booksy recordatorio cita. Google SEGURIDAD datos compartidos con Glovo. ACY Securities Daily Confirmation x2. Glovo RECIBO pedido. RUIDO: Amazon Ofertas Prive promo, Prestanue préstamo 1000€, Grok system report Booksy deposit. Scompi cese actividad (dudoso, no tocado).", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE para Mario: 1) Booksy inasistencia cita La Trama Barber Studio 30 dic 2026 16:00 (Av. Arteixo 17, A Coruña) - puede cobrar depósito. 2) Recordatorio cita previa. 3) Google: datos de cuenta compartidos con Glovo el 30 dic. 4) ACY statements diarios. 5) Recibo Glovo. Sin nuevas FDA. Scompi: cese actividad, revisar si reembolso.", "kind": "alert"},
+    {"agent": "detector", "msg": "3 candidatos ruido claro: Amazon Ofertas Prive promo, Prestanue loan offer, Grok system automation report.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 en esta pasada (Amazon promo, Prestanue préstamo, Grok report; quitado INBOX + SPAM). Nada dudoso tocado. Preferencia archivar + SPAM en agresivos.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
