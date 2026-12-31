@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-31T19:05:00+01:00",
+  "updated_at": "2026-12-31T20:04:31+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 13,
+  "leidos": 9,
   "fda": 2,
   "importantes": 7,
-  "spam_borrados": 4,
-  "spam_candidatos": 4,
+  "spam_borrados": 0,
+  "spam_candidatos": 0,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 13 hilos (LinkedIn, Domino's, TikTok, Binance wind-down, Santander seguridad tips + avisos x6, Sellfy breach, Scompi cese, ACY x2, Booksy inasistencia, Glovo pedido, Google datos). FDA 30d: 2 existentes, sin nuevas.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Sellfy SEGURIDAD data breach (cambiar passwords). Santander URGENTE: recibo El Corte Inglés no imputado por falta de saldo ***7943. Booksy RESERVA inasistencia 30 dic. Google SEGURIDAD datos con Glovo. Scompi cese actividad (posible reembolso). Binance Spain wind-down: retirar activos antes 15 ene 2027 (oficial). ACY statements, Glovo recibo. RUIDO: LinkedIn notif, Domino's promo, TikTok notif, Santander tips seguridad.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE para Mario: 1) Santander: recibo FINANCIERA EL CORTE INGLES no cobrado por falta de saldo en ***7943 - revisar cuenta urgentemente. 2) Sellfy: data breach 22 dic, emails/hashed passwords - cambia passwords reusados, cuidado phishing. 3) Booksy inasistencia cita La Trama Barber Studio 30 dic 16:00 - posible cobro depósito. 4) Google: datos compartidos con Glovo 30 dic. 5) Binance Spain cierre regulatorio: retira activos digitales antes del 15 ene 2027 (o antes si reguladores). Scompi cesa, reembolso posible. Sin nuevas FDA.", "kind": "alert"},
-    {"agent": "detector", "msg": "4 candidatos ruido claro: LinkedIn notif posts, Domino's promo año nuevo, TikTok mensaje notif, Santander tips seguridad genéricos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 4 en esta pasada (LinkedIn, Domino's, TikTok, Santander tips: quitado INBOX). Nada dudoso tocado (bancos avisos, Sellfy, Booksy, Binance, Scompi, ACY, Glovo, Google dejados). Preferencia archivar.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 9 hilos (Binance retiro activos, Sellfy breach, Santander avisos importantes x6, Scompi cese, ACY statements x2, Booksy inasistencia, Glovo pedido, Google datos Glovo). FDA 30d: 2 existentes, sin nuevas.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Binance SEGURIDAD/URGENTE retiros disponibles hasta 15 ene 2027. Sellfy SEGURIDAD data breach (emails/hashed pw). Santander URGENTE: recibo El Corte Inglés no imputado por falta de saldo ***7943. Scompi cese actividad 31 dic, reembolso saldo (responder IBAN si aplica). Booksy RESERVA inasistencia. Google SEGURIDAD datos compartidos. ACY statements, Glovo recibo. Sin RUIDO claro esta pasada.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE para Mario: 1) Santander: recibo FINANCIERA EL CORTE INGLES no cobrado por falta de saldo en ***7943 - revisar cuenta urgentemente. 2) Sellfy: data breach 22 dic, emails/hashed passwords - cambia passwords reusados, cuidado phishing. 3) Binance Spain: ya puedes retirar activos digitales, hasta 15 ene 2027 máx (hazlo pronto). 4) Scompi cesa hoy 31 dic: reembolso saldo posible, responder con IBAN si pagos antiguos. 5) Booksy inasistencia cita La Trama Barber Studio 30 dic 16:00. 6) Google: datos compartidos con Glovo. Sin nuevas FDA.", "kind": "alert"},
+    {"agent": "detector", "msg": "0 candidatos ruido claro en esta pasada. Todos los hilos restantes son protegidos (banco, seguridad, reserva, recibos, avisos oficiales).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 0 en esta pasada. Nada de ruido claro para limpiar; todos protegidos dejados intactos. Preferencia archivar si hubiera.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
