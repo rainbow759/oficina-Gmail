@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-31T02:04:34+01:00",
+  "updated_at": "2026-12-31T03:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 8,
+  "leidos": 7,
   "fda": 2,
-  "importantes": 6,
+  "importantes": 5,
   "spam_borrados": 4,
   "spam_candidatos": 4,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 8 hilos. Substack follow (Mar), Grok system reports x3 (Booksy no-show), ACY Daily Confirmation x2, Booksy inasistencia cita 30 dic 16:00 La Trama, Glovo recibo McDonald's entregado, Google datos cuenta compartidos Glovo, Booksy recordatorio cita. FDA 30d: 2 inscripciones previas (Mario + Paula Beltran Maquez), sin nuevas.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Booksy RESERVA/inasistencia (no-show 30 dic 16:00 La Trama Barber Studio, puede cobrar depósito). Glovo RECIBO real (McDonald's). Google SEGURIDAD (datos compartidos Glovo). ACY statements diarios x2. Booksy recordatorio. RUIDO claro: 4 mensajes (Substack promo + 3 Grok noreply@x.ai system reports).", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 7 hilos. Grok system reports x4 (Booksy no-show), ACY Daily Confirmation x2, Booksy inasistencia cita 30 dic 16:00 La Trama, Glovo recibo McDonald's entregado, Google datos cuenta compartidos Glovo, Booksy recordatorio cita. FDA 30d: 2 inscripciones previas (Mario + Paula Beltran Maquez), sin nuevas.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Booksy RESERVA/inasistencia (no-show 30 dic 16:00 La Trama Barber Studio, puede cobrar depósito). Glovo RECIBO real (McDonald's). Google SEGURIDAD (datos compartidos Glovo). ACY statements diarios x2. Booksy recordatorio. RUIDO claro: 4 mensajes (Grok noreply@x.ai system reports).", "kind": "insc"},
     {"agent": "avisador", "msg": "IMPORTANTE para Mario: 1) Booksy: inasistencia a cita La Trama Barber Studio mié 30 dic 2026 16:00 (Av. Arteixo 17, A Coruña) - el negocio puede cobrar el depósito según política de cancelación. 2) Recibo Glovo McDonald's entregado. 3) Google: datos de cuenta compartidos con Glovo el 30 dic. ACY statements diarios. Booksy recordatorio. Sin nuevas FDA.", "kind": "alert"},
-    {"agent": "detector", "msg": "4 candidatos ruido claro: Substack 'Mar followed you' + Grok noreply@x.ai system reports 'Booksy no-show deposit risk' (3 msgs). Resto protegidos (Booksy + Glovo + Google + ACY). Ningún promo/newsletter/casino/dating nuevo.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 4 en esta pasada (Substack + Grok system reports x3; quitado INBOX). Nada dudoso tocado. Preferencia archivar, sin TRASH.", "kind": "clean"}
+    {"agent": "detector", "msg": "4 candidatos ruido claro: Grok noreply@x.ai system reports 'Booksy no-show deposit risk' (4 msgs). Resto protegidos (Booksy + Glovo + Google + ACY). Ningún promo/newsletter/casino/dating nuevo.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 4 en esta pasada (Grok system reports x4; quitado INBOX). Nada dudoso tocado. Preferencia archivar, sin TRASH.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
