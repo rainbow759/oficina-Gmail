@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-31T16:15:00+01:00",
+  "updated_at": "2026-12-31T17:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 9,
+  "leidos": 11,
   "fda": 2,
-  "importantes": 6,
-  "spam_borrados": 1,
-  "spam_candidatos": 1,
+  "importantes": 5,
+  "spam_borrados": 3,
+  "spam_candidatos": 3,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 9 hilos (Zendrop promo, Sellfy breach, Santander avisos x6, Scompi cese, ACY x2, Booksy inasistencia, Glovo pedido, Google datos). FDA 30d: 2 existentes, sin nuevas.", "kind": ""},
-    {"agent": "analista", "msg": "PROTEGIDOS: Sellfy SEGURIDAD data breach (cambiar passwords reusados). Santander URGENTE: recibo El Corte Inglés no imputado por falta de saldo cuenta ***7943 (múltiples avisos). Booksy RESERVA inasistencia 30 dic 16:00 La Trama (posible cobro). Google SEGURIDAD datos compartidos con Glovo. ACY statements. Glovo recibo. Scompi cese actividad (posible reembolso, dejado). RUIDO: Zendrop oferta Plus $179.", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 11 hilos (LinkedIn hiring, InfoJobs ofertas, Oaseeds newsletter, Sellfy breach, Santander avisos x6, Scompi cese, ACY x2, Booksy inasistencia, Glovo pedido, Google datos). FDA 30d: 2 existentes, sin nuevas.", "kind": ""},
+    {"agent": "analista", "msg": "PROTEGIDOS: Sellfy SEGURIDAD data breach (cambiar passwords reusados). Santander URGENTE: recibo El Corte Inglés no imputado por falta de saldo cuenta ***7943 (múltiples avisos). Booksy RESERVA inasistencia 30 dic 16:00 La Trama (posible cobro). Google SEGURIDAD datos compartidos con Glovo. Scompi cese actividad (posible reembolso, dejado). ACY statements. Glovo recibo. RUIDO: LinkedIn hiring alerts, InfoJobs job ofertas, Oaseeds marketing newsletter.", "kind": "insc"},
     {"agent": "avisador", "msg": "IMPORTANTE para Mario: 1) Santander: recibo FINANCIERA EL CORTE INGLES no cobrado por falta de saldo en ***7943 - revisar cuenta urgentemente. 2) Sellfy: data breach 22 dic, emails/hashed passwords expuestos - cambia passwords reusados, cuidado con phishing. 3) Booksy inasistencia cita La Trama Barber Studio 30 dic 2026 16:00 - pueden cobrar depósito. 4) Google: datos compartidos con Glovo 30 dic. 5) Scompi cesa 31 dic, reembolso saldo posible (responder con IBAN si antiguo). Sin nuevas FDA.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato ruido claro: Zendrop promo marketing.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 en esta pasada (Zendrop; quitado INBOX). Nada dudoso tocado (Scompi y bancos dejados). Preferencia archivar en promo.", "kind": "clean"}
+    {"agent": "detector", "msg": "3 candidatos ruido claro: LinkedIn hiring, InfoJobs ofertas, Oaseeds newsletter/marketing.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 en esta pasada (LinkedIn, InfoJobs, Oaseeds; quitado INBOX). Nada dudoso tocado (bancos, Sellfy, Booksy, Scompi dejados). Preferencia archivar en promo.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
