@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-31T08:04:00+01:00",
+  "updated_at": "2026-12-31T09:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 7,
   "fda": 2,
   "importantes": 6,
-  "spam_borrados": 1,
+  "spam_borrados": 2,
   "spam_candidatos": 1,
   "feed": [
     {"agent": "lector", "msg": "Leídos últimos 2d inbox: 7 hilos (Grok system Booksy alert, ACY Daily x2, Booksy inasistencia, Glovo recibo, Google datos, Booksy recordatorio). FDA 30d: 2 inscripciones (Mario + Paula Beltran Maquez), sin nuevas.", "kind": ""},
