@@ -1,18 +1,18 @@
 {
-  "updated_at": "2027-01-01T10:03:00Z",
+  "updated_at": "2027-01-01T11:04:42Z",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 17,
+  "leidos": 16,
   "fda": 2,
-  "importantes": 16,
-  "spam_borrados": 1,
+  "importantes": 15,
+  "spam_borrados": 0,
   "spam_candidatos": 1,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 17 hilos. Sin nuevas inscripciones FDA (30d: 2 existentes de Dic). Nuevo: promo Carrefour 6€ dto. Resto: factura Apple, alertas InfoJobs Lugo, recarga TikTok, ticket Santander ATM, statements RoboForex/ACY, Google shares CapCut/Glovo, Binance retiros, Sellfy breach, avisos Santander, Scompi cese actividad, Booksy no-show, Glovo pedido.", "kind": ""},
-    {"agent": "analista", "msg": "Clasificación: 16 PROTEGIDOS (factura real Apple, transacciones TikTok/Glovo/Santander, SEGURIDAD Google/Sellfy/Binance, RESERVA Booksy, financieros trading statements, info cuenta Scompi cese, job alerts InfoJobs funcionales). 1 RUIDO claro (Carrefour promo/newsletter).", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Sellfy data breach (cambia passwords reutilizados). Binance - retira activos digitales. Scompi cesa actividad (reembolso saldo). Santander - ticket ATM + múltiples avisos importantes (revisar). Booksy - inasistencia cita 30 dic. Factura Apple. Statements trading RoboForex/ACY. Glovo recibo. TikTok recarga confirmada. Google datos compartidos CapCut/Glovo.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato a ruido claro: Carrefour descuento 6€ (marketing). InfoJobs job alerts (alerta propia 'Ofertas en Lugo') no tocado.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 en esta pasada (Carrefour promo archivado, quitado INBOX).", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 16 hilos. Sin nuevas inscripciones FDA (30d: 2 existentes de Dic 11-12). Contenido similar a pasada anterior: factura Apple, alertas InfoJobs Lugo, recarga TikTok, ticket Santander ATM, statements RoboForex/ACY, Google shares CapCut/Glovo, Binance retiros, Sellfy breach, avisos Santander, Scompi cese actividad, Booksy no-show, Glovo pedido.", "kind": ""},
+    {"agent": "analista", "msg": "Clasificación: 15 PROTEGIDOS (factura real Apple, transacciones TikTok/Glovo/Santander, SEGURIDAD Google/Sellfy/Binance, RESERVA Booksy, financieros trading statements, info cuenta Scompi cese, job alerts InfoJobs funcionales). 1 RUIDO dudoso (InfoJobs ofertas, alerta propia no tocada).", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Sellfy data breach (cambia passwords reutilizados). Binance - retira activos digitales. Scompi cesa actividad. Santander - ticket ATM + múltiples avisos importantes (revisar). Booksy - inasistencia cita 30 dic. Factura Apple. Statements trading RoboForex/ACY. Glovo recibo. TikTok recarga confirmada. Google datos compartidos CapCut/Glovo.", "kind": "alert"},
+    {"agent": "detector", "msg": "1 candidato dudoso a ruido: InfoJobs '5 ofertas de empleo en Lugo' (alerta propia, no tocado). No spam agresivo (casino/dating).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 0 en esta pasada. Sin RUIDO claro no dudoso. InfoJobs dejado intacto.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
