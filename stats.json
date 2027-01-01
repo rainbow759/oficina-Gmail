@@ -1,18 +1,18 @@
 {
-  "updated_at": "2027-01-01T22:10:00Z",
+  "updated_at": "2027-01-01T23:10:00Z",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 15,
+  "leidos": 12,
   "fda": 2,
-  "importantes": 12,
-  "spam_borrados": 3,
-  "spam_candidatos": 3,
+  "importantes": 11,
+  "spam_borrados": 0,
+  "spam_candidatos": 0,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 15 hilos. Inscripciones FDA/Formspree (30d): 2 existentes (Mario y Paula Beltran Maquez). Nuevos en inbox: Dropship promo, Tablondeanuncios ofertas, Creative Fabrica New Year. Resto protegido: factura Apple, TikTok recarga, ticket Santander, statements RoboForex/ACY, Google CapCut, Binance wind-down, Sellfy breach, avisos Santander, Scompi cese.", "kind": ""},
-    {"agent": "analista", "msg": "Clasificación: 12 PROTEGIDOS (factura Apple real, transacciones banco/trading, SEGURIDAD Google/Sellfy/Binance, avisos Santander, Scompi cese). 3 RUIDO claro: Dropship marketing, Tablondeanuncios promo, Creative Fabrica newsletter.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Sellfy data breach (cambiar passwords si reutilizado). Binance Spain wind-down - retirar activos digitales antes del 15 ene 2027. Santander - avisos importantes (posible falta de saldo). Scompi cesa actividad (posible saldo a reembolsar). Factura Apple 0,69€. Statements trading RoboForex/ACY. Google datos compartidos con CapCut. Inscripciones FDA: Paula Beltran Maquez (3 entradas Tanda 1) y Mario (1 entrada Tanda 1).", "kind": "alert"},
-    {"agent": "detector", "msg": "3 candidatos a ruido claro: message_id 1a2d32a47973c343 (Dropship), 1a2d3253bd204f51 (Tablondeanuncios), 1a2d3202fadc1047 (Creative Fabrica).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 3 en esta pasada (Dropship, Tablondeanuncios y Creative Fabrica archivados quitando INBOX). No TRASH (no spam agresivo tipo casino/dating).", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 12 hilos. Inscripciones FDA/Formspree (30d): 2 existentes (Mario y Paula Beltran Maquez). No nuevos en esta ventana. Todos los hilos recientes son protegidos: factura Apple, TikTok recarga, ticket/avisos Santander, statements RoboForex/ACY, Google CapCut, Binance wind-down, Sellfy breach, Scompi cese.", "kind": ""},
+    {"agent": "analista", "msg": "Clasificación: 12 PROTEGIDOS (factura Apple real, transacciones banco/trading, SEGURIDAD Google/Sellfy/Binance, avisos Santander falta saldo, Scompi cese con posible reembolso). 0 RUIDO claro en esta pasada.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Sellfy data breach (cambiar passwords si reutilizado). Binance Spain wind-down - retirar activos digitales antes del 15 ene 2027. Santander - recibo El Corte Inglés no imputado por falta de saldo (cuenta ****7943). Scompi cesa actividad (posible saldo a reembolsar, responder si hay saldo antiguo). Factura Apple 0,69€. Statements trading RoboForex/ACY. Google datos compartidos con CapCut. Inscripciones FDA: Paula Beltran Maquez (3 entradas Tanda 1, paulabelmaq@gmail.com) y Mario (1 entrada Tanda 1).", "kind": "alert"},
+    {"agent": "detector", "msg": "0 candidatos a ruido claro en esta pasada. Inbox reciente limpio de promo/newsletter/casino/dating.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 0 en esta pasada. No se detectó RUIDO claro. Pasada anterior limpió 3.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
