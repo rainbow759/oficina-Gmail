@@ -1,18 +1,19 @@
 {
-  "updated_at": "2027-01-01T07:04:00+01:00",
+  "updated_at": "2027-01-01T07:05:22Z",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 14,
+  "leidos": 15,
   "fda": 2,
-  "importantes": 12,
-  "spam_borrados": 0,
-  "spam_candidatos": 0,
+  "importantes": 14,
+  "spam_borrados": 1,
+  "spam_candidatos": 1,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 14 hilos. Sin nuevas inscripciones FDA (30d: 2 existentes de Dic). Principales: TikTok recarga monedas, Santander ticket ATM + avisos, statements RoboForex/ACY, Google shares CapCut/Glovo, Binance retiros, Sellfy breach, Scompi cese, Booksy no-show, Glovo pedido.", "kind": ""},
-    {"agent": "analista", "msg": "Clasificación: todos PROTEGIDOS (transacciones reales, SEGURIDAD Google/Sellfy/Binance, RESERVA Booksy, financieros Santander/trading, info cuenta Scompi). Ningún RUIDO claro (promo/newsletter/casino/dating/ofertas).", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 15 hilos. Sin nuevas inscripciones FDA (30d: 2 existentes de Dic). Principales: casino Emotiva summary, TikTok recarga monedas, Santander ticket ATM + avisos, statements RoboForex/ACY, Google shares CapCut/Glovo, Binance retiros, Sellfy breach, Scompi cese, Booksy no-show, Glovo pedido.", "kind": ""},
+    {"agent": "analista", "msg": "Clasificación: 14 PROTEGIDOS (transacciones reales, SEGURIDAD Google/Sellfy/Binance, RESERVA Booksy, financieros Santander/trading, info cuenta Scompi). 1 RUIDO: EmotivaCasino.es monthly summary (casino marketing).", "kind": "insc"},
     {"agent": "avisador", "msg": "IMPORTANTE para Mario: Binance - retira activos digitales (aviso cierre). Sellfy - data breach, cambia passwords si reutilizados. Santander - ticket ATM + múltiples avisos importantes (revisar). Scompi cesa actividad (posible saldo a reclamar). Booksy - inasistencia cita 30 dic. Google datos compartidos CapCut/Glovo. Statements trading. Glovo recibo. TikTok recarga confirmada.", "kind": "alert"},
-    {"agent": "detector", "msg": "0 candidatos a ruido claro. Todo es protegido o transaccional real. Nada para limpiar.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 0 en esta pasada. Sin ruido claro detectado; bandeja no modificada.", "kind": "clean"}
+    {"agent": "detector", "msg": "1 candidato a ruido claro: message_id 1a2cfe9e7bad15cb (EmotivaCasino.es Monthly Summary).",
+      "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 en esta pasada. Marcado como SPAM y archivado: EmotivaCasino monthly summary (casino).", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
