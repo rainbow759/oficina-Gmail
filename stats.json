@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T06:03:00+01:00",
+  "updated_at": "2027-01-01T07:04:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 14,
@@ -10,7 +10,7 @@
   "feed": [
     {"agent": "lector", "msg": "Leídos últimos 2d inbox: 14 hilos. Sin nuevas inscripciones FDA (30d: 2 existentes de Dic). Principales: TikTok recarga monedas, Santander ticket ATM + avisos, statements RoboForex/ACY, Google shares CapCut/Glovo, Binance retiros, Sellfy breach, Scompi cese, Booksy no-show, Glovo pedido.", "kind": ""},
     {"agent": "analista", "msg": "Clasificación: todos PROTEGIDOS (transacciones reales, SEGURIDAD Google/Sellfy/Binance, RESERVA Booksy, financieros Santander/trading, info cuenta Scompi). Ningún RUIDO claro (promo/newsletter/casino/dating/ofertas).", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Binance - retira activos digitales (aviso cierre). Sellfy - data breach, cambia passwords si reutilizados. Santander - ticket ATM 20EUR + múltiples avisos importantes (revisar). Scompi cesa actividad (posible saldo). Booksy - inasistencia cita 30 dic. Google datos compartidos CapCut/Glovo. Statements trading. Glovo recibo. TikTok recarga confirmada.", "kind": "alert"},
+    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Binance - retira activos digitales (aviso cierre). Sellfy - data breach, cambia passwords si reutilizados. Santander - ticket ATM + múltiples avisos importantes (revisar). Scompi cesa actividad (posible saldo a reclamar). Booksy - inasistencia cita 30 dic. Google datos compartidos CapCut/Glovo. Statements trading. Glovo recibo. TikTok recarga confirmada.", "kind": "alert"},
     {"agent": "detector", "msg": "0 candidatos a ruido claro. Todo es protegido o transaccional real. Nada para limpiar.", "kind": ""},
     {"agent": "limpiador", "msg": "Archivados/eliminados: 0 en esta pasada. Sin ruido claro detectado; bandeja no modificada.", "kind": "clean"}
   ],
