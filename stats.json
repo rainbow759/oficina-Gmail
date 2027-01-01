@@ -1,18 +1,18 @@
 {
-  "updated_at": "2027-01-01T13:15:00Z",
+  "updated_at": "2027-01-01T14:07:00Z",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 17,
+  "leidos": 16,
   "fda": 2,
-  "importantes": 15,
-  "spam_borrados": 1,
-  "spam_candidatos": 1,
+  "importantes": 14,
+  "spam_borrados": 2,
+  "spam_candidatos": 2,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 17 hilos. Sin nuevas inscripciones FDA/Formspree (30d: 2 existentes de Dic 11-12: Mario y Paula Beltran). Nuevo ruido: cita a ciegas Locanto Dating. Resto: factura Apple, alerta InfoJobs Lugo, recarga TikTok, ticket Santander ATM, statements RoboForex/ACY, Google shares CapCut/Glovo, Binance retiros, Sellfy breach, avisos Santander, Scompi cese actividad, Booksy no-show, Glovo pedido.", "kind": ""},
-    {"agent": "analista", "msg": "Clasificación: 15 PROTEGIDOS (factura real Apple, transacciones TikTok/Glovo/Santander, SEGURIDAD Google/Sellfy/Binance, RESERVA Booksy, financieros trading statements, info cuenta Scompi cese). 1 RUIDO claro (Locanto Dating match a ciegas). 1 dudoso InfoJobs alerta propia dejado intacto.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Sellfy data breach (cambia passwords reutilizados). Binance - ya puedes retirar activos digitales. Scompi cesa actividad. Santander - ticket ATM + múltiples avisos importantes (revisar). Booksy - inasistencia cita 30 dic. Factura Apple. Statements trading RoboForex/ACY. Glovo recibo. TikTok recarga confirmada. Google datos compartidos CapCut/Glovo.", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato a ruido claro: Locanto 'Tienes una cita a ciegas' (dating spam). InfoJobs '5 ofertas de empleo en Lugo' (alerta propia, dudoso no tocado). No casino ni otros spam agresivos.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 en esta pasada (Locanto Dating: quitado INBOX + añadido SPAM). InfoJobs dejado intacto por dudoso. Sin TRASH.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 16 hilos. Inscripciones FDA/Formspree (30d): 2 existentes (Mario y Paula Beltran Maquez). Ruido nuevo: promo Domino's 50% y alerta InfoJobs Lugo. Resto protegidos: factura Apple, TikTok recarga, ticket Santander, statements RoboForex/ACY, Google CapCut, Binance, Sellfy breach, avisos Santander fondos insuficientes, Scompi cese, Booksy no-show, Glovo.", "kind": ""},
+    {"agent": "analista", "msg": "Clasificación: 14 PROTEGIDOS (factura Apple, transacciones, SEGURIDAD Google/Sellfy/Binance, RESERVA Booksy, financieros statements, avisos Santander importantes, Scompi reembolsos). 2 RUIDO claro (Domino's promo, InfoJobs newsletter ofertas).", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Sellfy data breach (cambiar passwords). Binance - retirar activos. Santander - avisos de recibo no imputado por falta de saldo (revisar cuenta). Scompi cesa y reembolsos. Booksy inasistencia 30 dic. Factura Apple. Statements trading. Glovo recibo. TikTok recarga. Google datos CapCut.", "kind": "alert"},
+    {"agent": "detector", "msg": "2 candidatos a ruido claro: Domino's Pizza promo 50% descuento, InfoJobs 5 ofertas Lugo (newsletter). No casino/dating agresivo nuevo.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 en esta pasada (Domino's y InfoJobs: quitado INBOX). Sin TRASH ni SPAM adicional. Dudosos no tocados.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
