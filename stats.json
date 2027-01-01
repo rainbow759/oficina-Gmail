@@ -1,18 +1,18 @@
 {
-  "updated_at": "2027-01-01T16:05:00Z",
+  "updated_at": "2027-01-01T17:10:00Z",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 14,
+  "leidos": 12,
   "fda": 2,
   "importantes": 12,
-  "spam_borrados": 2,
-  "spam_candidatos": 2,
+  "spam_borrados": 0,
+  "spam_candidatos": 0,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 14 hilos. Inscripciones FDA/Formspree (30d): 2 existentes (Mario y Paula Beltran Maquez). Ruido nuevo: LinkedIn hiring promo y Oaseeds newsletter semillas. Resto protegidos: factura Apple, TikTok recarga, ticket Santander, statements RoboForex/ACY, Google CapCut, Binance, Sellfy breach, avisos Santander, Scompi cese.", "kind": ""},
-    {"agent": "analista", "msg": "Clasificación: 12 PROTEGIDOS (factura Apple, transacciones, SEGURIDAD Google/Sellfy/Binance, financieros statements, avisos Santander, Scompi reembolsos). 2 RUIDO claro (LinkedIn career insights, Oaseeds promo seeds).", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Sellfy data breach (cambiar passwords si reutilizado). Binance - retirar activos. Santander - avisos importantes (revisar saldo). Scompi cesa actividad y reembolsos. Factura Apple. Statements trading. Google datos CapCut.", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos a ruido claro: LinkedIn Zentro Basket hiring, Oaseeds 50$ cortinas/seeds promo. No casino/dating agresivo.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 en esta pasada (LinkedIn y Oaseeds: quitado INBOX). Sin TRASH ni SPAM adicional. Dudosos no tocados.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 12 hilos. Inscripciones FDA/Formspree (30d): 2 existentes (Mario y Paula Beltran Maquez). No hay ruido nuevo en inbox; anteriores LinkedIn/Oaseeds ya archivados. Todo el resto protegido: factura Apple, TikTok recarga, ticket Santander, statements RoboForex/ACY, Google CapCut, Binance, Sellfy breach, avisos Santander, Scompi cese.", "kind": ""},
+    {"agent": "analista", "msg": "Clasificación: 12 PROTEGIDOS (factura Apple, transacciones banco/trading, SEGURIDAD Google/Sellfy/Binance, avisos Santander, Scompi cese de actividad). 0 RUIDO claro en esta pasada.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Sellfy data breach (cambiar passwords si reutilizado en otros sitios). Binance - ya puedes retirar activos digitales. Santander - varios avisos importantes (revisar). Scompi cesa actividad. Factura Apple. Statements trading RoboForex/ACY. Google datos compartidos con CapCut. Inscripciones FDA: Paula Beltran Maquez (3 entradas Tanda 1) y Mario (1 entrada Tanda 1).", "kind": "alert"},
+    {"agent": "detector", "msg": "0 candidatos a ruido claro en esta ejecución. Inbox limpia de promo/newsletter/casino/dating.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 0 en esta pasada. No se tocó nada (todo protegido o ya limpio).", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
