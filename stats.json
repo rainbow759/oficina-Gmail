@@ -1,18 +1,18 @@
 {
-  "updated_at": "2027-01-01T14:07:00Z",
+  "updated_at": "2027-01-01T15:15:00Z",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 16,
+  "leidos": 15,
   "fda": 2,
-  "importantes": 14,
+  "importantes": 13,
   "spam_borrados": 2,
   "spam_candidatos": 2,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 16 hilos. Inscripciones FDA/Formspree (30d): 2 existentes (Mario y Paula Beltran Maquez). Ruido nuevo: promo Domino's 50% y alerta InfoJobs Lugo. Resto protegidos: factura Apple, TikTok recarga, ticket Santander, statements RoboForex/ACY, Google CapCut, Binance, Sellfy breach, avisos Santander fondos insuficientes, Scompi cese, Booksy no-show, Glovo.", "kind": ""},
-    {"agent": "analista", "msg": "Clasificación: 14 PROTEGIDOS (factura Apple, transacciones, SEGURIDAD Google/Sellfy/Binance, RESERVA Booksy, financieros statements, avisos Santander importantes, Scompi reembolsos). 2 RUIDO claro (Domino's promo, InfoJobs newsletter ofertas).", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Sellfy data breach (cambiar passwords). Binance - retirar activos. Santander - avisos de recibo no imputado por falta de saldo (revisar cuenta). Scompi cesa y reembolsos. Booksy inasistencia 30 dic. Factura Apple. Statements trading. Glovo recibo. TikTok recarga. Google datos CapCut.", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos a ruido claro: Domino's Pizza promo 50% descuento, InfoJobs 5 ofertas Lugo (newsletter). No casino/dating agresivo nuevo.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 en esta pasada (Domino's y InfoJobs: quitado INBOX). Sin TRASH ni SPAM adicional. Dudosos no tocados.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 15 hilos. Inscripciones FDA/Formspree (30d): 2 existentes (Mario y Paula Beltran Maquez). Ruido nuevo: promo Zendrop $179 y Bulk Genetics 50%. Resto protegidos: factura Apple, TikTok recarga, ticket Santander, statements RoboForex/ACY, Google CapCut, Binance, Sellfy breach, avisos Santander, Scompi cese, Booksy no-show.", "kind": ""},
+    {"agent": "analista", "msg": "Clasificación: 13 PROTEGIDOS (factura Apple, transacciones, SEGURIDAD Google/Sellfy/Binance, RESERVA Booksy, financieros statements, avisos Santander, Scompi reembolsos). 2 RUIDO claro (Zendrop promo, Bulk Genetics promo).", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Sellfy data breach (cambiar passwords si reutilizado). Binance - retirar activos. Santander - avisos importantes (revisar saldo). Scompi cesa actividad y reembolsos (responder si saldo antiguo). Booksy inasistencia 30 dic. Factura Apple. Statements trading. Google datos CapCut.", "kind": "alert"},
+    {"agent": "detector", "msg": "2 candidatos a ruido claro: Zendrop FINAL HOURS $179, Bulk Genetics 50% descuento. No casino/dating agresivo.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 en esta pasada (Zendrop y Bulk Genetics: quitado INBOX). Sin TRASH ni SPAM adicional. Dudosos no tocados.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
