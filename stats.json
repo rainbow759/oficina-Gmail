@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T19:03:00Z",
+  "updated_at": "2027-01-01T20:05:00Z",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 13,
@@ -8,11 +8,11 @@
   "spam_borrados": 1,
   "spam_candidatos": 1,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 13 hilos. Inscripciones FDA/Formspree (30d): 2 existentes (Mario y Paula Beltran Maquez). Nuevo en inbox: LinkedIn network promo. Resto protegido: factura Apple, TikTok recarga, ticket Santander, statements RoboForex/ACY, Google CapCut, Binance wind-down, Sellfy breach, avisos Santander, Scompi cese.", "kind": ""},
-    {"agent": "analista", "msg": "Clasificación: 12 PROTEGIDOS (factura Apple real, transacciones banco/trading, SEGURIDAD Google/Sellfy/Binance, avisos Santander falta saldo, Scompi cese con posible reembolso). 1 RUIDO claro: LinkedIn 'popular in your network'.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Sellfy data breach (cambiar passwords si reutilizado). Binance Spain wind-down - retirar activos digitales antes del 15 ene 2027. Santander - avisos importantes (recibo impagado por falta de saldo). Scompi cesa actividad (posible saldo a reembolsar). Factura Apple 0,69€. Statements trading RoboForex/ACY. Google datos compartidos con CapCut. Inscripciones FDA: Paula Beltran Maquez (3 entradas Tanda 1) y Mario (1 entrada Tanda 1).", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato a ruido claro: message_id 1a2d27aaa48d207f (LinkedIn network promo).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 en esta pasada (LinkedIn promo archivado quitando INBOX). No TRASH (no spam agresivo).", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 13 hilos. Inscripciones FDA/Formspree (30d): 2 existentes (Mario y Paula Beltran Maquez). Nuevo en inbox: Dropship promo 'New year, new you'. Resto protegido: factura Apple, TikTok recarga, ticket Santander, statements RoboForex/ACY, Google CapCut, Binance wind-down, Sellfy breach, avisos Santander, Scompi cese.", "kind": ""},
+    {"agent": "analista", "msg": "Clasificación: 12 PROTEGIDOS (factura Apple real, transacciones banco/trading, SEGURIDAD Google/Sellfy/Binance, avisos Santander, Scompi cese). 1 RUIDO claro: Dropship marketing promo.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Sellfy data breach (cambiar passwords si reutilizado). Binance Spain wind-down - retirar activos digitales antes del 15 ene 2027. Santander - avisos importantes (posible falta de saldo). Scompi cesa actividad (posible saldo a reembolsar). Factura Apple 0,69€. Statements trading RoboForex/ACY. Google datos compartidos con CapCut. Inscripciones FDA: Paula Beltran Maquez (3 entradas Tanda 1) y Mario (1 entrada Tanda 1).", "kind": "alert"},
+    {"agent": "detector", "msg": "1 candidato a ruido claro: message_id 1a2d2d84c13fcb54 (Dropship 'New year, new you' promo).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 en esta pasada (Dropship promo archivado quitando INBOX). No TRASH (no spam agresivo tipo casino/dating).", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
