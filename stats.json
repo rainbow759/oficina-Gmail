@@ -1,18 +1,18 @@
 {
-  "updated_at": "2027-01-02T15:10:00+01:00",
+  "updated_at": "2027-01-02T16:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 9,
+  "leidos": 11,
   "fda": 2,
   "importantes": 9,
-  "spam_borrados": 0,
-  "spam_candidatos": 0,
+  "spam_borrados": 2,
+  "spam_candidatos": 2,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 9 hilos. Inscripciones FDA/Formspree (30d): 2 existentes (Mario y Paula Beltran Maquez). No nuevos.", "kind": ""},
-    {"agent": "analista", "msg": "Clasificación: 9 PROTEGIDOS (factura Apple, TikTok recarga, Santander ticket, statements RoboForex/ACY, Google CapCut seguridad, Binance wind-down). 0 RUIDO claro.", "kind": "insc"},
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 11 hilos. Inscripciones FDA/Formspree (30d): 2 existentes (Mario y Paula Beltran Maquez). No nuevos.", "kind": ""},
+    {"agent": "analista", "msg": "Clasificación: 9 PROTEGIDOS (factura Apple, TikTok recarga, Santander ticket, statements RoboForex/ACY, Google CapCut seguridad, Binance wind-down). 2 RUIDO claro (Zendrop promo, Substack newsletter).", "kind": "insc"},
     {"agent": "avisador", "msg": "IMPORTANTE para Mario: Binance - ya puedes retirar activos digitales (aviso wind-down). Santander ticket cajero. Factura Apple, statements trading ACY/RoboForex, Google CapCut data share, TikTok recarga 40 monedas. Inscripciones FDA sin cambios: Paula (3, paulabelmaq@gmail.com) y Mario (1).", "kind": "alert"},
-    {"agent": "detector", "msg": "0 candidatos a ruido claro en esta pasada.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 0 en esta pasada. No se tocó nada (todo protegido).", "kind": "clean"}
+    {"agent": "detector", "msg": "2 candidatos a ruido claro: Zendrop marketing (1a2d6e93f55907e5), Substack newsletter (1a2d6e318bbc5153).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 en esta pasada (Zendrop promo y Substack newsletter archivados, quitados de INBOX).", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
