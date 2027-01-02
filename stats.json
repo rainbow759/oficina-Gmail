@@ -1,18 +1,18 @@
 {
-  "updated_at": "2027-01-02T11:10:00+01:00",
+  "updated_at": "2027-01-02T12:04:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 13,
+  "leidos": 12,
   "fda": 2,
-  "importantes": 10,
-  "spam_borrados": 2,
-  "spam_candidatos": 2,
+  "importantes": 11,
+  "spam_borrados": 1,
+  "spam_candidatos": 1,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 13 hilos. Inscripciones FDA/Formspree (30d): 2 existentes (Mario y Paula Beltran Maquez). No nuevos.", "kind": ""},
-    {"agent": "analista", "msg": "Clasificación: 11 PROTEGIDOS (factura Apple, TikTok recarga, Santander ticket/avisos, statements RoboForex/ACY, Google CapCut, Binance wind-down, Sellfy breach). 2 RUIDO claro (Indeed job alert, promo El Corte Inglés).", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Sellfy data breach (cambiar passwords si reutilizado en otros sitios). Binance Spain wind-down - retirar activos digitales antes del 15 ene 2027. Santander avisos importantes y ticket. Factura Apple, statements trading, Google CapCut, TikTok. Inscripciones FDA sin cambios: Paula (3, paulabelmaq@gmail.com) y Mario (1).", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos a ruido claro: Indeed job alert (teletrabajo) y promo El Corte Inglés Reyes.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 (Indeed y El Corte Inglés archivados quitando INBOX) en esta pasada.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 12 hilos. Inscripciones FDA/Formspree (30d): 2 existentes (Mario y Paula Beltran Maquez). No nuevos.", "kind": ""},
+    {"agent": "analista", "msg": "Clasificación: 11 PROTEGIDOS (factura Apple, TikTok recarga, Santander ticket/avisos, statements RoboForex/ACY, Google CapCut, Binance wind-down, Sellfy breach). 1 RUIDO claro (promo El Corte Inglés Aristocrazy).", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Sellfy data breach (cambiar passwords si reutilizado). Binance Spain wind-down - retirar activos digitales antes del 15 ene 2027. Santander avisos importantes y ticket digital. Factura Apple, statements trading ACY/RoboForex, Google CapCut, TikTok recarga. Inscripciones FDA sin cambios: Paula (3, paulabelmaq@gmail.com) y Mario (1).", "kind": "alert"},
+    {"agent": "detector", "msg": "1 candidato a ruido claro: promo El Corte Inglés (regalos Aristocrazy).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 (El Corte Inglés promo archivado quitando INBOX) en esta pasada.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
