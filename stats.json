@@ -1,18 +1,18 @@
 {
-  "updated_at": "2027-01-02T18:06:13+01:00",
+  "updated_at": "2027-01-02T19:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 9,
+  "leidos": 8,
   "fda": 2,
   "importantes": 8,
-  "spam_borrados": 1,
-  "spam_candidatos": 1,
+  "spam_borrados": 0,
+  "spam_candidatos": 0,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 9 hilos. Inscripciones FDA/Formspree (30d): 2 existentes (Mario y Paula Beltran Maquez). No nuevos.", "kind": ""},
-    {"agent": "analista", "msg": "Clasificación: 8 PROTEGIDOS (factura Apple, TikTok recarga, Santander ticket cajero, statements RoboForex/ACY diarios y mensuales, Google CapCut seguridad). 1 RUIDO: Dropship promo marketing.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Binance - ya puedes retirar activos digitales (cierre Spain, retirar ASAP antes del 15 ene 2027 máx, correo del 31 dic). Santander ticket cajero. Factura Apple, statements trading ACY/RoboForex, Google CapCut data share, TikTok recarga 40 monedas. Inscripciones FDA sin cambios: Paula (3, paulabelmaq@gmail.com) y Mario (1).", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato a ruido claro: Dropship (support@dropship.io) - promo marketing resoluciones de año nuevo / product list.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 en esta pasada (Dropship archivado, quitado INBOX).", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 8 hilos. Inscripciones FDA/Formspree (30d): 2 existentes (Mario y Paula Beltran Maquez). No nuevos.", "kind": ""},
+    {"agent": "analista", "msg": "Clasificación: 8 PROTEGIDOS (factura Apple, TikTok recarga, Santander ticket cajero, statements RoboForex/ACY diarios y mensuales, Google CapCut seguridad). 0 RUIDO claro.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Todos los 8 en inbox son protegidos: factura Apple, recarga TikTok 40 monedas, ticket cajero Santander, statements trading ACY (daily/monthly) y RoboForex, alerta Google CapCut data share. Inscripciones FDA sin cambios: Paula (3, paulabelmaq@gmail.com) y Mario (1). No hay nuevos FDA.", "kind": "alert"},
+    {"agent": "detector", "msg": "0 candidatos a ruido claro en los últimos 2d.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 0 en esta pasada. No se detectó ruido claro para limpiar.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
