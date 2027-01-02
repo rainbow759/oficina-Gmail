@@ -1,18 +1,18 @@
 {
-  "updated_at": "2027-01-01T23:10:00Z",
+  "updated_at": "2027-01-02T00:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 12,
+  "leidos": 13,
   "fda": 2,
-  "importantes": 11,
-  "spam_borrados": 0,
-  "spam_candidatos": 0,
+  "importantes": 12,
+  "spam_borrados": 1,
+  "spam_candidatos": 1,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 12 hilos. Inscripciones FDA/Formspree (30d): 2 existentes (Mario y Paula Beltran Maquez). No nuevos en esta ventana. Todos los hilos recientes son protegidos: factura Apple, TikTok recarga, ticket/avisos Santander, statements RoboForex/ACY, Google CapCut, Binance wind-down, Sellfy breach, Scompi cese.", "kind": ""},
-    {"agent": "analista", "msg": "Clasificación: 12 PROTEGIDOS (factura Apple real, transacciones banco/trading, SEGURIDAD Google/Sellfy/Binance, avisos Santander falta saldo, Scompi cese con posible reembolso). 0 RUIDO claro en esta pasada.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Sellfy data breach (cambiar passwords si reutilizado). Binance Spain wind-down - retirar activos digitales antes del 15 ene 2027. Santander - recibo El Corte Inglés no imputado por falta de saldo (cuenta ****7943). Scompi cesa actividad (posible saldo a reembolsar, responder si hay saldo antiguo). Factura Apple 0,69€. Statements trading RoboForex/ACY. Google datos compartidos con CapCut. Inscripciones FDA: Paula Beltran Maquez (3 entradas Tanda 1, paulabelmaq@gmail.com) y Mario (1 entrada Tanda 1).", "kind": "alert"},
-    {"agent": "detector", "msg": "0 candidatos a ruido claro en esta pasada. Inbox reciente limpio de promo/newsletter/casino/dating.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 0 en esta pasada. No se detectó RUIDO claro. Pasada anterior limpió 3.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 13 hilos. Inscripciones FDA/Formspree (30d): 2 existentes (Mario y Paula Beltran Maquez). No nuevos. Nuevo en inbox: Chess.com streak promo.", "kind": ""},
+    {"agent": "analista", "msg": "Clasificación: 12 PROTEGIDOS (factura Apple, TikTok, Santander ticket/avisos, statements RoboForex/ACY, Google CapCut, Binance wind-down, Sellfy breach, Scompi cese). 1 RUIDO: Chess.com streak marketing.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Sellfy data breach (cambiar passwords). Binance Spain wind-down - retirar activos antes del 15 ene 2027. Santander avisos falta saldo. Scompi cesa (posible reembolso, responder si saldo). Factura Apple, statements trading, Google CapCut. Inscripciones FDA sin cambios: Paula (3, paulabelmaq@gmail.com) y Mario (1).", "kind": "alert"},
+    {"agent": "detector", "msg": "1 candidato a ruido claro: Chess.com 'You’re on a 1 Day Streak!'.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 en esta pasada (Chess.com streak archivado quitando INBOX). Preferencia archivar ruido claro.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
