@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T05:03:00+01:00",
+  "updated_at": "2027-01-02T06:04:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 12,
@@ -9,8 +9,8 @@
   "spam_candidatos": 0,
   "feed": [
     {"agent": "lector", "msg": "Leídos últimos 2d inbox: 12 hilos. Inscripciones FDA/Formspree (30d): 2 existentes (Mario y Paula Beltran Maquez). No nuevos.", "kind": ""},
-    {"agent": "analista", "msg": "Clasificación: 12 PROTEGIDOS (factura Apple, TikTok recarga, Santander ticket/avisos falta saldo El Corte Inglés, statements RoboForex/ACY, Google CapCut, Binance wind-down, Sellfy breach, Scompi cese). 0 RUIDO claro.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Sellfy data breach (cambiar passwords si reutilizado). Binance Spain wind-down - retirar activos antes del 15 ene 2027. Santander avisos: recibo El Corte Inglés no imputado por falta de saldo. Scompi cesa (posible reembolso, responder si saldo). Factura Apple, statements trading, Google CapCut, TikTok. Inscripciones FDA sin cambios: Paula (3, paulabelmaq@gmail.com) y Mario (1).", "kind": "alert"},
+    {"agent": "analista", "msg": "Clasificación: 12 PROTEGIDOS (factura Apple, TikTok recarga, Santander ticket/avisos, statements RoboForex/ACY, Google CapCut, Binance, Sellfy breach, Scompi cese). 0 RUIDO claro.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Sellfy data breach (cambiar passwords si reutilizado). Binance Spain wind-down - retirar activos antes del 15 ene 2027. Santander avisos importantes. Scompi cesa (posible reembolso, responder si saldo). Factura Apple, statements trading, Google CapCut, TikTok. Inscripciones FDA sin cambios: Paula (3, paulabelmaq@gmail.com) y Mario (1).", "kind": "alert"},
     {"agent": "detector", "msg": "0 candidatos a ruido claro en esta pasada.", "kind": ""},
     {"agent": "limpiador", "msg": "Archivados/eliminados: 0 en esta pasada. Ningún RUIDO claro detectado.", "kind": "clean"}
   ],
