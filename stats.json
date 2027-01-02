@@ -1,18 +1,18 @@
 {
-  "updated_at": "2027-01-02T14:06:00+01:00",
+  "updated_at": "2027-01-02T15:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 11,
+  "leidos": 9,
   "fda": 2,
   "importantes": 9,
-  "spam_borrados": 2,
-  "spam_candidatos": 2,
+  "spam_borrados": 0,
+  "spam_candidatos": 0,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 11 hilos. Inscripciones FDA/Formspree (30d): 2 existentes (Mario y Paula Beltran Maquez). No nuevos.", "kind": ""},
-    {"agent": "analista", "msg": "Clasificación: 9 PROTEGIDOS (factura Apple, TikTok recarga, Santander ticket, statements RoboForex/ACY, Google CapCut seguridad, Binance wind-down). 2 RUIDO claro (Carrefour ventajas, El Corte Inglés JBL cupón).", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Binance Spain wind-down - retirar activos digitales antes del 15 ene 2027. Santander ticket digital cajero. Factura Apple, statements trading ACY/RoboForex, Google CapCut data share, TikTok recarga 40 monedas. Inscripciones FDA sin cambios: Paula (3, paulabelmaq@gmail.com) y Mario (1).", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos a ruido claro: Carrefour (1a2d668f2e55dc94), El Corte Inglés (1a2d652156a44309).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 en esta pasada (Carrefour y El Corte Inglés, quitados de INBOX).", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 9 hilos. Inscripciones FDA/Formspree (30d): 2 existentes (Mario y Paula Beltran Maquez). No nuevos.", "kind": ""},
+    {"agent": "analista", "msg": "Clasificación: 9 PROTEGIDOS (factura Apple, TikTok recarga, Santander ticket, statements RoboForex/ACY, Google CapCut seguridad, Binance wind-down). 0 RUIDO claro.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Binance - ya puedes retirar activos digitales (aviso wind-down). Santander ticket cajero. Factura Apple, statements trading ACY/RoboForex, Google CapCut data share, TikTok recarga 40 monedas. Inscripciones FDA sin cambios: Paula (3, paulabelmaq@gmail.com) y Mario (1).", "kind": "alert"},
+    {"agent": "detector", "msg": "0 candidatos a ruido claro en esta pasada.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 0 en esta pasada. No se tocó nada (todo protegido).", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
