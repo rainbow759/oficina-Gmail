@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T00:05:00+01:00",
+  "updated_at": "2027-01-02T02:05:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
   "leidos": 13,
@@ -8,11 +8,11 @@
   "spam_borrados": 1,
   "spam_candidatos": 1,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 13 hilos. Inscripciones FDA/Formspree (30d): 2 existentes (Mario y Paula Beltran Maquez). No nuevos. Nuevo en inbox: Chess.com streak promo.", "kind": ""},
-    {"agent": "analista", "msg": "Clasificación: 12 PROTEGIDOS (factura Apple, TikTok, Santander ticket/avisos, statements RoboForex/ACY, Google CapCut, Binance wind-down, Sellfy breach, Scompi cese). 1 RUIDO: Chess.com streak marketing.", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Sellfy data breach (cambiar passwords). Binance Spain wind-down - retirar activos antes del 15 ene 2027. Santander avisos falta saldo. Scompi cesa (posible reembolso, responder si saldo). Factura Apple, statements trading, Google CapCut. Inscripciones FDA sin cambios: Paula (3, paulabelmaq@gmail.com) y Mario (1).", "kind": "alert"},
-    {"agent": "detector", "msg": "1 candidato a ruido claro: Chess.com 'You’re on a 1 Day Streak!'.", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 en esta pasada (Chess.com streak archivado quitando INBOX). Preferencia archivar ruido claro.", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 13 hilos. Inscripciones FDA/Formspree (30d): 2 existentes (Mario y Paula Beltran Maquez). No nuevos. Nuevo en inbox: promo eDreams Prime.", "kind": ""},
+    {"agent": "analista", "msg": "Clasificación: 12 PROTEGIDOS (factura Apple, TikTok recarga, Santander ticket/avisos falta saldo, statements RoboForex/ACY, Google CapCut, Binance wind-down, Sellfy breach, Scompi cese). 1 RUIDO: eDreams promo viajes.", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE para Mario: Sellfy data breach (cambiar passwords si reutilizado). Binance Spain wind-down - retirar activos antes del 15 ene 2027. Santander avisos: recibo El Corte Inglés no imputado por falta de saldo. Scompi cesa (posible reembolso, responder si saldo). Factura Apple, statements trading, Google CapCut, TikTok. Inscripciones FDA sin cambios: Paula (3, paulabelmaq@gmail.com) y Mario (1).", "kind": "alert"},
+    {"agent": "detector", "msg": "1 candidato a ruido claro: eDreams 'Es hora de viajar de forma más inteligente con Prime'.", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 1 en esta pasada (eDreams promo archivado quitando INBOX). Preferencia archivar ruido claro.", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
