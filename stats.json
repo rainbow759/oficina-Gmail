@@ -1,18 +1,18 @@
 {
-  "updated_at": "2027-01-02T20:05:00+01:00",
+  "updated_at": "2027-01-02T21:10:00+01:00",
   "source": "gmail",
   "account": "mariolo759@gmail.com",
-  "leidos": 10,
+  "leidos": 9,
   "fda": 2,
-  "importantes": 8,
+  "importantes": 7,
   "spam_borrados": 2,
   "spam_candidatos": 2,
   "feed": [
-    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 10 hilos. Inscripciones FDA/Formspree (30d): 2 existentes (Mario y Paula Beltran Maquez). No nuevos.", "kind": ""},
-    {"agent": "analista", "msg": "Clasificación: 8 PROTEGIDOS (factura Apple, TikTok recarga, Santander ticket cajero, statements RoboForex/ACY diarios y mensuales, Google CapCut seguridad). 2 RUIDO claro (Dropship promo, InfoJobs alerta empleo).", "kind": "insc"},
-    {"agent": "avisador", "msg": "IMPORTANTE para Mario: 8 protegidos pendientes: factura Apple, recarga TikTok 40 monedas, ticket cajero Santander, statements trading ACY (daily/monthly) y RoboForex, alerta Google CapCut data share. Inscripciones FDA sin cambios: Paula (3, paulabelmaq@gmail.com) y Mario (1). No hay nuevos FDA.", "kind": "alert"},
-    {"agent": "detector", "msg": "2 candidatos a ruido claro: Dropship (support@dropship.io, promo AutoDS) y InfoJobs (ofertas@push.infojobs.net, alerta empleo).", "kind": ""},
-    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 en esta pasada (Dropship y InfoJobs archivados quitando INBOX).", "kind": "clean"}
+    {"agent": "lector", "msg": "Leídos últimos 2d inbox: 9 hilos. Inscripciones FDA/Formspree (30d): 2 existentes (Mario y Paula Beltran Maquez). No nuevos.", "kind": ""},
+    {"agent": "analista", "msg": "Clasificación: 7 PROTEGIDOS (factura Apple 0.69€ TikTok, recarga TikTok, ticket cajero Santander 20€, statements ACY diarios/mensuales, RoboForex monthly). 2 RUIDO claro (LinkedIn profile view, InfoJobs alerta empleo).", "kind": "insc"},
+    {"agent": "avisador", "msg": "IMPORTANTE para Mario: 7 protegidos pendientes: factura Apple, recarga TikTok 40 monedas, ticket cajero Santander, statements trading ACY y RoboForex. Inscripciones FDA sin cambios: Paula (3, paulabelmaq@gmail.com) y Mario (1). No hay nuevos FDA.", "kind": "alert"},
+    {"agent": "detector", "msg": "2 candidatos a ruido claro: LinkedIn (messages-noreply@linkedin.com, profile view) y InfoJobs (ofertas@push.infojobs.net, alerta empleo).", "kind": ""},
+    {"agent": "limpiador", "msg": "Archivados/eliminados: 2 en esta pasada (LinkedIn y InfoJobs archivados quitando INBOX).", "kind": "clean"}
   ],
   "inscritos_fda": [
     {"nombre": "Mario", "email": "mariolo759@gmail.com", "entradas": 1, "tanda": "Tanda 1"},
